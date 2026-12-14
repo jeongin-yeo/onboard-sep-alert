@@ -347,7 +347,7 @@ def pipelines():
     MF.box(ax, 0.54, 0.88, 0.46, 0.12, "daily background $m$, $s$\n(previous UTC day)", ctx, fs=fs)
     MF.arrow(ax, 0.44, 0.94, 0.54, 0.94, ctx)
     W, xs = 0.31, (0.0, 0.345, 0.69)
-    rows = [("rule", "$x \\geq 10^{m+\\max(ks,D)}$", None, "$\\geq q_\\mathrm{on}$ of $W_\\mathrm{on}$\nabove threshold"),
+    rows = [("rule", "$x \\geq 10^{m+\\max(ks,D)}$", None, "$\\geq q_\\mathrm{on}$ of $W_\\mathrm{on}$\nat or above threshold"),
             ("tcn", "$z$ buffer\n(last 40 ticks)", "TCN score $p$\nevery tick", "$p \\geq \\tau_\\mathrm{on}$ on\n$\\geq q_\\mathrm{on}$ of $W_\\mathrm{on}$"),
             ("gated", "gate: $x \\geq 10^{m+\\max(ks,D)}$\nfor $W_\\mathrm{gate}$", "TCN score $p$\nonly while open", "$p \\geq \\tau_\\mathrm{on}$\nfor all of $W_\\mathrm{on}$")]
     Y1, Y2, Y3, H = 0.56, 0.36, 0.16, 0.13

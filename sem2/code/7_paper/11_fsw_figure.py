@@ -28,13 +28,13 @@ TXT = {
     "en": dict(font="Arial",
                top=("AI co-processor (Jetson Orin Nano)", "ROS 2 nodes, one process each"),
                bot=("Flight computer (Pixhawk 6X, PX4)", "C99 core, function calls in one task"),
-               L=dict(inp=("Input replay", "replay_feeder_node", "out: /l1a_samples"), bg=("Background, rule", "wp_poes_node", "out: /wp_results"),
+               L=dict(inp=("Input replay", "replay_feeder_node", "out: /l1a_samples"), bg=("Background, Rule", "wp_poes_node", "out: /wp_results"),
                       ap=("Alert states", "ap_fsm_node", "out: /sep_alert"), out=("Command, log", "sc_offboard_node", "out: uXRCE-DDS"),
                       act=("Action", "log, or arm PX4", ""), tcn=("TCN score", "ai_tcn_node", "out: /ai_verdict"),
                       tab=("Operating point,", "weight tables", "table_load, tcn.load")),   # 표 = TC(table_load.load_*), 가중치 = 체크포인트(tcn.load)
                # 함수 이름은 실제 코드 기준: sep_core.c(sep_tick_wp 의 bg_update_if_due·rule_watch·bg_push),
                # bench_logic.c svc_cb → sep_core_bench.cpp rec_cb·arm_flush(vehicle_command).
-               R=dict(inp=("Input", "sep_push_sample()", ""), bg=("Bin, background, rule", "rs_push, bg_update_if_due,", "rule_watch"),
+               R=dict(inp=("Input", "sep_push_sample()", ""), bg=("Bin, background, Rule", "rs_push, bg_update_if_due,", "rule_watch"),
                       ap=("Alert states", "ap_step,", "ap_step_window"), out=("Output", "rec_cb, arm_flush", "vehicle_command (uORB)"),
                       act=("Action", "log, or arm", "via commander"), tcn=("TCN score", "sep_tcn_prob()", ""),
                       tab=("Operating point,", "weight tables", "sep_init, sep_tcn_load")),

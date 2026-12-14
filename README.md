@@ -4,7 +4,11 @@ Code, hand labels, model weights and measurement records for
 
 > **Onboard solar energetic particle alerts: detection performance and computing cost on a flight computer and an AI co-processor**
 > Jeongin Yeo, Woncheol Joo, Seonho Lee, Yong-Jae Moon (Kyung Hee University)
-> Submitted to *Acta Astronautica*. DOI: _to be added_
+> Submitted to *Acta Astronautica*.
+
+[![DOI](https://zenodo.org/badge/github/1493692042.svg)](https://doi.org/10.5281/zenodo.25196792)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25196792 (this DOI always points to the latest version).
 
 Three onboard alert algorithms for solar energetic particle (SEP) events (Rule, TCN, Rule-gated TCN) run on one count-rate
 channel of the POES/Metop SEM-2 detector (omnidirectional P6). They are developed on five spacecraft (2013-2018), tested on

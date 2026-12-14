@@ -88,7 +88,7 @@ def main():
     xs = [M + i * (PW + GAP) for i in range(4)]
     # 패널 제목은 한 줄(둘째 줄 t2 는 None): 한 줄 폭 (c) 1.64·(d) 1.41 in < 칸 안 1.75 in(8 pt 굵게)
     TITLES = [("(a) Data and labeling", None, "Sec. 2"), ("(b) Detection algorithms", None, "Sec. 3"),
-              ("(c) Onboard hardware testbeds", None, "Sec. 4"), ("(d) Cross-detector transfer", None, "Sec. 5")]
+              ("(c) Onboard hardware testbeds", None, "Sec. 4"), ("(d) Transfer to other detectors", None, "Sec. 5")]
     for i, (x0, (t1, t2, sec)) in enumerate(zip(xs, TITLES)):
         ax.add_patch(FancyBboxPatch((x0, 0.03), PW, HP - 0.06, boxstyle="round,pad=0,rounding_size=0.05", fc="none", ec=S.LEG_EDGE, lw=lw))
         ax.text(x0 + 0.08, HP - 0.08, t1, ha="left", va="top", fontsize=fs, fontweight="bold", color=S.TEXT)
@@ -119,13 +119,13 @@ def main():
     ia.tick_params(labelsize=fs2, length=2, pad=1.5, width=lw)
     for sp in ia.spines.values():
         sp.set_linewidth(lw)
-    box(x0 + 0.1, 0.66, PW - 0.2, 0.44, "Development: 5 spacecraft", "2013–2018, 168 events", "Grouped 5-Fold CV")
-    box(x0 + 0.1, 0.12, PW - 0.2, 0.44, "Test: Metop-C", "2019–2026, 62 events", "unseen test spacecraft")  # 장비 이름(SEM-2)은 플롯 제목에
+    box(x0 + 0.1, 0.66, PW - 0.2, 0.44, "Development: 5 spacecraft", "2013–2018, 168 events", "Grouped 5-Fold cross-validation")
+    box(x0 + 0.1, 0.12, PW - 0.2, 0.44, "Test: Metop-C", "2019–2026, 62 events", "not used for tuning or training")  # 장비 이름(SEM-2)은 플롯 제목에
 
     # (b) 탐지 알고리즘: 공통 배경 → 세 알고리즘(병렬) → 사건 단위 지표
     x0 = xs[1]
     mid = bx[1] + bw / 2
-    box(bx[1], top - 0.4, bw, 0.4, "Daily background $m$, $s$", "shared search grid")
+    box(bx[1], top - 0.4, bw, 0.4, "Daily background $m$, $s$", "common search grid")
     arrow(mid, top - 0.4, mid, 1.72)
     group(bx[1], 0.66, bw, 1.06)                                     # 세 알고리즘 묶음(화살표가 한 상자가 아니라 묶음으로)
     ys = [1.53, 1.19, 0.85]                                          # 세 알고리즘(나란히, 0.06 간격)

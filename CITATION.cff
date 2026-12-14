@@ -17,7 +17,11 @@ authors:
     affiliation: "Kyung Hee University"
 license: BSD-3-Clause
 repository-code: "https://github.com/jeongin-yeo/onboard-sep-alert"
-version: "1.0.0"
+version: "1.0.1"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25196792
+    description: "Zenodo archive, all versions"
 preferred-citation:
   type: article
   title: "Onboard solar energetic particle alerts: detection performance and computing cost on a flight computer and an AI co-processor"
