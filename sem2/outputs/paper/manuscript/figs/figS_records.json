@@ -1,0 +1,294 @@
+{
+ "days": 10,
+ "sets": [
+  {
+   "n": 1,
+   "set": "Metop-A",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2012-09-28 03:00:00"
+   ],
+   "valid": 0.998
+  },
+  {
+   "n": 2,
+   "set": "Metop-B",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.994
+  },
+  {
+   "n": 3,
+   "set": "Metop-C",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.993
+  },
+  {
+   "n": 4,
+   "set": "NOAA-15",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.957
+  },
+  {
+   "n": 5,
+   "set": "NOAA-16",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2012-09-28 03:00:00"
+   ],
+   "valid": 0.994
+  },
+  {
+   "n": 6,
+   "set": "NOAA-17",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2012-09-28 03:00:00"
+   ],
+   "valid": 0.991
+  },
+  {
+   "n": 7,
+   "set": "NOAA-18",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.985
+  },
+  {
+   "n": 8,
+   "set": "NOAA-19",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.991
+  },
+  {
+   "n": 9,
+   "set": "PROBA-1",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.956
+  },
+  {
+   "n": 10,
+   "set": "REACH-136 W",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.892
+  },
+  {
+   "n": 11,
+   "set": "GPS ns56 P2",
+   "orbit": "MEO (GNSS)",
+   "group": "inside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.887
+  },
+  {
+   "n": 12,
+   "set": "INTEGRAL",
+   "orbit": "HEO",
+   "group": "outside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.967
+  },
+  {
+   "n": 13,
+   "set": "SOHO EPHIN",
+   "orbit": "L1",
+   "group": "outside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.966
+  },
+  {
+   "n": 14,
+   "set": "Herschel",
+   "orbit": "L2",
+   "group": "outside",
+   "excluded": false,
+   "noaa_begin": [
+    "2012-09-28 03:00:00"
+   ],
+   "valid": 1.0
+  },
+  {
+   "n": 15,
+   "set": "Planck",
+   "orbit": "L2",
+   "group": "outside",
+   "excluded": false,
+   "noaa_begin": [
+    "2012-09-28 03:00:00"
+   ],
+   "valid": 1.0
+  },
+  {
+   "n": 16,
+   "set": "CRaTER",
+   "orbit": "Moon",
+   "group": "outside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 1.0
+  },
+  {
+   "n": 17,
+   "set": "BioSentinel",
+   "orbit": "helio (trailing)",
+   "group": "outside",
+   "excluded": false,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.999
+  },
+  {
+   "n": 18,
+   "set": "SAMPEX",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": true,
+   "noaa_begin": [
+    "1992-10-30 19:20:00",
+    "1992-11-02 03:05:00"
+   ],
+   "valid": 0.998
+  },
+  {
+   "n": 19,
+   "set": "CIRBE |λm|≥45°",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": true,
+   "noaa_begin": [
+    "2024-07-23 03:00:00"
+   ],
+   "valid": 0.325
+  },
+  {
+   "n": 20,
+   "set": "CSSWE |λm|≥45°",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": true,
+   "noaa_begin": [
+    "2012-09-28 03:00:00"
+   ],
+   "valid": 0.021
+  },
+  {
+   "n": 21,
+   "set": "AeroCube-6 A",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": true,
+   "noaa_begin": [
+    "2014-09-11 02:40:00"
+   ],
+   "valid": 0.53
+  },
+  {
+   "n": 22,
+   "set": "AeroCube-6 B",
+   "orbit": "LEO",
+   "group": "inside",
+   "excluded": true,
+   "noaa_begin": [
+    "2014-09-11 02:40:00"
+   ],
+   "valid": 0.773
+  },
+  {
+   "n": 23,
+   "set": "STEREO-A",
+   "orbit": "helio (near Earth)",
+   "group": "outside",
+   "excluded": true,
+   "noaa_begin": [
+    "2024-06-08 02:55:00"
+   ],
+   "valid": 1.0
+  },
+  {
+   "n": 24,
+   "set": "STEREO-B",
+   "orbit": "helio (near Earth)",
+   "group": "outside",
+   "excluded": true,
+   "noaa_begin": [
+    "2006-12-06 15:55:00",
+    "2006-12-13 03:10:00"
+   ],
+   "valid": 1.0
+  },
+  {
+   "n": 25,
+   "set": "Rosetta",
+   "orbit": "helio (deep space)",
+   "group": "outside",
+   "excluded": true,
+   "noaa_begin": [
+    "2015-06-21 21:35:00",
+    "2015-06-26 03:50:00"
+   ],
+   "valid": 0.972
+  },
+  {
+   "n": 26,
+   "set": "Parker Solar Probe",
+   "orbit": "helio (inner)",
+   "group": "outside",
+   "excluded": true,
+   "noaa_begin": [
+    "2024-03-23 08:15:00"
+   ],
+   "valid": 1.0
+  }
+ ]
+}

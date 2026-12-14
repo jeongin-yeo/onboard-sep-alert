@@ -1,0 +1,38 @@
+# 손라벨 재선택 표 후보(소스 all5, 6-6_hand_select.py). params/ 의 카탈로그 표는 그대로 둔다.
+table: watchpoint
+sample_interval_s: {value: 2, unit: s, status: decided, note: '원래 표본 간격(L1a nc time_coverage_resolution = 2sec, Telescope ATBD)'}
+zero_frame_channel: {value: omni_p6, unit: null, status: decided, note: '계수 0 frame 기준 채널: 이 채널 15분 bin 의 유효 표본이 모두 0이면 그 tick 은 모든 채널 결측(정인 결정 a, 2026-10-05, 지시서 3장). 6기 전 기간 15구간 147 bin, 모두 22채널 0·HK_data
+    0'}
+watchpoints:
+  omni_p6:
+    bg_window_days: {value: 1, unit: day, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k1·N5, F1 0.716'}
+    k: {value: 1, unit: dimensionless, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k1·N5, F1 0.716'}
+    quantum: {value: 0.5, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0011111111111111111, unit: '#/s', status: decided, note: 1계수 해상도 = quantum × sample_interval_s ÷ (bin_minutes × 60) = 0.5 × 2 ÷ 900}
+  pro_tel0_p5:
+    bg_window_days: {value: 1, unit: day, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k5·N5, F1 0.528'}
+    k: {value: 5, unit: dimensionless, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k5·N5, F1 0.528'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+  pro_tel90_p5:
+    bg_window_days: {value: 1, unit: day, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k5·N5, F1 0.535'}
+    k: {value: 5, unit: dimensionless, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k5·N5, F1 0.535'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+  ele_tel0_e3:
+    bg_window_days: {value: 1, unit: day, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k3·N5, F1 0.258'}
+    k: {value: 3, unit: dimensionless, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W1·k3·N5, F1 0.258'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+  ele_tel90_e3:
+    bg_window_days: {value: 15, unit: day, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W15·k3·N4, F1 0.079'}
+    k: {value: 3, unit: dimensionless, status: UNDECIDED, note: '손라벨 재선택 후보(labels-v1, 6장 선택 규칙): W15·k3·N4, F1 0.079'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+basis:
+  status: 손라벨 기준 선택(labels-v1)
+  grid_csv_sha256: 84a56250b5d7a191b036d10c1bd5b0d7dd4b05b5ea73e506d54d587c72ac5b48
+  selection_rule: F1 → FP/유효 관측일 → N → W → k(지시서 6장)
+  made_by_git: {commit: acf2552b5d395138c9e6cfa7a03e567826e33e52, branch: exp-c-acta, dirty: true}
+  catalogue_table: params\all5
+  selection_source: pooled5

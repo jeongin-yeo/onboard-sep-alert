@@ -1,0 +1,1554 @@
+{
+ "rows": 75,
+ "arm": 39,
+ "accepted": 39,
+ "timesync_sign": 0,
+ "timesync_consistent_rows": 45,
+ "arm_ticks": [
+  1645040700000,
+  1657421100000,
+  1689482700000,
+  1689648300000,
+  1690240500000,
+  1690589700000,
+  1704187800000,
+  1715306400000,
+  1716303600000,
+  1729942200000,
+  1755911700000,
+  1756729800000,
+  1787344200000
+ ],
+ "reference_alert_starts": null,
+ "reference_alert_ends": null,
+ "arm_tick_matches_reference": true,
+ "case_check": [
+  {
+   "run": "20261213_182325_small_rep1",
+   "case": "small",
+   "rep": 1,
+   "arm_ticks": [
+    1657421100000
+   ],
+   "expected": [
+    1657421100000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_182501_large_rep1",
+   "case": "large",
+   "rep": 1,
+   "arm_ticks": [
+    1729942200000
+   ],
+   "expected": [
+    1729942200000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_182804_double_rep1",
+   "case": "double",
+   "rep": 1,
+   "arm_ticks": [
+    1755911700000,
+    1756729800000
+   ],
+   "expected": [
+    1755911700000,
+    1756729800000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_183131_triple_rep1",
+   "case": "triple",
+   "rep": 1,
+   "arm_ticks": [
+    1715306400000,
+    1716303600000
+   ],
+   "expected": [
+    1715306400000,
+    1716303600000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_183437_cluster_rep1",
+   "case": "cluster",
+   "rep": 1,
+   "arm_ticks": [
+    1689482700000,
+    1689648300000,
+    1690240500000,
+    1690589700000
+   ],
+   "expected": [
+    1689482700000,
+    1689648300000,
+    1690240500000,
+    1690589700000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_183843_missed_rep1",
+   "case": "missed",
+   "rep": 1,
+   "arm_ticks": [
+    1704187800000
+   ],
+   "expected": [
+    1704187800000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_184113_false_alarm_rep1",
+   "case": "false_alarm",
+   "rep": 1,
+   "arm_ticks": [
+    1645040700000
+   ],
+   "expected": [
+    1645040700000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_184255_gap_rep1",
+   "case": "gap",
+   "rep": 1,
+   "arm_ticks": [
+    1787344200000
+   ],
+   "expected": [
+    1787344200000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_184810_small_rep2",
+   "case": "small",
+   "rep": 2,
+   "arm_ticks": [
+    1657421100000
+   ],
+   "expected": [
+    1657421100000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_184952_large_rep2",
+   "case": "large",
+   "rep": 2,
+   "arm_ticks": [
+    1729942200000
+   ],
+   "expected": [
+    1729942200000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_185258_double_rep2",
+   "case": "double",
+   "rep": 2,
+   "arm_ticks": [
+    1755911700000,
+    1756729800000
+   ],
+   "expected": [
+    1755911700000,
+    1756729800000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_185623_triple_rep2",
+   "case": "triple",
+   "rep": 2,
+   "arm_ticks": [
+    1715306400000,
+    1716303600000
+   ],
+   "expected": [
+    1715306400000,
+    1716303600000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_185928_cluster_rep2",
+   "case": "cluster",
+   "rep": 2,
+   "arm_ticks": [
+    1689482700000,
+    1689648300000,
+    1690240500000,
+    1690589700000
+   ],
+   "expected": [
+    1689482700000,
+    1689648300000,
+    1690240500000,
+    1690589700000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_190328_missed_rep2",
+   "case": "missed",
+   "rep": 2,
+   "arm_ticks": [
+    1704187800000
+   ],
+   "expected": [
+    1704187800000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_190555_false_alarm_rep2",
+   "case": "false_alarm",
+   "rep": 2,
+   "arm_ticks": [
+    1645040700000
+   ],
+   "expected": [
+    1645040700000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_190737_gap_rep2",
+   "case": "gap",
+   "rep": 2,
+   "arm_ticks": [
+    1787344200000
+   ],
+   "expected": [
+    1787344200000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_191248_small_rep3",
+   "case": "small",
+   "rep": 3,
+   "arm_ticks": [
+    1657421100000
+   ],
+   "expected": [
+    1657421100000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_191428_large_rep3",
+   "case": "large",
+   "rep": 3,
+   "arm_ticks": [
+    1729942200000
+   ],
+   "expected": [
+    1729942200000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_191734_double_rep3",
+   "case": "double",
+   "rep": 3,
+   "arm_ticks": [
+    1755911700000,
+    1756729800000
+   ],
+   "expected": [
+    1755911700000,
+    1756729800000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_192058_triple_rep3",
+   "case": "triple",
+   "rep": 3,
+   "arm_ticks": [
+    1715306400000,
+    1716303600000
+   ],
+   "expected": [
+    1715306400000,
+    1716303600000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_192404_cluster_rep3",
+   "case": "cluster",
+   "rep": 3,
+   "arm_ticks": [
+    1689482700000,
+    1689648300000,
+    1690240500000,
+    1690589700000
+   ],
+   "expected": [
+    1689482700000,
+    1689648300000,
+    1690240500000,
+    1690589700000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_192804_missed_rep3",
+   "case": "missed",
+   "rep": 3,
+   "arm_ticks": [
+    1704187800000
+   ],
+   "expected": [
+    1704187800000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_193031_false_alarm_rep3",
+   "case": "false_alarm",
+   "rep": 3,
+   "arm_ticks": [
+    1645040700000
+   ],
+   "expected": [
+    1645040700000
+   ],
+   "match": true
+  },
+  {
+   "run": "20261213_193210_gap_rep3",
+   "case": "gap",
+   "rep": 3,
+   "arm_ticks": [
+    1787344200000
+   ],
+   "expected": [
+    1787344200000
+   ],
+   "match": true
+  }
+ ],
+ "arm_stages": {
+  "rx_to_decision_us": {
+   "n": 39,
+   "median": 29042.720794677734,
+   "min": 18958.091735839844,
+   "max": 35480.02243041992
+  },
+  "decision_to_sc_us": {
+   "n": 39,
+   "median": 1246.2139129638672,
+   "min": 880.4798126220703,
+   "max": 1886.129379272461
+  },
+  "decision_to_command_us": {
+   "n": 39,
+   "median": 1826.7631530761719,
+   "min": 1070.7378387451172,
+   "max": 2994.060516357422
+  },
+  "command_to_ack_us": {
+   "n": 39,
+   "median": 11462.211608886719,
+   "min": 1049.041748046875,
+   "max": 348464.2505645752
+  },
+  "decision_to_status_us": {
+   "n": 39,
+   "median": 13141.393661499023,
+   "min": 2756.1187744140625,
+   "max": 350512.7429962158
+  },
+  "decision_to_seen_us": {
+   "n": 39,
+   "median": 16936.540603637695,
+   "min": 8889.913558959961,
+   "max": 353290.319442749
+  },
+  "command_to_ack_rx_us": {
+   "n": 39,
+   "median": 15040.397644042969,
+   "min": 7337.093353271484,
+   "max": 351741.7907714844
+  },
+  "ack_to_status_px4_us": {
+   "n": 39,
+   "median": 11.0,
+   "min": 5.0,
+   "max": 81.0
+  },
+  "timesync_rtt_us": {
+   "n": 39,
+   "median": 808.0,
+   "min": 439.0,
+   "max": 1858.0
+  }
+ },
+ "disarm_stages": {
+  "decision_to_command_us": {
+   "n": 9,
+   "median": 1775.979995727539,
+   "min": 1438.8561248779297,
+   "max": 2478.8379669189453
+  },
+  "command_to_ack_us": {
+   "n": 9,
+   "median": 10843.753814697266,
+   "min": 3013.61083984375,
+   "max": 16157.388687133789
+  },
+  "decision_to_status_us": {
+   "n": 9,
+   "median": 12722.253799438477,
+   "min": 4463.434219360352,
+   "max": 18646.240234375
+  },
+  "decision_to_seen_us": {
+   "n": 9,
+   "median": 14904.499053955078,
+   "min": 10691.404342651367,
+   "max": 21455.764770507812
+  }
+ },
+ "all": [
+  {
+   "cycle": "20261213_182325_small_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1657421100000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 35480.02243041992,
+   "decision_to_sc_us": 1632.2135925292969,
+   "decision_to_command_us": 2416.1338806152344,
+   "command_to_ack_us": 7347.345352172852,
+   "decision_to_status_us": 9768.486022949219,
+   "decision_to_seen_us": 13947.96371459961,
+   "command_to_ack_rx_us": 12020.587921142578,
+   "ack_to_status_px4_us": 5.0,
+   "timesync_rtt_us": 512.0
+  },
+  {
+   "cycle": "20261213_182325_small_rep1",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1657451700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 26008.60595703125,
+   "decision_to_sc_us": 943.4223175048828,
+   "decision_to_command_us": 1499.6528625488281,
+   "command_to_ack_us": 5404.949188232422,
+   "decision_to_status_us": 6914.377212524414,
+   "decision_to_seen_us": 10691.404342651367,
+   "command_to_ack_rx_us": 9661.436080932617,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 590.0
+  },
+  {
+   "cycle": "20261213_182501_large_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1729942200000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29145.240783691406,
+   "decision_to_sc_us": 1008.0337524414062,
+   "decision_to_command_us": 1742.3629760742188,
+   "command_to_ack_us": 11722.326278686523,
+   "decision_to_status_us": 13469.696044921875,
+   "decision_to_seen_us": 16753.196716308594,
+   "command_to_ack_rx_us": 15508.413314819336,
+   "ack_to_status_px4_us": 5.0,
+   "timesync_rtt_us": 1296.0
+  },
+  {
+   "cycle": "20261213_182501_large_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1730610900000,
+   "ack_result": null,
+   "rx_to_decision_us": 30560.731887817383,
+   "decision_to_sc_us": 1050.2338409423828,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_182804_double_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1755911700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30369.997024536133,
+   "decision_to_sc_us": 1060.9626770019531,
+   "decision_to_command_us": 1774.0726470947266,
+   "command_to_ack_us": 7354.259490966797,
+   "decision_to_status_us": 9139.299392700195,
+   "decision_to_seen_us": 15941.381454467773,
+   "command_to_ack_rx_us": 14648.199081420898,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 899.0
+  },
+  {
+   "cycle": "20261213_182804_double_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1756460700000,
+   "ack_result": null,
+   "rx_to_decision_us": 29614.21012878418,
+   "decision_to_sc_us": 1368.2842254638672,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_182804_double_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1756729800000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 32368.183135986328,
+   "decision_to_sc_us": 1282.4535369873047,
+   "decision_to_command_us": 1826.7631530761719,
+   "command_to_ack_us": 2200.3650665283203,
+   "decision_to_status_us": 4034.9960327148438,
+   "decision_to_seen_us": 11779.069900512695,
+   "command_to_ack_rx_us": 10438.44223022461,
+   "ack_to_status_px4_us": 8.0,
+   "timesync_rtt_us": 769.0
+  },
+  {
+   "cycle": "20261213_182804_double_rep1",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1756770300000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28997.89810180664,
+   "decision_to_sc_us": 1271.2478637695312,
+   "decision_to_command_us": 1803.3981323242188,
+   "command_to_ack_us": 5651.4739990234375,
+   "decision_to_status_us": 7466.07780456543,
+   "decision_to_seen_us": 14904.499053955078,
+   "command_to_ack_rx_us": 13637.542724609375,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 738.0
+  },
+  {
+   "cycle": "20261213_183131_triple_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1715306400000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28319.597244262695,
+   "decision_to_sc_us": 1713.5143280029297,
+   "decision_to_command_us": 2454.519271850586,
+   "command_to_ack_us": 5661.725997924805,
+   "decision_to_status_us": 8127.2125244140625,
+   "decision_to_seen_us": 17069.578170776367,
+   "command_to_ack_rx_us": 13076.7822265625,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 1198.0
+  },
+  {
+   "cycle": "20261213_183131_triple_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1716021900000,
+   "ack_result": null,
+   "rx_to_decision_us": 28813.36212158203,
+   "decision_to_sc_us": 1674.1752624511719,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_183131_triple_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1716303600000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29338.836669921875,
+   "decision_to_sc_us": 986.8144989013672,
+   "decision_to_command_us": 1524.6868133544922,
+   "command_to_ack_us": 9212.017059326172,
+   "decision_to_status_us": 10746.71745300293,
+   "decision_to_seen_us": 16097.784042358398,
+   "command_to_ack_rx_us": 15040.397644042969,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 653.0
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1689482700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 26331.663131713867,
+   "decision_to_sc_us": 1551.6281127929688,
+   "decision_to_command_us": 2259.492874145508,
+   "command_to_ack_us": 12071.609497070312,
+   "decision_to_status_us": 14341.115951538086,
+   "decision_to_seen_us": 19138.336181640625,
+   "command_to_ack_rx_us": 17604.589462280273,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 661.0
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1689599700000,
+   "ack_result": null,
+   "rx_to_decision_us": 26858.091354370117,
+   "decision_to_sc_us": 990.8676147460938,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1689648300000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 20120.38230895996,
+   "decision_to_sc_us": 880.4798126220703,
+   "decision_to_command_us": 1070.7378387451172,
+   "command_to_ack_us": 5125.522613525391,
+   "decision_to_status_us": 6207.22770690918,
+   "decision_to_seen_us": 10480.642318725586,
+   "command_to_ack_rx_us": 9885.072708129883,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 605.0
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1689907500000,
+   "ack_result": null,
+   "rx_to_decision_us": 27918.577194213867,
+   "decision_to_sc_us": 1221.6567993164062,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1690240500000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 27531.62384033203,
+   "decision_to_sc_us": 1095.5333709716797,
+   "decision_to_command_us": 1684.6656799316406,
+   "command_to_ack_us": 3837.8238677978516,
+   "decision_to_status_us": 5532.503128051758,
+   "decision_to_seen_us": 9274.721145629883,
+   "command_to_ack_rx_us": 8121.252059936523,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 709.0
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1690517700000,
+   "ack_result": null,
+   "rx_to_decision_us": 31452.417373657227,
+   "decision_to_sc_us": 1382.3509216308594,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1690589700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30633.211135864258,
+   "decision_to_sc_us": 991.3444519042969,
+   "decision_to_command_us": 1557.1117401123047,
+   "command_to_ack_us": 12290.239334106445,
+   "decision_to_status_us": 13858.556747436523,
+   "decision_to_seen_us": 16232.490539550781,
+   "command_to_ack_rx_us": 15173.673629760742,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 1318.0
+  },
+  {
+   "cycle": "20261213_183437_cluster_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1690812900000,
+   "ack_result": null,
+   "rx_to_decision_us": 29207.468032836914,
+   "decision_to_sc_us": 1011.6100311279297,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_183843_missed_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1704187800000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 27471.78077697754,
+   "decision_to_sc_us": 1886.129379272461,
+   "decision_to_command_us": 2994.060516357422,
+   "command_to_ack_us": 19394.636154174805,
+   "decision_to_status_us": 22399.6639251709,
+   "decision_to_seen_us": 25487.422943115234,
+   "command_to_ack_rx_us": 20977.497100830078,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 1264.0
+  },
+  {
+   "cycle": "20261213_183843_missed_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1704597300000,
+   "ack_result": null,
+   "rx_to_decision_us": 29562.23487854004,
+   "decision_to_sc_us": 1078.6056518554688,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_184113_false_alarm_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1645040700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 27294.87419128418,
+   "decision_to_sc_us": 949.6212005615234,
+   "decision_to_command_us": 1674.1752624511719,
+   "command_to_ack_us": 19964.933395385742,
+   "decision_to_status_us": 21645.069122314453,
+   "decision_to_seen_us": 21980.04722595215,
+   "command_to_ack_rx_us": 20806.074142456055,
+   "ack_to_status_px4_us": 6.0,
+   "timesync_rtt_us": 1193.0
+  },
+  {
+   "cycle": "20261213_184113_false_alarm_rep1",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1645097400000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28132.200241088867,
+   "decision_to_sc_us": 929.8324584960938,
+   "decision_to_command_us": 1585.9603881835938,
+   "command_to_ack_us": 11266.231536865234,
+   "decision_to_status_us": 12863.397598266602,
+   "decision_to_seen_us": 13561.487197875977,
+   "command_to_ack_rx_us": 10415.55404663086,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 509.0
+  },
+  {
+   "cycle": "20261213_184255_gap_rep1",
+   "event": "ARM_CMD",
+   "t_end_ms": 1787344200000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 27735.233306884766,
+   "decision_to_sc_us": 1056.9095611572266,
+   "decision_to_command_us": 1708.7459564208984,
+   "command_to_ack_us": 23218.870162963867,
+   "decision_to_status_us": 24937.62969970703,
+   "decision_to_seen_us": 23622.03598022461,
+   "command_to_ack_rx_us": 22387.50457763672,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 765.0
+  },
+  {
+   "cycle": "20261213_184255_gap_rep1",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1787634900000,
+   "ack_result": null,
+   "rx_to_decision_us": 19193.410873413086,
+   "decision_to_sc_us": 1170.3968048095703,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_184810_small_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1657421100000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30295.133590698242,
+   "decision_to_sc_us": 1120.8057403564453,
+   "decision_to_command_us": 1726.388931274414,
+   "command_to_ack_us": 17360.925674438477,
+   "decision_to_status_us": 19098.281860351562,
+   "decision_to_seen_us": 18661.975860595703,
+   "command_to_ack_rx_us": 17442.941665649414,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 461.0
+  },
+  {
+   "cycle": "20261213_184810_small_rep2",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1657451700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29663.3243560791,
+   "decision_to_sc_us": 1003.0269622802734,
+   "decision_to_command_us": 1551.3896942138672,
+   "command_to_ack_us": 15839.576721191406,
+   "decision_to_status_us": 17401.933670043945,
+   "decision_to_seen_us": 17942.190170288086,
+   "command_to_ack_rx_us": 16944.169998168945,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 693.0
+  },
+  {
+   "cycle": "20261213_184952_large_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1729942200000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28579.4734954834,
+   "decision_to_sc_us": 1738.3098602294922,
+   "decision_to_command_us": 2471.2085723876953,
+   "command_to_ack_us": 12948.51303100586,
+   "decision_to_status_us": 15430.927276611328,
+   "decision_to_seen_us": 16936.540603637695,
+   "command_to_ack_rx_us": 12851.238250732422,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 606.0
+  },
+  {
+   "cycle": "20261213_184952_large_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1730610900000,
+   "ack_result": null,
+   "rx_to_decision_us": 28118.610382080078,
+   "decision_to_sc_us": 1039.743423461914,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_185258_double_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1755911700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29542.922973632812,
+   "decision_to_sc_us": 1497.507095336914,
+   "decision_to_command_us": 2219.9153900146484,
+   "command_to_ack_us": 16146.89826965332,
+   "decision_to_status_us": 18374.919891357422,
+   "decision_to_seen_us": 19730.567932128906,
+   "command_to_ack_rx_us": 17989.397048950195,
+   "ack_to_status_px4_us": 8.0,
+   "timesync_rtt_us": 564.0
+  },
+  {
+   "cycle": "20261213_185258_double_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1756460700000,
+   "ack_result": null,
+   "rx_to_decision_us": 28302.431106567383,
+   "decision_to_sc_us": 907.89794921875,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_185258_double_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1756729800000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 26583.433151245117,
+   "decision_to_sc_us": 1649.618148803711,
+   "decision_to_command_us": 2172.231674194336,
+   "command_to_ack_us": 12432.336807250977,
+   "decision_to_status_us": 14633.417129516602,
+   "decision_to_seen_us": 17884.96971130371,
+   "command_to_ack_rx_us": 14258.623123168945,
+   "ack_to_status_px4_us": 29.0,
+   "timesync_rtt_us": 1123.0
+  },
+  {
+   "cycle": "20261213_185258_double_rep2",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1756770300000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28472.900390625,
+   "decision_to_sc_us": 970.1251983642578,
+   "decision_to_command_us": 1775.979995727539,
+   "command_to_ack_us": 10823.965072631836,
+   "decision_to_status_us": 12631.893157958984,
+   "decision_to_seen_us": 13821.840286254883,
+   "command_to_ack_rx_us": 12514.114379882812,
+   "ack_to_status_px4_us": 32.0,
+   "timesync_rtt_us": 1051.0
+  },
+  {
+   "cycle": "20261213_185623_triple_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1715306400000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 31144.380569458008,
+   "decision_to_sc_us": 1312.255859375,
+   "decision_to_command_us": 2031.564712524414,
+   "command_to_ack_us": 4538.059234619141,
+   "decision_to_status_us": 6580.591201782227,
+   "decision_to_seen_us": 8889.913558959961,
+   "command_to_ack_rx_us": 7337.093353271484,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 934.0
+  },
+  {
+   "cycle": "20261213_185623_triple_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1716021900000,
+   "ack_result": null,
+   "rx_to_decision_us": 29192.209243774414,
+   "decision_to_sc_us": 1594.7818756103516,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_185623_triple_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1716303600000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30417.919158935547,
+   "decision_to_sc_us": 979.6619415283203,
+   "decision_to_command_us": 1574.5162963867188,
+   "command_to_ack_us": 9514.093399047852,
+   "decision_to_status_us": 11099.576950073242,
+   "decision_to_seen_us": 12714.147567749023,
+   "command_to_ack_rx_us": 11598.825454711914,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 1476.0
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1689482700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28886.31820678711,
+   "decision_to_sc_us": 951.0517120361328,
+   "decision_to_command_us": 1671.0758209228516,
+   "command_to_ack_us": 11462.211608886719,
+   "decision_to_status_us": 13141.393661499023,
+   "decision_to_seen_us": 15644.78874206543,
+   "command_to_ack_rx_us": 14472.007751464844,
+   "ack_to_status_px4_us": 8.0,
+   "timesync_rtt_us": 463.0
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1689599700000,
+   "ack_result": null,
+   "rx_to_decision_us": 28365.612030029297,
+   "decision_to_sc_us": 1009.2258453369141,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1689648300000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28553.72428894043,
+   "decision_to_sc_us": 1194.9539184570312,
+   "decision_to_command_us": 1802.206039428711,
+   "command_to_ack_us": 14112.94937133789,
+   "decision_to_status_us": 15942.33512878418,
+   "decision_to_seen_us": 18635.51139831543,
+   "command_to_ack_rx_us": 17318.9640045166,
+   "ack_to_status_px4_us": 27.0,
+   "timesync_rtt_us": 439.0
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1689907500000,
+   "ack_result": null,
+   "rx_to_decision_us": 27798.891067504883,
+   "decision_to_sc_us": 1184.225082397461,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1690240500000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 32187.938690185547,
+   "decision_to_sc_us": 1466.7510986328125,
+   "decision_to_command_us": 2013.2064819335938,
+   "command_to_ack_us": 16753.9119720459,
+   "decision_to_status_us": 18848.180770874023,
+   "decision_to_seen_us": 21311.99836730957,
+   "command_to_ack_rx_us": 19810.43815612793,
+   "ack_to_status_px4_us": 81.0,
+   "timesync_rtt_us": 814.0
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1690517700000,
+   "ack_result": null,
+   "rx_to_decision_us": 29568.910598754883,
+   "decision_to_sc_us": 1401.662826538086,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1690589700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 22254.70542907715,
+   "decision_to_sc_us": 927.4482727050781,
+   "decision_to_command_us": 1104.116439819336,
+   "command_to_ack_us": 7229.56657409668,
+   "decision_to_status_us": 8344.888687133789,
+   "decision_to_seen_us": 11457.204818725586,
+   "command_to_ack_rx_us": 10834.693908691406,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 878.0
+  },
+  {
+   "cycle": "20261213_185928_cluster_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1690812900000,
+   "ack_result": null,
+   "rx_to_decision_us": 29974.699020385742,
+   "decision_to_sc_us": 1128.1967163085938,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_190328_missed_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1704187800000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28435.468673706055,
+   "decision_to_sc_us": 1836.2998962402344,
+   "decision_to_command_us": 2589.2257690429688,
+   "command_to_ack_us": 8185.625076293945,
+   "decision_to_status_us": 10779.857635498047,
+   "decision_to_seen_us": 13896.942138671875,
+   "command_to_ack_rx_us": 11824.846267700195,
+   "ack_to_status_px4_us": 5.0,
+   "timesync_rtt_us": 1378.0
+  },
+  {
+   "cycle": "20261213_190328_missed_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1704597300000,
+   "ack_result": null,
+   "rx_to_decision_us": 30517.578125,
+   "decision_to_sc_us": 1230.001449584961,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_190555_false_alarm_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1645040700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30792.4747467041,
+   "decision_to_sc_us": 1332.7598571777344,
+   "decision_to_command_us": 2065.420150756836,
+   "command_to_ack_us": 13899.32632446289,
+   "decision_to_status_us": 15975.713729858398,
+   "decision_to_seen_us": 19062.99591064453,
+   "command_to_ack_rx_us": 17539.024353027344,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 1858.0
+  },
+  {
+   "cycle": "20261213_190555_false_alarm_rep2",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1645097400000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30805.349349975586,
+   "decision_to_sc_us": 1461.5058898925781,
+   "decision_to_command_us": 2478.8379669189453,
+   "command_to_ack_us": 16157.388687133789,
+   "decision_to_status_us": 18646.240234375,
+   "decision_to_seen_us": 21455.764770507812,
+   "command_to_ack_rx_us": 19575.119018554688,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 586.0
+  },
+  {
+   "cycle": "20261213_190737_gap_rep2",
+   "event": "ARM_CMD",
+   "t_end_ms": 1787344200000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29001.474380493164,
+   "decision_to_sc_us": 1304.8648834228516,
+   "decision_to_command_us": 2033.9488983154297,
+   "command_to_ack_us": 8550.405502319336,
+   "decision_to_status_us": 10595.321655273438,
+   "decision_to_seen_us": 13713.12141418457,
+   "command_to_ack_rx_us": 12169.361114501953,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 808.0
+  },
+  {
+   "cycle": "20261213_190737_gap_rep2",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1787634900000,
+   "ack_result": null,
+   "rx_to_decision_us": 20695.924758911133,
+   "decision_to_sc_us": 1096.0102081298828,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_191248_small_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1657421100000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 31948.328018188477,
+   "decision_to_sc_us": 1026.6304016113281,
+   "decision_to_command_us": 1730.4420471191406,
+   "command_to_ack_us": 11832.475662231445,
+   "decision_to_status_us": 13570.785522460938,
+   "decision_to_seen_us": 15785.932540893555,
+   "command_to_ack_rx_us": 14558.076858520508,
+   "ack_to_status_px4_us": 8.0,
+   "timesync_rtt_us": 628.0
+  },
+  {
+   "cycle": "20261213_191248_small_rep3",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1657451700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30823.469161987305,
+   "decision_to_sc_us": 1343.0118560791016,
+   "decision_to_command_us": 1867.532730102539,
+   "command_to_ack_us": 10843.753814697266,
+   "decision_to_status_us": 12722.253799438477,
+   "decision_to_seen_us": 15263.080596923828,
+   "command_to_ack_rx_us": 13855.695724487305,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 1093.0
+  },
+  {
+   "cycle": "20261213_191428_large_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1729942200000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28253.555297851562,
+   "decision_to_sc_us": 1553.7738800048828,
+   "decision_to_command_us": 2249.9561309814453,
+   "command_to_ack_us": 13671.398162841797,
+   "decision_to_status_us": 15932.559967041016,
+   "decision_to_seen_us": 17934.322357177734,
+   "command_to_ack_rx_us": 16167.402267456055,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 767.0
+  },
+  {
+   "cycle": "20261213_191428_large_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1730610900000,
+   "ack_result": null,
+   "rx_to_decision_us": 28762.102127075195,
+   "decision_to_sc_us": 1004.2190551757812,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_191734_double_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1755911700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30220.746994018555,
+   "decision_to_sc_us": 1355.886459350586,
+   "decision_to_command_us": 2040.6246185302734,
+   "command_to_ack_us": 14964.34211730957,
+   "decision_to_status_us": 17014.026641845703,
+   "decision_to_seen_us": 21536.827087402344,
+   "command_to_ack_rx_us": 19987.58316040039,
+   "ack_to_status_px4_us": 9.0,
+   "timesync_rtt_us": 1160.0
+  },
+  {
+   "cycle": "20261213_191734_double_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1756460700000,
+   "ack_result": null,
+   "rx_to_decision_us": 28225.183486938477,
+   "decision_to_sc_us": 1116.2757873535156,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_191734_double_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1756729800000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 31055.927276611328,
+   "decision_to_sc_us": 1447.2007751464844,
+   "decision_to_command_us": 2015.829086303711,
+   "command_to_ack_us": 10020.017623901367,
+   "decision_to_status_us": 12046.81396484375,
+   "decision_to_seen_us": 20815.372467041016,
+   "command_to_ack_rx_us": 19441.604614257812,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 864.0
+  },
+  {
+   "cycle": "20261213_191734_double_rep3",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1756770300000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 27769.56558227539,
+   "decision_to_sc_us": 910.0437164306641,
+   "decision_to_command_us": 1438.8561248779297,
+   "command_to_ack_us": 3013.61083984375,
+   "decision_to_status_us": 4463.434219360352,
+   "decision_to_seen_us": 12491.941452026367,
+   "command_to_ack_rx_us": 11509.65690612793,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 625.0
+  },
+  {
+   "cycle": "20261213_192058_triple_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1715306400000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28692.72232055664,
+   "decision_to_sc_us": 1022.3388671875,
+   "decision_to_command_us": 1780.9867858886719,
+   "command_to_ack_us": 6626.367568969727,
+   "decision_to_status_us": 8417.367935180664,
+   "decision_to_seen_us": 18767.118453979492,
+   "command_to_ack_rx_us": 17473.936080932617,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 1172.0
+  },
+  {
+   "cycle": "20261213_192058_triple_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1716021900000,
+   "ack_result": null,
+   "rx_to_decision_us": 30361.413955688477,
+   "decision_to_sc_us": 1065.969467163086,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_192058_triple_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1716303600000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29064.178466796875,
+   "decision_to_sc_us": 1027.3456573486328,
+   "decision_to_command_us": 1585.7219696044922,
+   "command_to_ack_us": 3087.759017944336,
+   "decision_to_status_us": 4681.587219238281,
+   "decision_to_seen_us": 15386.819839477539,
+   "command_to_ack_rx_us": 14264.345169067383,
+   "ack_to_status_px4_us": 8.0,
+   "timesync_rtt_us": 784.0
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1689482700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29042.720794677734,
+   "decision_to_sc_us": 992.7749633789062,
+   "decision_to_command_us": 1700.8781433105469,
+   "command_to_ack_us": 1049.041748046875,
+   "decision_to_status_us": 2756.1187744140625,
+   "decision_to_seen_us": 13494.491577148438,
+   "command_to_ack_rx_us": 12329.578399658203,
+   "ack_to_status_px4_us": 6.0,
+   "timesync_rtt_us": 1349.0
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1689599700000,
+   "ack_result": null,
+   "rx_to_decision_us": 28939.247131347656,
+   "decision_to_sc_us": 953.9127349853516,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1689648300000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29291.629791259766,
+   "decision_to_sc_us": 1650.094985961914,
+   "decision_to_command_us": 2217.0543670654297,
+   "command_to_ack_us": 5457.639694213867,
+   "decision_to_status_us": 7685.661315917969,
+   "decision_to_seen_us": 19175.52947998047,
+   "command_to_ack_rx_us": 17448.18687438965,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 1327.0
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1689907500000,
+   "ack_result": null,
+   "rx_to_decision_us": 29484.033584594727,
+   "decision_to_sc_us": 1410.7227325439453,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1690240500000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 29079.675674438477,
+   "decision_to_sc_us": 1362.8005981445312,
+   "decision_to_command_us": 1908.3023071289062,
+   "command_to_ack_us": 4106.760025024414,
+   "decision_to_status_us": 6025.075912475586,
+   "decision_to_seen_us": 14906.167984008789,
+   "command_to_ack_rx_us": 13529.777526855469,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 994.0
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1690517700000,
+   "ack_result": null,
+   "rx_to_decision_us": 32132.14874267578,
+   "decision_to_sc_us": 1333.7135314941406,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1690589700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 30339.956283569336,
+   "decision_to_sc_us": 1175.6420135498047,
+   "decision_to_command_us": 1739.501953125,
+   "command_to_ack_us": 3409.147262573242,
+   "decision_to_status_us": 5177.497863769531,
+   "decision_to_seen_us": 13579.368591308594,
+   "command_to_ack_rx_us": 12335.777282714844,
+   "ack_to_status_px4_us": 29.0,
+   "timesync_rtt_us": 714.0
+  },
+  {
+   "cycle": "20261213_192404_cluster_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1690812900000,
+   "ack_result": null,
+   "rx_to_decision_us": 17976.52244567871,
+   "decision_to_sc_us": 1326.3225555419922,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_192804_missed_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1704187800000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 27462.72087097168,
+   "decision_to_sc_us": 1785.9935760498047,
+   "decision_to_command_us": 2522.4685668945312,
+   "command_to_ack_us": 11955.26123046875,
+   "decision_to_status_us": 14487.743377685547,
+   "decision_to_seen_us": 20487.308502197266,
+   "command_to_ack_rx_us": 18472.43309020996,
+   "ack_to_status_px4_us": 10.0,
+   "timesync_rtt_us": 590.0
+  },
+  {
+   "cycle": "20261213_192804_missed_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1704597300000,
+   "ack_result": null,
+   "rx_to_decision_us": 27570.486068725586,
+   "decision_to_sc_us": 1202.1064758300781,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  },
+  {
+   "cycle": "20261213_193031_false_alarm_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1645040700000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 18958.091735839844,
+   "decision_to_sc_us": 1246.2139129638672,
+   "decision_to_command_us": 2037.5251770019531,
+   "command_to_ack_us": 348464.2505645752,
+   "decision_to_status_us": 350512.7429962158,
+   "decision_to_seen_us": 353290.319442749,
+   "command_to_ack_rx_us": 351741.7907714844,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 610.0
+  },
+  {
+   "cycle": "20261213_193031_false_alarm_rep3",
+   "event": "DISARM_CMD",
+   "t_end_ms": 1645097400000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28341.53175354004,
+   "decision_to_sc_us": 1178.9798736572266,
+   "decision_to_command_us": 1789.8082733154297,
+   "command_to_ack_us": 13668.060302734375,
+   "decision_to_status_us": 15468.835830688477,
+   "decision_to_seen_us": 17773.38981628418,
+   "command_to_ack_rx_us": 16533.13636779785,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 693.0
+  },
+  {
+   "cycle": "20261213_193210_gap_rep3",
+   "event": "ARM_CMD",
+   "t_end_ms": 1787344200000,
+   "ack_result": 0.0,
+   "rx_to_decision_us": 28134.584426879883,
+   "decision_to_sc_us": 1090.0497436523438,
+   "decision_to_command_us": 1790.5235290527344,
+   "command_to_ack_us": 17410.755157470703,
+   "decision_to_status_us": 19212.24594116211,
+   "decision_to_seen_us": 20095.8251953125,
+   "command_to_ack_rx_us": 18828.630447387695,
+   "ack_to_status_px4_us": 11.0,
+   "timesync_rtt_us": 586.0
+  },
+  {
+   "cycle": "20261213_193210_gap_rep3",
+   "event": "DISARM_SKIP_ALREADY_DISARMED",
+   "t_end_ms": 1787634900000,
+   "ack_result": null,
+   "rx_to_decision_us": 21072.864532470703,
+   "decision_to_sc_us": 1410.4843139648438,
+   "decision_to_command_us": null,
+   "command_to_ack_us": null,
+   "decision_to_status_us": null,
+   "decision_to_seen_us": null,
+   "command_to_ack_rx_us": null,
+   "ack_to_status_px4_us": null,
+   "timesync_rtt_us": null
+  }
+ ]
+}

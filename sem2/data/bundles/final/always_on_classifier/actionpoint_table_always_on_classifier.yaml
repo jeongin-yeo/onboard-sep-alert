@@ -1,0 +1,99 @@
+# 배포 표 always_on_classifier: 운용점 operating_points.json(선택 {'rule': 'results/select_common_grid_D/53a80e3c', 'ai': 'results/select_common_grid/46d967ad', 'gated': 'results/select_common_grid_D/e71c02ef'}) + 통일 결측 규칙(2026-11-29), code/5_deploy/02_bundle_final.py.
+table: actionpoint
+bin_minutes:
+  value: 15
+  unit: min
+  status: decided
+  note: 집계 길이. 실험값 15분(정인 결정). 바꾸면 watchpoint table 의 floor 도 다시 계산해야 함
+watchpoints:
+  value:
+  - omni_p6
+  unit: null
+  status: decided
+  note: omni_p6 단일 채널
+classifier_inputs:
+  value:
+  - omni_p6
+  unit: null
+  status: decided
+  note: AI 입력 omni_p6(C1)
+combine:
+  value: OR
+  unit: null
+  status: UNDECIDED
+  note: IAA 값(원고 §4.3 logical union). OR/AND 비교는 6장
+gate_n:
+  value: 5
+  unit: tick
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+alert_m:
+  value: 4
+  unit: tick
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+tau:
+  value: 0.99
+  unit: dimensionless
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+gate_close:
+  value: rule
+  unit: null
+  status: UNDECIDED
+  note: 'gated 게이트 닫힘 방식: rule(ALERT 전 규칙 FALSE 면 닫힘) | classifier(래치: 분류기 음성 alert_m 연속이면 닫힘). 결정 2026-10-10: 7-2 가 두 방식을 함께 탐색해 소스별로 고름. 임시 rule'
+alert_by:
+  value: classifier
+  unit: null
+  status: decided
+  note: ALERT 를 분류기가 정함(원고 §3.3). 정인 결정 2026-10-01
+release_m:
+  value: 6
+  unit: tick
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+tau_start:
+  value: 0.99
+  unit: dimensionless
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+tau_end:
+  value: 0.4
+  unit: dimensionless
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+persistence:
+  value: window
+  unit: null
+  status: decided
+  note: fraction-of-window 지속(k-of-N, 2026-11-07). 평가 엔진 kofn_tcn.run_ai·engine_v4.run_ai_v4 와 같은 정의
+entry_window:
+  value: 8
+  unit: tick
+  status: decided
+  note: 진입 창. 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+entry_fraction:
+  value: 0.6
+  unit: dimensionless
+  status: decided
+  note: 창 안 확률 있는 tick 중 p ≥ tau_start 비율
+release_window:
+  value: 12
+  unit: tick
+  status: decided
+  note: 해제 창. 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+release_fraction:
+  value: 0.4
+  unit: dimensionless
+  status: decided
+  note: 창 안 확률 있는 tick 중 p > tau_end 비율의 상한
+observed_fraction:
+  value: 0.75
+  unit: dimensionless
+  status: decided
+  note: 창 안 확률 있는 tick 비율 하한
+alert_expire_missing:
+  value: 96
+  unit: tick
+  status: decided
+  note: '결측 만료 24 h: 규칙 채널 자료가 96 tick 연속 없으면 경보 종료(통일 결측 규칙 2026-11-29, C_PD_multi/results/tune/TUNE.md)'

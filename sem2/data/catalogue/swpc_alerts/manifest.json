@@ -1,0 +1,467 @@
+{
+ "alerts_201901.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201901.html",
+  "bytes": 21049,
+  "sha256": "0de8d239565b855234e9560f13677e275961f60470cdfdad70069a70248da377"
+ },
+ "alerts_201902.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201902.html",
+  "bytes": 24170,
+  "sha256": "e13732451a052cc0439d2c2302ba8156e04103ddbfee84f3ceaa3f761e8b7b36"
+ },
+ "alerts_201903.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201903.html",
+  "bytes": 20295,
+  "sha256": "563cdb221339c293b9d4c3cb10fc191bfacbd0c4ef9f66cf08db1fa66b677b33"
+ },
+ "alerts_201904.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201904.html",
+  "bytes": 14719,
+  "sha256": "9edef98629b9ddeca02402686d1d7b8eb7bde95b2e1a808d433da92d1a8074ac"
+ },
+ "alerts_201905.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201905.html",
+  "bytes": 25311,
+  "sha256": "20aa10c49179ff31aa6d9c5bd2cce278a774f0a46f2ff63db62dee8e80cfafce"
+ },
+ "alerts_201906.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201906.html",
+  "bytes": 8310,
+  "sha256": "fa9bc38573b929de95473b2daa9452f1d6534f868ce06805a65ff0d4fd3cabe1"
+ },
+ "alerts_201907.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201907.html",
+  "bytes": 16778,
+  "sha256": "451f6ba3cfd66751d9e2ecc84ea1d0e660fff9da00198a81adf9c78b3e9d0904"
+ },
+ "alerts_201908.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201908.html",
+  "bytes": 27810,
+  "sha256": "6565cc99ac409ce6b4e1df6fd7f95189156d8c1f9abac8b6264fe826174b4d11"
+ },
+ "alerts_201909.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201909.html",
+  "bytes": 43224,
+  "sha256": "357b7859246a0c217fe2ba51de62db7bd77d274a143c44d853df97b3fe545729"
+ },
+ "alerts_201910.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201910.html",
+  "bytes": 28135,
+  "sha256": "660a1841c79c09eb9ccd824fe3c711f5e7405a5f579637428294a0b87b0d115b"
+ },
+ "alerts_201911.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201911.html",
+  "bytes": 10249,
+  "sha256": "93fe74e7984f661e436e6088a5299647f31f0306bac0d3d71493c397b6375992"
+ },
+ "alerts_201912.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_201912.html",
+  "bytes": 1792,
+  "sha256": "51436a41f47d4d745559cb47b7b2388b4bc4b78d30349058a5312802c54aff67"
+ },
+ "alerts_202001.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202001.html",
+  "bytes": 7470,
+  "sha256": "0d7c5a5ac0ae0b5b5dff5f5f8e127ec31a79e2229ee0733d162e66cf9f0098ab"
+ },
+ "alerts_202002.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202002.html",
+  "bytes": 18183,
+  "sha256": "0c66523909553528f21df995ba6cef2e3da6dcc2c1912f0d5a52102ac7eecd5b"
+ },
+ "alerts_202003.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202003.html",
+  "bytes": 6468,
+  "sha256": "c0267b38135a083ef148c693e3135a4cffe98e360a5459d03346a0e58a3bb2ca"
+ },
+ "alerts_202004.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202004.html",
+  "bytes": 10489,
+  "sha256": "7fcee3c539488d11a336f0275e336005be40f3281b60eb3eae5ea6b47abe6753"
+ },
+ "alerts_202005.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202005.html",
+  "bytes": 1190,
+  "sha256": "5a5af3aae0b6e645d2b20408bdb84d6c4bbe4e388ebfcb42f4ac66b7e9dc6458"
+ },
+ "alerts_202006.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202006.html",
+  "bytes": 2335,
+  "sha256": "2619b629cd0793db3c79c8e6a92e00e11467b921f3bce3e243c76c473ea6b689"
+ },
+ "alerts_202007.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202007.html",
+  "bytes": 5658,
+  "sha256": "1136bf014ad0f1108a9b8a4ad18d2ed536610bc7ba6bcf110ace6420c61a79a6"
+ },
+ "alerts_202008.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202008.html",
+  "bytes": 18501,
+  "sha256": "f5bc21441af167b0adc9fec0038aa733100d523487656cb2011369f9e4581be7"
+ },
+ "alerts_202009.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202009.html",
+  "bytes": 39357,
+  "sha256": "9245e52103bf813a4595589dfcece12b23dd9427c340bec4ad59877ae03a69b4"
+ },
+ "alerts_202010.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202010.html",
+  "bytes": 24276,
+  "sha256": "b064edb3beea07ce2f34f860e8447963ec834a5eec8d094e50dbf1aea615ff70"
+ },
+ "alerts_202011.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202011.html",
+  "bytes": 14847,
+  "sha256": "efb23dd6301816a6d76b2e5a0e5bb08cf6b09e732de373f53ecb88cd3db19e1f"
+ },
+ "alerts_202012.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202012.html",
+  "bytes": 16560,
+  "sha256": "9a25bf6fbb0f48384f43d9fc9c575bd8dd0052e5a561fcd89ea51931d405a626"
+ },
+ "alerts_202101.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202101.html",
+  "bytes": 17156,
+  "sha256": "9dd3b004e7d7ddb1d8d6450f381ca9987f36a7e3e4d54da64b0ef33fa12668ea"
+ },
+ "alerts_202102.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202102.html",
+  "bytes": 36721,
+  "sha256": "a099840c354f04a47234d1313543505a22154e25870efd3883e34e144b14ea4a"
+ },
+ "alerts_202103.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202103.html",
+  "bytes": 60218,
+  "sha256": "d99ba79996298922ba18931a08f2b9d8a5963fa1537e7b2d19c442c9cc1d7f04"
+ },
+ "alerts_202104.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202104.html",
+  "bytes": 40271,
+  "sha256": "83cc99b4ae9aa386fffa37663a3463fc836a3134e2401c20434533ec7991e5cf"
+ },
+ "alerts_202105.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202105.html",
+  "bytes": 37309,
+  "sha256": "956525f9dbcaa370a14fc13c84670f2b1af78e10a073704e4c5293a467a7831a"
+ },
+ "alerts_202106.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202106.html",
+  "bytes": 13250,
+  "sha256": "745044f7cb4c3ab39cd1a059b49f175853bc3935c2b23ca7ff8e18a06c68aa28"
+ },
+ "alerts_202107.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202107.html",
+  "bytes": 8696,
+  "sha256": "ff63e925cd66361a61fcf068346b82aa7ce50c6fe0dc48becb25b64915f400fc"
+ },
+ "alerts_202108.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202108.html",
+  "bytes": 13470,
+  "sha256": "1be1789297b3a908fe24a12c2c17ce22cbd8ef1969b950431b302491fa4ba974"
+ },
+ "alerts_202109.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202109.html",
+  "bytes": 29079,
+  "sha256": "d0dda7ed9d11a39dca6f90dadd6fe6beebce687189b72a88758a3b4ef756a334"
+ },
+ "alerts_202110.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202110.html",
+  "bytes": 39090,
+  "sha256": "f6dc579360cd3b3f867cbdb35559a823211877d1f5ec66b37be85019f484de01"
+ },
+ "alerts_202111.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202111.html",
+  "bytes": 52248,
+  "sha256": "651489cca4c7f438feda35ff2b869bfd68552f9330f67913771803c29e2f0089"
+ },
+ "alerts_202112.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202112.html",
+  "bytes": 18610,
+  "sha256": "cc58b4a58aa5562e96c2d3fe9d4a357aa7b0c38423d4c63da9ad0e338ace3d7a"
+ },
+ "alerts_202201.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202201.html",
+  "bytes": 52181,
+  "sha256": "ffefcbdcd45c0b5afbc7054a88af89292a376eda3eeda0ea395f32f54f1456e3"
+ },
+ "alerts_202202.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202202.html",
+  "bytes": 48708,
+  "sha256": "184a339ac37a0e07cc4e228ea41c37dc93667ac81b9db32ffec51a08d7cce4f2"
+ },
+ "alerts_202203.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202203.html",
+  "bytes": 67139,
+  "sha256": "cfebf78e161ed886e98bb3b6d6018f5a5f1853e1331cc7d3ce9df81f9b801020"
+ },
+ "alerts_202204.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202204.html",
+  "bytes": 74120,
+  "sha256": "bf241dcc03137417d308ce7da7aa2c878622193fbbeb85099a7683844b43e8b3"
+ },
+ "alerts_202205.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202205.html",
+  "bytes": 32240,
+  "sha256": "8623341e0610db37739f070c19d990a58c5c88562c23f60a608faa39310027d6"
+ },
+ "alerts_202206.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202206.html",
+  "bytes": 29537,
+  "sha256": "461e819371ce6f702a56b79b4c2b79f9ca9d0b60514f6d8a15cb6cf9454b3fe5"
+ },
+ "alerts_202207.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202207.html",
+  "bytes": 52847,
+  "sha256": "e530f537e6471acc7297a8f9bf667974ad6faa4d6543b18267f619d007f03768"
+ },
+ "alerts_202208.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202208.html",
+  "bytes": 82482,
+  "sha256": "6409de0d41000904f2a31338d614bbd6ae863543fa0aa0bcc3b69239e5a6afe1"
+ },
+ "alerts_202209.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202209.html",
+  "bytes": 67321,
+  "sha256": "4f4ab4df276a39e43274201093abe7edbdb0b3c6aaf82681f73dc9925298d62e"
+ },
+ "alerts_202210.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202210.html",
+  "bytes": 69280,
+  "sha256": "c0cb15583b7664c1a6af67d7bdd4b4a9a4d0f5474e15e04b46b47c5e901cac8d"
+ },
+ "alerts_202211.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202211.html",
+  "bytes": 54203,
+  "sha256": "f0282b08fa185372c9601211b4e27e6c397f3a086849b8cfcfc826f3e7a6f0c8"
+ },
+ "alerts_202212.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202212.html",
+  "bytes": 63857,
+  "sha256": "c8a383bfd543c1beac4a4962a5cfc21fa8e8987b8bb24d2d84a680a0b9b27a0f"
+ },
+ "alerts_202301.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202301.html",
+  "bytes": 47292,
+  "sha256": "d8c579f074fc195f889685024651043a7438bc4876382eb8ea257cf3e52c1ac7"
+ },
+ "alerts_202302.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202302.html",
+  "bytes": 94492,
+  "sha256": "800932c32d5474a18860f0cbac1a55ca81b7d02963a5a35bd00ecd559c5f1785"
+ },
+ "alerts_202303.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202303.html",
+  "bytes": 93735,
+  "sha256": "8f4d885af30f53bd99f15f138f6059841480a54a11a9080dd8756e90060eb28b"
+ },
+ "alerts_202304.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202304.html",
+  "bytes": 63670,
+  "sha256": "616e0b3efec747aa7f7cd586c428b9a01ac8eb50babb17549f5515e51a98e644"
+ },
+ "alerts_202305.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202305.html",
+  "bytes": 98650,
+  "sha256": "adee317261af000119f518409bf7988bf22c5957614f54286fab7d35a23a92c9"
+ },
+ "alerts_202306.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202306.html",
+  "bytes": 40571,
+  "sha256": "c3e3e56471762791d786c61e7053afa5cfc2511711d09b619a6ffadb5e2e13cf"
+ },
+ "alerts_202307.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202307.html",
+  "bytes": 70852,
+  "sha256": "8ae10c79061e5888d49ba4f7eddd05b82a38275400e205100082c500d6edf10c"
+ },
+ "alerts_202308.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202308.html",
+  "bytes": 37559,
+  "sha256": "9599fcfb9ab05fc837a8ef4f5cf724cd9c1db942172d1ce5405a42bb7c8e5bc4"
+ },
+ "alerts_202309.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202309.html",
+  "bytes": 87285,
+  "sha256": "2027eef288e096e8d6614bf8f4a98385ff79c9f6406f78096b0b068479763c1b"
+ },
+ "alerts_202310.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202310.html",
+  "bytes": 32426,
+  "sha256": "2741e4b8647576f75974cba56a24b082b631cd27ffd094d069cb931396293b18"
+ },
+ "alerts_202311.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202311.html",
+  "bytes": 75237,
+  "sha256": "530f1fccf913b5da45b1a87e31d0f9174fd5099a5ad1921c7046b51425c78dd6"
+ },
+ "alerts_202312.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202312.html",
+  "bytes": 61479,
+  "sha256": "47f697f5792427667a02d14936342116f56a11fb0c5def259b2337083781bf4e"
+ },
+ "alerts_202401.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202401.html",
+  "bytes": 22045,
+  "sha256": "881c7c9465c3e8ed440d61b4ad6cbdec5721163fd534b2935f2b2ede36f0e19d"
+ },
+ "alerts_202402.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202402.html",
+  "bytes": 51517,
+  "sha256": "e3e7b08b7e97c45df1e555c03e458cb12fcc3f1143f20929108faca17991ff9d"
+ },
+ "alerts_202403.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202403.html",
+  "bytes": 72211,
+  "sha256": "6baa52db587b575d4733ca9bfbd6a52544965684078d66f120f8122b2b0e4c93"
+ },
+ "alerts_202404.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202404.html",
+  "bytes": 40878,
+  "sha256": "699ee9310ea9075fadba6a92fabb13d1292c0ef8cc24f959c25fd39a6715e9a9"
+ },
+ "alerts_202405.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202405.html",
+  "bytes": 190596,
+  "sha256": "cceb946fe62faceb051d55174552fd90c0c5f849e793ad4017b6640ea3ea2d19"
+ },
+ "alerts_202406.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202406.html",
+  "bytes": 70997,
+  "sha256": "031a27a67944b19d761fa5149a6d0e83d2198f3839b10d2ed5a37043afb18002"
+ },
+ "alerts_202407.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202407.html",
+  "bytes": 66218,
+  "sha256": "80706c62cb30a8838660f05b8df912bdfba4d976196ad50daaa5318cd857c001"
+ },
+ "alerts_202408.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202408.html",
+  "bytes": 120938,
+  "sha256": "37f7544c4e5d00b64db066dac394cf7b492e898822d0d94833eb51a22070dd1d"
+ },
+ "alerts_202409.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202409.html",
+  "bytes": 88660,
+  "sha256": "90fb9653371e31eebbca76f4532b0c93e906434bb27a8dee46ac54666ed6c9c6"
+ },
+ "alerts_202410.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202410.html",
+  "bytes": 143824,
+  "sha256": "4582d20c2645a26b45cad77dcb2e2e77f4bd3ad03f0ea6954fbb36d208fbc74b"
+ },
+ "alerts_202411.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202411.html",
+  "bytes": 47111,
+  "sha256": "6dd6a3808d24273cc3c56cda93eccc95eae115b06cd26bbdacaf4745ba886d23"
+ },
+ "alerts_202412.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202412.html",
+  "bytes": 49602,
+  "sha256": "d631ccc2b1354eafdca23569ae831c79c9c30cc0348ae1f24879b99aaa43fba0"
+ },
+ "alerts_202501.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202501.html",
+  "bytes": 71210,
+  "sha256": "4d270d828311cb8ce6341fbab845763bd5311e4b6db0820648796ecf048994d8"
+ },
+ "alerts_202502.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202502.html",
+  "bytes": 71891,
+  "sha256": "b51e8af379fee56476fc5fa2a5ac397a4cf96babbc2cb65922777e75e7be7434"
+ },
+ "alerts_202503.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202503.html",
+  "bytes": 89816,
+  "sha256": "aef38e608eed4f01b4bf0d83474240a5443fa26e2baa0f5ebdf7aab3f2317163"
+ },
+ "alerts_202504.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202504.html",
+  "bytes": 97128,
+  "sha256": "81bf22a5393150837ac97a59a55a64ad4df744dc672363eaf8c1436054db3343"
+ },
+ "alerts_202505.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202505.html",
+  "bytes": 106678,
+  "sha256": "acbe86a2d1575e8d4ad8f26a711d6d22fed41de8d5dd2f2d9cac0c675de75769"
+ },
+ "alerts_202506.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202506.html",
+  "bytes": 127792,
+  "sha256": "82865fa4f0f7acf346e688e2d10f78c20a9fe7578a41886c3e635f38d38b79b6"
+ },
+ "alerts_202507.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202507.html",
+  "bytes": 54796,
+  "sha256": "a906b84483aae255294b0a5083d4fb01068112cffc3ea8e2b8914927691ed918"
+ },
+ "alerts_202508.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202508.html",
+  "bytes": 41091,
+  "sha256": "338ed61e6c73409ac99f4fea91af4171874d5a6f5db135d8df6f73e16633b5db"
+ },
+ "alerts_202509.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202509.html",
+  "bytes": 83166,
+  "sha256": "2b3101aaa2faeb58c8260f61c415091c59b5c683177547edbc8275fc7c9e6b9c"
+ },
+ "alerts_202510.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202510.html",
+  "bytes": 89453,
+  "sha256": "7576385c9251a7b7b69e9ac810e3ed8d1209b576f172c4b67925a066cd427ee6"
+ },
+ "alerts_202511.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202511.html",
+  "bytes": 146270,
+  "sha256": "71116b9aa29a1c8c3f0be3dc2e2c1c236d55413187bf3040e078f90a5fe842dd"
+ },
+ "alerts_202512.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202512.html",
+  "bytes": 89180,
+  "sha256": "977fcbe3f61576b4911027a3bc61d5ffd67224fb9ae2559067513b1100d4d32d"
+ },
+ "alerts_202601.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202601.html",
+  "bytes": 136245,
+  "sha256": "9afe056d078dd629810a10654f33e1812162e04c3da7e1b87ae00af6f730506e"
+ },
+ "alerts_202602.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202602.html",
+  "bytes": 74969,
+  "sha256": "35350bae7ee221824e8d763b4a92f07eacf0124ba812a1e490f4a65f92b1dc82"
+ },
+ "alerts_202603.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202603.html",
+  "bytes": 106096,
+  "sha256": "51e2806d145f6bed72978bb883072173b4a5692aa960781b21f6f9faf1c04325"
+ },
+ "alerts_202604.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202604.html",
+  "bytes": 78539,
+  "sha256": "f8af60ebd5a85b3805e6be5b66eefe55fa5aea271fa7ef4c29ae25b27c53412d"
+ },
+ "alerts_202605.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202605.html",
+  "bytes": 40502,
+  "sha256": "79353c33efa8747e11acb2114682a63406993fc7c11e7d7c64df732564312e83"
+ },
+ "alerts_202606.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202606.html",
+  "bytes": 55093,
+  "sha256": "9b0b3d99bfd6fa9ebe916b360a02dd149634a3c44a3657016d332811e0e4876b"
+ },
+ "alerts_202607.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202607.html",
+  "bytes": 68249,
+  "sha256": "728f87a28c2a0955b8e91d30488e5e40ffdcbcb04b78f2ce69c412232708dcaa"
+ },
+ "alerts_202608.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202608.html",
+  "bytes": 44601,
+  "sha256": "e4a00d5fad7276118dc24ec7bb22976451b3b57e2a90083d4535b1d9e11bc717"
+ },
+ "alerts_202609.html": {
+  "url": "ftp://ftp.swpc.noaa.gov/pub/alerts/alerts_202609.html",
+  "bytes": 32893,
+  "sha256": "ded1b0b300c6625a7744a7e7c4d929576c533bfd64735e1fcb03defbddb111c7"
+ }
+}

@@ -1,0 +1,20 @@
+# 최종 운용점 Jetson 묶음(all5, 시드 0, code/5_deploy/01_bundle_consecutive.py), 모드 always_on_rule.
+table: actionpoint
+bin_minutes: {value: 15, unit: min, status: decided, note: 집계 길이. 실험값 15분(정인 결정). 바꾸면 watchpoint table 의 floor 도 다시 계산해야 함}
+watchpoints:
+  value: [omni_p6]
+  unit: null
+  status: decided
+  note: omni_p6 단일 채널
+classifier_inputs:
+  value: [omni_p6]
+  unit: null
+  status: decided
+  note: AI 입력 omni_p6(C1)
+combine: {value: OR, unit: null, status: UNDECIDED, note: IAA 값(원고 §4.3 logical union). OR/AND 비교는 6장}
+gate_n: {value: 5, unit: tick, status: decided, note: 'N_start. 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/criteria_1016.csv'}
+alert_m: {value: 4, unit: tick, status: UNDECIDED, note: M. 분류기 연속 양성 횟수(ALERT·분류기 해제). IAA 구현 기본값(원고 §3.3)}
+tau: {value: 0.5, unit: dimensionless, status: UNDECIDED, note: '분류기 확률 임계. IAA 값(sc_offboard_node.py:180 AI_THRESHOLD)'}
+gate_close: {value: rule, unit: null, status: UNDECIDED, note: 'gated 게이트 닫힘 방식: rule(ALERT 전 규칙 FALSE 면 닫힘) | classifier(래치: 분류기 음성 alert_m 연속이면 닫힘). 결정 2026-10-10: 7-2 가 두 방식을 함께 탐색해 소스별로 고름. 임시 rule'}
+alert_by: {value: classifier, unit: null, status: decided, note: ALERT 를 분류기가 정함(원고 §3.3). 정인 결정 2026-10-01}
+release_n: {value: 5, unit: tick, status: decided, note: 'N_end(진입 때 저장한 임계 아래 연속). 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/criteria_1016.csv'}

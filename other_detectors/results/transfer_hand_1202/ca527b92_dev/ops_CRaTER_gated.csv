@@ -1,0 +1,3 @@
+sensor,mode,scores,ts,te,T,Te,Tg,kg,q,qe,sel_f1,engine_core_n_engine,engine_core_n_core,engine_core_n_same
+CRaTER,gated,oof,0.99,0.6,30,45,15,0.0,1.0,0.0,0.8979714778901516,205,205,205
+CRaTER,gated,all,0.99,0.5,15,15,60,0.0,1.0,0.0,0.9072031148604802,203,203,203

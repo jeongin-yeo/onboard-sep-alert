@@ -1,0 +1,13 @@
+* text=auto eol=lf
+# data, weights and result summaries are stored byte for byte (their SHA-256 values are recorded in manifests)
+sem2/data/** -text
+sem2/results/** -text
+other_detectors/data/** -text
+other_detectors/results/** -text
+sem2/outputs/paper/manuscript/*.csv -text
+sem2/outputs/paper/manuscript/build/*.json -text
+sem2/code/mcu/work/** -text
+*.pt binary
+*.bin binary
+*.png binary
+*.pdf binary

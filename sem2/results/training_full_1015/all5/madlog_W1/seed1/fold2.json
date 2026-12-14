@@ -1,0 +1,7 @@
+{
+ "input_size": 1,
+ "seed": 1,
+ "fold": 2,
+ "best_epoch": 25,
+ "selection_metric": "macro"
+}

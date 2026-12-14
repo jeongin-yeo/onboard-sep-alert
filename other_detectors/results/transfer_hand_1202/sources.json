@@ -1,0 +1,141 @@
+{
+ "recipe": "5b2ecda2",
+ "runs": [
+  {
+   "folder": "ca082639_dev",
+   "sensor": "CRaTER",
+   "what": "dev_ai"
+  },
+  {
+   "folder": "ca082639_dev",
+   "sensor": "GPS",
+   "what": "dev_ai"
+  },
+  {
+   "folder": "ca082639_dev",
+   "sensor": "PROBA-1",
+   "what": "dev_ai"
+  },
+  {
+   "folder": "ca082639_dev",
+   "sensor": "PROBA-1",
+   "what": "dev_ns_ai"
+  },
+  {
+   "folder": "ca082639_dev",
+   "sensor": "CRaTER",
+   "what": "rule_dev"
+  },
+  {
+   "folder": "ca082639_dev",
+   "sensor": "GPS",
+   "what": "rule_dev"
+  },
+  {
+   "folder": "ca082639_dev",
+   "sensor": "PROBA-1",
+   "what": "rule_dev"
+  },
+  {
+   "folder": "99fabecb_dev",
+   "sensor": "CRaTER",
+   "what": "dev_ns_ai"
+  },
+  {
+   "folder": "99fabecb_dev",
+   "sensor": "GPS",
+   "what": "dev_ns_ai"
+  },
+  {
+   "folder": "99fabecb_dev",
+   "sensor": "PROBA-1",
+   "what": "dev_gated"
+  },
+  {
+   "folder": "ca527b92_dev",
+   "sensor": "CRaTER",
+   "what": "dev_gated"
+  },
+  {
+   "folder": "ca527b92_dev",
+   "sensor": "CRaTER",
+   "what": "dev_ns_gated"
+  },
+  {
+   "folder": "ca527b92_dev",
+   "sensor": "GPS",
+   "what": "dev_gated"
+  },
+  {
+   "folder": "ca527b92_dev",
+   "sensor": "GPS",
+   "what": "dev_ns_gated"
+  },
+  {
+   "folder": "ca527b92_dev",
+   "sensor": "PROBA-1",
+   "what": "dev_ns_gated"
+  },
+  {
+   "folder": "46d967ad_dev",
+   "sensor": "PROBA-1",
+   "what": "ramp_ai"
+  },
+  {
+   "folder": "46d967ad_dev",
+   "sensor": "CRaTER",
+   "what": "ramp_ai"
+  },
+  {
+   "folder": "46d967ad_dev",
+   "sensor": "GPS",
+   "what": "ramp_ai"
+  },
+  {
+   "folder": "46d967ad_dev",
+   "sensor": "PROBA-1",
+   "what": "asis"
+  },
+  {
+   "folder": "46d967ad_dev",
+   "sensor": "CRaTER",
+   "what": "asis"
+  },
+  {
+   "folder": "46d967ad_dev",
+   "sensor": "GPS",
+   "what": "asis"
+  },
+  {
+   "folder": "34b9432a_dev",
+   "sensor": "PROBA-1",
+   "what": "ramp_rule"
+  },
+  {
+   "folder": "34b9432a_dev",
+   "sensor": "CRaTER",
+   "what": "ramp_rule"
+  },
+  {
+   "folder": "34b9432a_dev",
+   "sensor": "GPS",
+   "what": "ramp_rule"
+  },
+  {
+   "folder": "37aed77b_dev",
+   "sensor": "PROBA-1",
+   "what": "ramp_gated"
+  },
+  {
+   "folder": "37aed77b_dev",
+   "sensor": "CRaTER",
+   "what": "ramp_gated"
+  },
+  {
+   "folder": "37aed77b_dev",
+   "sensor": "GPS",
+   "what": "ramp_gated"
+  }
+ ],
+ "note": "원고 생성기(15_transfer_hand_tables · 17_supp_tables · 12_numcheck · 13_transfer_fa_cases)가 읽는 결과 폴더. 10_transfer_hand 가 실행을 끝낼 때 적는다(register)."
+}

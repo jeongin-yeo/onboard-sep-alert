@@ -1,0 +1,170 @@
+{
+ "_about": "Collects the Section 4 values (Tables 4-5, Sections 4.2-4.3, Supplement S5) from the Pixhawk 6X board measurements of 2026-12-09/10 into one JSON file.",
+ "time_per_tick": {
+  "src": "session_130847/analysis.json e6_mode{3,4,2}",
+  "rule": {
+   "mean_ms": 0.7919973100342602,
+   "p99_ms": 2.9796968333333327,
+   "tcn_median_ms": null
+  },
+  "tcn": {
+   "mean_ms": 10.365379684041557,
+   "p99_ms": 14.010961666666665,
+   "tcn_median_ms": 11.009485416666667
+  },
+  "gated": {
+   "mean_ms": 1.5330738651793743,
+   "p99_ms": 12.216004583333333,
+   "tcn_median_ms": 11.0068375
+  }
+ },
+ "cpu_power_heap": {
+  "src": "analysis/c_resources.json, analysis/c_14_56_01.json",
+  "heap_added_pp": {
+   "rule": 0.028252601623535156,
+   "tcn": 0.011706352233886719,
+   "gated": 0.011610984802246094
+  },
+  "cpu_added_pp": {
+   "rule": 0.5547195672988892,
+   "tcn": 5.087348818778992,
+   "gated": 2.5622546672821045
+  },
+  "power_added_w": {
+   "rule": -0.0012767314910888672,
+   "tcn": 0.025690317153930664,
+   "gated": 0.012851357460021973
+  }
+ },
+ "idle_power": {
+  "src": "14_56_01.ulg battery_status",
+  "min_w": 3.926173686981201,
+  "max_w": 4.002421855926514,
+  "range_w": 0.0762481689453125
+ },
+ "stack": {
+  "src": "PX4 top, session_130847·235425 steps.json",
+  "max_b": 2412,
+  "alloc_b": 5960
+ },
+ "alert_to_armed": {
+  "src": "session_204407/steps.json a",
+  "n": 39,
+  "median_ms": 6.234,
+  "min_ms": 1.06,
+  "max_ms": 11.27
+ },
+ "link_alerts": {
+  "src": "session_230604/steps.json e3",
+  "n": 10,
+  "median_ms": 5.559,
+  "min_ms": 0.87,
+  "max_ms": 9.327
+ },
+ "instructions_per_tick": {
+  "src": "results/mcu/light/prof_stages.json",
+  "rule": 92224.83465106008,
+  "tcn": 2739684.8398041814,
+  "gated": 295581.73158863373,
+  "tcn_over_gated": 9.268789465030432
+ },
+ "load_test": {
+  "src": "analysis/e2_*.json, A1·C",
+  "e2_13_07_50": {
+   "without": {
+    "cpu_pct": 46.69298231601715,
+    "rate_p99_ms": 0.706,
+    "missed_pct": 0.6102623713052142,
+    "log_hz": 266.7377967457989
+   },
+   "with": {
+    "cpu_pct": 73.24185967445374,
+    "rate_p99_ms": 0.716,
+    "missed_pct": 1.1186949161731838,
+    "log_hz": 266.7377967457989
+   }
+  },
+  "e2_14_20_27": {
+   "without": {
+    "cpu_pct": 46.16905152797699,
+    "rate_p99_ms": 0.693,
+    "missed_pct": 0.4921429292299655,
+    "log_hz": 266.7377967457989
+   },
+   "with": {
+    "cpu_pct": 72.77171015739441,
+    "rate_p99_ms": 0.695,
+    "missed_pct": 0.991962711763124,
+    "log_hz": 266.7377967457989
+   }
+  },
+  "mean": {
+   "without": {
+    "cpu_pct": 46.43101692199707,
+    "rate_p99_ms": 0.6995,
+    "missed_pct": 0.5512026502675899,
+    "log_hz": 266.7377967457989
+   },
+   "with": {
+    "cpu_pct": 73.00678491592407,
+    "rate_p99_ms": 0.7055,
+    "missed_pct": 1.055328813968154,
+    "log_hz": 266.7377967457989
+   }
+  }
+ },
+ "shown": {
+  "t4": {
+   "time_mean": [
+    "0.79",
+    "10.37",
+    "1.53"
+   ],
+   "time_p99": [
+    "2.98",
+    "14.01",
+    "12.22"
+   ],
+   "tcn": [
+    "11.01",
+    "11.01"
+   ],
+   "cpu": [
+    "0.6",
+    "5.1",
+    "2.6"
+   ],
+   "power": [
+    "0.00",
+    "0.03",
+    "0.01"
+   ]
+  },
+  "idle": [
+   "3.93",
+   "4.00",
+   "0.08"
+  ],
+  "stack_kb": "2.41",
+  "stack_pct": "40",
+  "armed": [
+   "6.23",
+   "1.06",
+   "11.27"
+  ],
+  "load": {
+   "cpu_pct": [
+    "46.4",
+    "73.0"
+   ],
+   "rate_p99_ms": [
+    "0.70",
+    "0.71"
+   ],
+   "missed_pct": [
+    "0.55",
+    "1.06"
+   ]
+  }
+ }
+}

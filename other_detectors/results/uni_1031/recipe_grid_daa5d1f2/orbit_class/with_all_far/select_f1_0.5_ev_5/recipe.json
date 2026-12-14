@@ -1,0 +1,159 @@
+{
+ "commit": "daa5d1f2",
+ "class_by": "orbit",
+ "grid": {
+  "k": [
+   0.0,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "D": [
+   0.0,
+   0.1,
+   0.3,
+   0.6
+  ],
+  "win": [
+   15,
+   30,
+   60,
+   75,
+   90,
+   120,
+   180
+  ],
+  "q_s": [
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   1.0
+  ],
+  "q_e": [
+   0.0,
+   0.1,
+   0.2,
+   0.3,
+   0.4
+  ]
+ },
+ "select": {
+  "min_f1": 0.5,
+  "min_events": 5,
+  "excluded": {
+   "SAMPEX": {
+    "own_f1": 0.1224489795918367,
+    "n_events": 81
+   },
+   "CIRBE |λm|≥45°": {
+    "own_f1": 0.0,
+    "n_events": 21
+   },
+   "STEREO-A": {
+    "own_f1": 0.3333333333333333,
+    "n_events": 21
+   },
+   "STEREO-B": {
+    "own_f1": 0.8,
+    "n_events": 2
+   },
+   "CSSWE |λm|≥45°": {
+    "own_f1": 0.0,
+    "n_events": 12
+   },
+   "AeroCube-6 A": {
+    "own_f1": 0.1632653061224489,
+    "n_events": 9
+   },
+   "AeroCube-6 B": {
+    "own_f1": 0.25,
+    "n_events": 6
+   },
+   "Rosetta": {
+    "own_f1": 0.0967741935483871,
+    "n_events": 55
+   },
+   "Parker Solar Probe": {
+    "own_f1": 0.1911764705882352,
+    "n_events": 43
+   }
+  }
+ },
+ "grid_dir": "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\C_PD_multi\\results\\uni_1031\\recipe_grid_46d967ad",
+ "old": {
+  "LEO": {
+   "k": 1.0,
+   "D": 0.1,
+   "T": 360,
+   "q": 0.6,
+   "Te": 120,
+   "qe": 0.2
+  },
+  "smooth": {
+   "k": 0.0,
+   "D": 0.6,
+   "T": 360,
+   "q": 0.8,
+   "Te": 240,
+   "qe": 0.2
+  }
+ },
+ "new": {
+  "LEO": {
+   "k": 1.0,
+   "D": 0.3,
+   "T": 180,
+   "q": 0.7,
+   "Te": 180,
+   "qe": 0.1,
+   "mean_f1": 0.7226402317683542,
+   "min_f1": 0.5376344086021505,
+   "sets": [
+    "GPS ns56 P2",
+    "Metop-A",
+    "Metop-B",
+    "Metop-C",
+    "NOAA-15",
+    "NOAA-16",
+    "NOAA-17",
+    "NOAA-18",
+    "NOAA-19",
+    "PROBA-1",
+    "REACH-136 W"
+   ],
+   "excluded": [
+    "AeroCube-6 A",
+    "AeroCube-6 B",
+    "CIRBE |λm|≥45°",
+    "CSSWE |λm|≥45°",
+    "SAMPEX"
+   ]
+  },
+  "smooth": {
+   "k": 2.0,
+   "D": 0.6,
+   "T": 180,
+   "q": 1.0,
+   "Te": 90,
+   "qe": 0.0,
+   "mean_f1": 0.7313603347968903,
+   "min_f1": 0.6132596685082873,
+   "sets": [
+    "BioSentinel",
+    "CRaTER",
+    "Herschel",
+    "INTEGRAL",
+    "Planck",
+    "SOHO EPHIN"
+   ],
+   "excluded": [
+    "Parker Solar Probe",
+    "Rosetta",
+    "STEREO-A",
+    "STEREO-B"
+   ]
+  }
+ }
+}

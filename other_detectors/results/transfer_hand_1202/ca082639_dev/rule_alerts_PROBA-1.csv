@@ -1,0 +1,326 @@
+model,start_ms
+Rule as Metop-C,1009364400000
+Rule as Metop-C,1009899900000
+Rule as Metop-C,1020867300000
+Rule as Metop-C,1026852300000
+Rule as Metop-C,1036890900000
+Rule as Metop-C,1040354100000
+Rule as Metop-C,1054134900000
+Rule as Metop-C,1054370700000
+Rule as Metop-C,1065844800000
+Rule as Metop-C,1067212800000
+Rule as Metop-C,1069475400000
+Rule as Metop-C,1081686600000
+Rule as Metop-C,1090795500000
+Rule as Metop-C,1095637500000
+Rule as Metop-C,1099316700000
+Rule as Metop-C,1099868400000
+Rule as Metop-C,1105796700000
+Rule as Metop-C,1109824200000
+Rule as Metop-C,1116039600000
+Rule as Metop-C,1118970900000
+Rule as Metop-C,1121315400000
+Rule as Metop-C,1122475500000
+Rule as Metop-C,1124724600000
+Rule as Metop-C,1125366300000
+Rule as Metop-C,1126147500000
+Rule as Metop-C,1130512500000
+Rule as Metop-C,1152198900000
+Rule as Metop-C,1165368600000
+Rule as Metop-C,1166000400000
+Rule as Metop-C,1214840700000
+Rule as Metop-C,1216483200000
+Rule as Metop-C,1299552300000
+Rule as Metop-C,1300706100000
+Rule as Metop-C,1307322900000
+Rule as Metop-C,1312458300000
+Rule as Metop-C,1312932600000
+Rule as Metop-C,1315396800000
+Rule as Metop-C,1320408900000
+Rule as Metop-C,1320930900000
+Rule as Metop-C,1324860300000
+Rule as Metop-C,1327314600000
+Rule as Metop-C,1327381200000
+Rule as Metop-C,1327707900000
+Rule as Metop-C,1331112600000
+Rule as Metop-C,1331688600000
+Rule as Metop-C,1332288000000
+Rule as Metop-C,1337238900000
+Rule as Metop-C,1341639000000
+Rule as Metop-C,1342132200000
+Rule as Metop-C,1342560600000
+Rule as Metop-C,1343045700000
+Rule as Metop-C,1346544000000
+Rule as Metop-C,1348825500000
+Rule as Metop-C,1363430700000
+Rule as Metop-C,1365684300000
+Rule as Metop-C,1366878600000
+Rule as Metop-C,1368699300000
+Rule as Metop-C,1369246500000
+Rule as Metop-C,1369380600000
+Rule as Metop-C,1371854700000
+Rule as Metop-C,1374147900000
+Rule as Metop-C,1382968800000
+Rule as Metop-C,1383415200000
+Rule as Metop-C,1383814800000
+Rule as Metop-C,1388273400000
+Rule as Metop-C,1389050100000
+Rule as Metop-C,1389316500000
+Rule as Metop-C,1392894900000
+Rule as Metop-C,1393321500000
+Rule as Metop-C,1394968500000
+Rule as Metop-C,1396135800000
+Rule as Metop-C,1397849400000
+Rule as Metop-C,1409651100000
+Rule as Metop-C,1410414300000
+Rule as Metop-C,1412586900000
+Rule as Metop-C,1414925100000
+Rule as Metop-C,1431423000000
+Rule as Metop-C,1434618900000
+Rule as Metop-C,1434960900000
+Rule as Metop-C,1435310100000
+Rule as Metop-C,1446106500000
+Rule as Metop-C,1467711900000
+Rule as Metop-C,1500028200000
+Rule as Metop-C,1504593900000
+Rule as Metop-C,1504807200000
+Rule as Metop-C,1505076300000
+Rule as Metop-C,1606769100000
+Rule as Metop-C,1635451200000
+Rule as Metop-C,1648587600000
+Rule as Metop-C,1673592300000
+Rule as Metop-C,1677311100000
+Rule as Metop-C,1678696200000
+Rule as Metop-C,1683704700000
+Rule as Metop-C,1689493500000
+Rule as Metop-C,1689677100000
+Rule as Metop-C,1690326900000
+Rule as Metop-C,1690592400000
+Rule as Metop-C,1690648200000
+Rule as Metop-C,1691247600000
+Rule as Metop-C,1693558800000
+Rule as Metop-C,1707208200000
+Rule as Metop-C,1707750000000
+Rule as Metop-C,1710504000000
+Rule as Metop-C,1715715000000
+Rule as Metop-C,1717827300000
+Rule as Metop-C,1717906500000
+Rule as Metop-C,1718177400000
+Rule as Metop-C,1721717100000
+Rule as Metop-C,1722502800000
+Rule as Metop-C,1722879900000
+Rule as Metop-C,1725260400000
+Rule as Metop-C,1729971000000
+Rule as Metop-C,1732222800000
+Rule as Metop-C,1734769800000
+Rule as Metop-C,1736037900000
+Rule as Metop-C,1736325000000
+Rule as Metop-C,1740464100000
+Rule as Metop-C,1743371100000
+Rule as Metop-C,1743499800000
+Rule as Metop-C,1747169100000
+Rule as Metop-C,1748714400000
+Rule as Metop-C,1755984600000
+Rule as Metop-C,1761125400000
+Rule as Metop-C,1762786800000
+Rule as Metop-C,1768784400000
+Rule as Metop-C,1768833900000
+Rule as Metop-C,1768908600000
+Rule as Metop-C,1779764400000
+Rule as Metop-C,1780784100000
+Rule as Metop-C,1784200500000
+Rule as Metop-C,1785451500000
+Rule as Metop-C,1787356800000
+Rule as Metop-C,1789426800000
+"Rule tuned (Metop grid, D 0)",1009362600000
+"Rule tuned (Metop grid, D 0)",1009905300000
+"Rule tuned (Metop grid, D 0)",1020861000000
+"Rule tuned (Metop grid, D 0)",1026846900000
+"Rule tuned (Metop grid, D 0)",1036867500000
+"Rule tuned (Metop grid, D 0)",1040355000000
+"Rule tuned (Metop grid, D 0)",1054134900000
+"Rule tuned (Metop grid, D 0)",1054361700000
+"Rule tuned (Metop grid, D 0)",1067209200000
+"Rule tuned (Metop grid, D 0)",1069480800000
+"Rule tuned (Metop grid, D 0)",1081680300000
+"Rule tuned (Metop grid, D 0)",1090795500000
+"Rule tuned (Metop grid, D 0)",1095632100000
+"Rule tuned (Metop grid, D 0)",1099310400000
+"Rule tuned (Metop grid, D 0)",1099873800000
+"Rule tuned (Metop grid, D 0)",1105794900000
+"Rule tuned (Metop grid, D 0)",1116038700000
+"Rule tuned (Metop grid, D 0)",1118971800000
+"Rule tuned (Metop grid, D 0)",1121320800000
+"Rule tuned (Metop grid, D 0)",1122480900000
+"Rule tuned (Metop grid, D 0)",1124705700000
+"Rule tuned (Metop grid, D 0)",1125588600000
+"Rule tuned (Metop grid, D 0)",1126146600000
+"Rule tuned (Metop grid, D 0)",1152203400000
+"Rule tuned (Metop grid, D 0)",1165365900000
+"Rule tuned (Metop grid, D 0)",1165995000000
+"Rule tuned (Metop grid, D 0)",1299550500000
+"Rule tuned (Metop grid, D 0)",1300705200000
+"Rule tuned (Metop grid, D 0)",1307403000000
+"Rule tuned (Metop grid, D 0)",1312453800000
+"Rule tuned (Metop grid, D 0)",1312938000000
+"Rule tuned (Metop grid, D 0)",1315378800000
+"Rule tuned (Metop grid, D 0)",1320397200000
+"Rule tuned (Metop grid, D 0)",1327310100000
+"Rule tuned (Metop grid, D 0)",1331109900000
+"Rule tuned (Metop grid, D 0)",1337233500000
+"Rule tuned (Metop grid, D 0)",1341635400000
+"Rule tuned (Metop grid, D 0)",1342131300000
+"Rule tuned (Metop grid, D 0)",1342560600000
+"Rule tuned (Metop grid, D 0)",1343050200000
+"Rule tuned (Metop grid, D 0)",1346548500000
+"Rule tuned (Metop grid, D 0)",1348813800000
+"Rule tuned (Metop grid, D 0)",1363433400000
+"Rule tuned (Metop grid, D 0)",1365678000000
+"Rule tuned (Metop grid, D 0)",1366884000000
+"Rule tuned (Metop grid, D 0)",1369247400000
+"Rule tuned (Metop grid, D 0)",1371859200000
+"Rule tuned (Metop grid, D 0)",1382966100000
+"Rule tuned (Metop grid, D 0)",1383416100000
+"Rule tuned (Metop grid, D 0)",1383813900000
+"Rule tuned (Metop grid, D 0)",1388271600000
+"Rule tuned (Metop grid, D 0)",1392893100000
+"Rule tuned (Metop grid, D 0)",1393321500000
+"Rule tuned (Metop grid, D 0)",1397847600000
+"Rule tuned (Metop grid, D 0)",1409653800000
+"Rule tuned (Metop grid, D 0)",1410408900000
+"Rule tuned (Metop grid, D 0)",1414971900000
+"Rule tuned (Metop grid, D 0)",1431421200000
+"Rule tuned (Metop grid, D 0)",1434620700000
+"Rule tuned (Metop grid, D 0)",1434940200000
+"Rule tuned (Metop grid, D 0)",1435310100000
+"Rule tuned (Metop grid, D 0)",1446104700000
+"Rule tuned (Metop grid, D 0)",1500025500000
+"Rule tuned (Metop grid, D 0)",1504590300000
+"Rule tuned (Metop grid, D 0)",1504812600000
+"Rule tuned (Metop grid, D 0)",1505072700000
+"Rule tuned (Metop grid, D 0)",1606762800000
+"Rule tuned (Metop grid, D 0)",1635450300000
+"Rule tuned (Metop grid, D 0)",1673595000000
+"Rule tuned (Metop grid, D 0)",1677303900000
+"Rule tuned (Metop grid, D 0)",1677374100000
+"Rule tuned (Metop grid, D 0)",1678696200000
+"Rule tuned (Metop grid, D 0)",1683693900000
+"Rule tuned (Metop grid, D 0)",1689498900000
+"Rule tuned (Metop grid, D 0)",1689683400000
+"Rule tuned (Metop grid, D 0)",1690234200000
+"Rule tuned (Metop grid, D 0)",1690580700000
+"Rule tuned (Metop grid, D 0)",1691233200000
+"Rule tuned (Metop grid, D 0)",1693555200000
+"Rule tuned (Metop grid, D 0)",1707752700000
+"Rule tuned (Metop grid, D 0)",1710501300000
+"Rule tuned (Metop grid, D 0)",1715719500000
+"Rule tuned (Metop grid, D 0)",1717830000000
+"Rule tuned (Metop grid, D 0)",1721714400000
+"Rule tuned (Metop grid, D 0)",1722888000000
+"Rule tuned (Metop grid, D 0)",1725248700000
+"Rule tuned (Metop grid, D 0)",1729941300000
+"Rule tuned (Metop grid, D 0)",1732225500000
+"Rule tuned (Metop grid, D 0)",1734789600000
+"Rule tuned (Metop grid, D 0)",1736031600000
+"Rule tuned (Metop grid, D 0)",1740463200000
+"Rule tuned (Metop grid, D 0)",1743439500000
+"Rule tuned (Metop grid, D 0)",1747171800000
+"Rule tuned (Metop grid, D 0)",1748702700000
+"Rule tuned (Metop grid, D 0)",1755950400000
+"Rule tuned (Metop grid, D 0)",1761122700000
+"Rule tuned (Metop grid, D 0)",1762781400000
+"Rule tuned (Metop grid, D 0)",1768787100000
+"Rule tuned (Metop grid, D 0)",1779759000000
+"Rule tuned (Metop grid, D 0)",1785449700000
+"Rule tuned (Metop grid, D 0)",1787398200000
+"Rule tuned (Metop grid, D 0, no small)",1009359000000
+"Rule tuned (Metop grid, D 0, no small)",1020860100000
+"Rule tuned (Metop grid, D 0, no small)",1026864900000
+"Rule tuned (Metop grid, D 0, no small)",1036883700000
+"Rule tuned (Metop grid, D 0, no small)",1040353200000
+"Rule tuned (Metop grid, D 0, no small)",1054135800000
+"Rule tuned (Metop grid, D 0, no small)",1054362600000
+"Rule tuned (Metop grid, D 0, no small)",1067220900000
+"Rule tuned (Metop grid, D 0, no small)",1069475400000
+"Rule tuned (Metop grid, D 0, no small)",1081680300000
+"Rule tuned (Metop grid, D 0, no small)",1090793700000
+"Rule tuned (Metop grid, D 0, no small)",1095632100000
+"Rule tuned (Metop grid, D 0, no small)",1099312200000
+"Rule tuned (Metop grid, D 0, no small)",1099867500000
+"Rule tuned (Metop grid, D 0, no small)",1105792200000
+"Rule tuned (Metop grid, D 0, no small)",1116035100000
+"Rule tuned (Metop grid, D 0, no small)",1118967300000
+"Rule tuned (Metop grid, D 0, no small)",1121310900000
+"Rule tuned (Metop grid, D 0, no small)",1122471000000
+"Rule tuned (Metop grid, D 0, no small)",1124754300000
+"Rule tuned (Metop grid, D 0, no small)",1126141200000
+"Rule tuned (Metop grid, D 0, no small)",1165416300000
+"Rule tuned (Metop grid, D 0, no small)",1165989600000
+"Rule tuned (Metop grid, D 0, no small)",1299547800000
+"Rule tuned (Metop grid, D 0, no small)",1300705200000
+"Rule tuned (Metop grid, D 0, no small)",1307441700000
+"Rule tuned (Metop grid, D 0, no small)",1312453800000
+"Rule tuned (Metop grid, D 0, no small)",1312928100000
+"Rule tuned (Metop grid, D 0, no small)",1320403500000
+"Rule tuned (Metop grid, D 0, no small)",1327305600000
+"Rule tuned (Metop grid, D 0, no small)",1331109000000
+"Rule tuned (Metop grid, D 0, no small)",1337234400000
+"Rule tuned (Metop grid, D 0, no small)",1341648900000
+"Rule tuned (Metop grid, D 0, no small)",1342129500000
+"Rule tuned (Metop grid, D 0, no small)",1342557000000
+"Rule tuned (Metop grid, D 0, no small)",1343048400000
+"Rule tuned (Metop grid, D 0, no small)",1348823700000
+"Rule tuned (Metop grid, D 0, no small)",1363435200000
+"Rule tuned (Metop grid, D 0, no small)",1365678000000
+"Rule tuned (Metop grid, D 0, no small)",1369246500000
+"Rule tuned (Metop grid, D 0, no small)",1371861000000
+"Rule tuned (Metop grid, D 0, no small)",1383004800000
+"Rule tuned (Metop grid, D 0, no small)",1383427800000
+"Rule tuned (Metop grid, D 0, no small)",1383809400000
+"Rule tuned (Metop grid, D 0, no small)",1388268000000
+"Rule tuned (Metop grid, D 0, no small)",1389044700000
+"Rule tuned (Metop grid, D 0, no small)",1392892200000
+"Rule tuned (Metop grid, D 0, no small)",1393317900000
+"Rule tuned (Metop grid, D 0, no small)",1396134000000
+"Rule tuned (Metop grid, D 0, no small)",1397848500000
+"Rule tuned (Metop grid, D 0, no small)",1409650200000
+"Rule tuned (Metop grid, D 0, no small)",1410419700000
+"Rule tuned (Metop grid, D 0, no small)",1414969200000
+"Rule tuned (Metop grid, D 0, no small)",1431415800000
+"Rule tuned (Metop grid, D 0, no small)",1434620700000
+"Rule tuned (Metop grid, D 0, no small)",1434962700000
+"Rule tuned (Metop grid, D 0, no small)",1446101100000
+"Rule tuned (Metop grid, D 0, no small)",1500022800000
+"Rule tuned (Metop grid, D 0, no small)",1504589400000
+"Rule tuned (Metop grid, D 0, no small)",1505070900000
+"Rule tuned (Metop grid, D 0, no small)",1635448500000
+"Rule tuned (Metop grid, D 0, no small)",1673591400000
+"Rule tuned (Metop grid, D 0, no small)",1677371400000
+"Rule tuned (Metop grid, D 0, no small)",1678695300000
+"Rule tuned (Metop grid, D 0, no small)",1683699300000
+"Rule tuned (Metop grid, D 0, no small)",1689504300000
+"Rule tuned (Metop grid, D 0, no small)",1689672600000
+"Rule tuned (Metop grid, D 0, no small)",1690234200000
+"Rule tuned (Metop grid, D 0, no small)",1690580700000
+"Rule tuned (Metop grid, D 0, no small)",1691240400000
+"Rule tuned (Metop grid, D 0, no small)",1693553400000
+"Rule tuned (Metop grid, D 0, no small)",1707762600000
+"Rule tuned (Metop grid, D 0, no small)",1710528300000
+"Rule tuned (Metop grid, D 0, no small)",1717825500000
+"Rule tuned (Metop grid, D 0, no small)",1721711700000
+"Rule tuned (Metop grid, D 0, no small)",1722883500000
+"Rule tuned (Metop grid, D 0, no small)",1725259500000
+"Rule tuned (Metop grid, D 0, no small)",1729968300000
+"Rule tuned (Metop grid, D 0, no small)",1732223700000
+"Rule tuned (Metop grid, D 0, no small)",1734805800000
+"Rule tuned (Metop grid, D 0, no small)",1736031600000
+"Rule tuned (Metop grid, D 0, no small)",1740455100000
+"Rule tuned (Metop grid, D 0, no small)",1743446700000
+"Rule tuned (Metop grid, D 0, no small)",1747166400000
+"Rule tuned (Metop grid, D 0, no small)",1748711700000
+"Rule tuned (Metop grid, D 0, no small)",1756075500000
+"Rule tuned (Metop grid, D 0, no small)",1761119100000
+"Rule tuned (Metop grid, D 0, no small)",1762784100000
+"Rule tuned (Metop grid, D 0, no small)",1768802400000
+"Rule tuned (Metop grid, D 0, no small)",1779763500000
+"Rule tuned (Metop grid, D 0, no small)",1785444300000

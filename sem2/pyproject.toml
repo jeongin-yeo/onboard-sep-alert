@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onboard_detector"
+version = "0.1.0"
+description = "Onboard SEP alert decision core: 15-minute aggregation, background and threshold (rule), persistence, classifier wrapper. Standard library + numpy."
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["onboard_detector"]
+package-dir = {"" = "code/lib"}   # the package lives in code/lib/onboard_detector

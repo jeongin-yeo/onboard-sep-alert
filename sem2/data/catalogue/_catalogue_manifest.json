@@ -1,0 +1,68 @@
+{
+ "source_url": "https://www.ngdc.noaa.gov/stp/space-weather/interplanetary-data/solar-proton-events/SEP%20page%20code.html",
+ "source_title": "NOAA SWPC, Solar Proton Events Affecting the Earth Environment, 1976 - Present",
+ "fetched_utc": null,
+ "http_headers": {},
+ "raw_file": "data\\catalogue\\sep_page_20260930.html",
+ "raw_sha256": "b3022589d1e3616035d157d0d9a1d1c73bfb3a8f4183e54ccd22d21a8125f01a",
+ "n_events_on_page": 320,
+ "n_rows_skipped": 0,
+ "page_begin_range": [
+  "1976-04-30T21:20:00+00:00",
+  "2026-07-30T18:45:00+00:00"
+ ],
+ "period": [
+  "20130101",
+  "20260930"
+ ],
+ "period_end_rule": "metop03 L1a nc 마지막 자료일(_download_manifest.json last_file_date)",
+ "n_events_in_period": 65,
+ "has_end_time_column": false,
+ "csv": "noaa_sep_catalogue.csv",
+ "csv_sha256": "b0a58bb99ea1bdad65aabb9219adbad07c76e1f43702b5056c625b2dd72dbf08",
+ "command": {
+  "argv": [
+   "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\.venv_win\\Scripts\\python.exe",
+   "0-2_build_catalogue.py",
+   "--from-file",
+   "data/catalogue/sep_page_20260930.html"
+  ],
+  "cwd": "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\C_PD_acta"
+ },
+ "git": {
+  "commit": "2b3e828b8ce34ea67ce984eca120018ba9268032",
+  "branch": "exp-c-acta",
+  "dirty": true
+ },
+ "crosscheck_original": {
+  "original_file": "Experiment_window\\C_PD\\NOAA_GOES\\noaa_goes_spe_cache_parquet\\spe_events.parquet",
+  "original_n_events": 319,
+  "original_begin_range": [
+   "1976-04-30T21:20:00+00:00",
+   "2026-01-18T22:55:00+00:00"
+  ],
+  "overlap": [
+   "1976-04-30T21:20:00+00:00",
+   "2026-01-18T22:55:00+00:00"
+  ],
+  "n_new_in_overlap": 318,
+  "n_original_in_overlap": 318,
+  "only_in_new": [
+   "2021-10-28T17:40:00+00:00"
+  ],
+  "only_in_original": [
+   "2021-10-28T16:35:00+00:00"
+  ]
+ },
+ "flare_year_fixes": {
+  "rule": "flare_time − begin_time > 180 일이면 flare 의 해를 하나 줄임(페이지의 flare 열은 월/일만 있고 해는 begin 행의 해를 씀). 2026-10-11 C42(2024-01-03 begin, 원문 'X5/3B 12/31 2203')에서 발견",
+  "fixes": [
+   {
+    "begin_time": "2024-01-03T20:05:00+00:00",
+    "flare_time_parsed": "2024-12-31T22:03:00+00:00",
+    "flare_time_fixed": "2023-12-31T22:03:00+00:00",
+    "raw": "X5/3B 12/31 2203"
+   }
+  ]
+ }
+}

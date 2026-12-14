@@ -1,0 +1,1052 @@
+model,train,op,seed,start_ms,end_ms
+Gated fine-tuned,5-fold,dev-selected,0,1051078500000,1051145100000
+Gated fine-tuned,5-fold,dev-selected,0,1054106100000,1054513800000
+Gated fine-tuned,5-fold,dev-selected,0,1067198400000,1067493600000
+Gated fine-tuned,5-fold,dev-selected,0,1067800500000,1068320700000
+Gated fine-tuned,5-fold,dev-selected,0,1069326000000,1069389000000
+Gated fine-tuned,5-fold,dev-selected,0,1070390700000,1070479800000
+Gated fine-tuned,5-fold,dev-selected,0,1081673100000,1081748700000
+Gated fine-tuned,5-fold,dev-selected,0,1090549800000,1090669500000
+Gated fine-tuned,5-fold,dev-selected,0,1090787400000,1090927800000
+Gated fine-tuned,5-fold,dev-selected,0,1095120000000,1095218100000
+Gated fine-tuned,5-fold,dev-selected,0,1095624000000,1095766200000
+Gated fine-tuned,5-fold,dev-selected,0,1099296000000,1099448100000
+Gated fine-tuned,5-fold,dev-selected,0,1099857600000,1100401200000
+Gated fine-tuned,5-fold,dev-selected,0,1105783200000,1106301600000
+Gated fine-tuned,5-fold,dev-selected,0,1116026100000,1116191700000
+Gated fine-tuned,5-fold,dev-selected,0,1118962800000,1119135600000
+Gated fine-tuned,5-fold,dev-selected,0,1121361300000,1121553000000
+Gated fine-tuned,5-fold,dev-selected,0,1121620500000,1121706000000
+Gated fine-tuned,5-fold,dev-selected,0,1122530400000,1122686100000
+Gated fine-tuned,5-fold,dev-selected,0,1124748900000,1124936100000
+Gated fine-tuned,5-fold,dev-selected,0,1125346500000,1125427500000
+Gated fine-tuned,5-fold,dev-selected,0,1125563400000,1125712800000
+Gated fine-tuned,5-fold,dev-selected,0,1126135800000,1126873800000
+Gated fine-tuned,5-fold,dev-selected,0,1152193500000,1152246600000
+Gated fine-tuned,5-fold,dev-selected,0,1165347000000,1165977000000
+Gated fine-tuned,5-fold,dev-selected,0,1165986900000,1166413500000
+Gated fine-tuned,5-fold,dev-selected,0,1296197100000,1296250200000
+Gated fine-tuned,5-fold,dev-selected,0,1299548700000,1299652200000
+Gated fine-tuned,5-fold,dev-selected,0,1300692600000,1300858200000
+Gated fine-tuned,5-fold,dev-selected,0,1307314800000,1307783700000
+Gated fine-tuned,5-fold,dev-selected,0,1312442100000,1312619400000
+Gated fine-tuned,5-fold,dev-selected,0,1312886700000,1313032500000
+Gated fine-tuned,5-fold,dev-selected,0,1315286100000,1315512000000
+Gated fine-tuned,5-fold,dev-selected,0,1316732400000,1317020400000
+Gated fine-tuned,5-fold,dev-selected,0,1317280500000,1317322800000
+Gated fine-tuned,5-fold,dev-selected,0,1320381000000,1320574500000
+Gated fine-tuned,5-fold,dev-selected,0,1322345700000,1322402400000
+Gated fine-tuned,5-fold,dev-selected,0,1327302000000,1327636800000
+Gated fine-tuned,5-fold,dev-selected,0,1327698900000,1328158800000
+Gated fine-tuned,5-fold,dev-selected,0,1331094600000,1331948700000
+Gated fine-tuned,5-fold,dev-selected,0,1337227200000,1337570100000
+Gated fine-tuned,5-fold,dev-selected,0,1341778500000,1341937800000
+Gated fine-tuned,5-fold,dev-selected,0,1342121400000,1342178100000
+Gated fine-tuned,5-fold,dev-selected,0,1342550700000,1342920600000
+Gated fine-tuned,5-fold,dev-selected,0,1343039400000,1343453400000
+Gated fine-tuned,5-fold,dev-selected,0,1348801200000,1348934400000
+Gated fine-tuned,5-fold,dev-selected,0,1352412000000,1352515500000
+Gated fine-tuned,5-fold,dev-selected,0,1365676200000,1365936300000
+Gated fine-tuned,5-fold,dev-selected,0,1366852500000,1366941600000
+Gated fine-tuned,5-fold,dev-selected,0,1368648900000,1368712800000
+Gated fine-tuned,5-fold,dev-selected,0,1369237500000,1369621800000
+Gated fine-tuned,5-fold,dev-selected,0,1380516300000,1380706200000
+Gated fine-tuned,5-fold,dev-selected,0,1381580100000,1381842000000
+Gated fine-tuned,5-fold,dev-selected,0,1382999400000,1383218100000
+Gated fine-tuned,5-fold,dev-selected,0,1383387300000,1383573600000
+Gated fine-tuned,5-fold,dev-selected,0,1384875000000,1384923600000
+Gated fine-tuned,5-fold,dev-selected,0,1388269800000,1388372400000
+Gated fine-tuned,5-fold,dev-selected,0,1389004200000,1389491100000
+Gated fine-tuned,5-fold,dev-selected,0,1392891300000,1392940800000
+Gated fine-tuned,5-fold,dev-selected,0,1393312500000,1393812000000
+Gated fine-tuned,5-fold,dev-selected,0,1396134000000,1396185300000
+Gated fine-tuned,5-fold,dev-selected,0,1397836800000,1398003300000
+Gated fine-tuned,5-fold,dev-selected,0,1409625000000,1410380100000
+Gated fine-tuned,5-fold,dev-selected,0,1410392700000,1410686100000
+Gated fine-tuned,5-fold,dev-selected,0,1411623000000,1411697700000
+Gated fine-tuned,5-fold,dev-selected,0,1418530500000,1418679000000
+Gated fine-tuned,5-fold,dev-selected,0,1431412200000,1431468900000
+Gated fine-tuned,5-fold,dev-selected,0,1434966300000,1435052700000
+Gated fine-tuned,5-fold,dev-selected,0,1446097500000,1446273900000
+Gated fine-tuned,5-fold,dev-selected,0,1447118100000,1447164000000
+Gated fine-tuned,5-fold,dev-selected,0,1451707200000,1451761200000
+Gated fine-tuned,5-fold,dev-selected,0,1500037200000,1500075000000
+Gated fine-tuned,5-fold,dev-selected,0,1504648800000,1504682100000
+Gated fine-tuned,5-fold,dev-selected,0,1504710000000,1504996200000
+Gated fine-tuned,5-fold,dev-selected,0,1505070000000,1505642400000
+Gated fine-tuned,5-fold,dev-selected,0,1626474600000,1626504300000
+Gated fine-tuned,5-fold,dev-selected,0,1635446700000,1635904800000
+Gated fine-tuned,5-fold,dev-selected,0,1642668300000,1642790700000
+Gated fine-tuned,5-fold,dev-selected,0,1645009200000,1645274700000
+Gated fine-tuned,5-fold,dev-selected,0,1647344700000,1647397800000
+Gated fine-tuned,5-fold,dev-selected,0,1647852300000,1647908100000
+Gated fine-tuned,5-fold,dev-selected,0,1648477800000,1648584900000
+Gated fine-tuned,5-fold,dev-selected,0,1648683000000,1648758600000
+Gated fine-tuned,5-fold,dev-selected,0,1648916100000,1648991700000
+Gated fine-tuned,5-fold,dev-selected,0,1652317200000,1652366700000
+Gated fine-tuned,5-fold,dev-selected,0,1661611500000,1661648400000
+Gated fine-tuned,5-fold,dev-selected,0,1677282300000,1677465900000
+Gated fine-tuned,5-fold,dev-selected,0,1678690800000,1678910400000
+Gated fine-tuned,5-fold,dev-selected,0,1683681300000,1683780300000
+Gated fine-tuned,5-fold,dev-selected,0,1689493500000,1689573600000
+Gated fine-tuned,5-fold,dev-selected,0,1693583100000,1693633500000
+Gated fine-tuned,5-fold,dev-selected,0,1702606500000,1702705500000
+Gated fine-tuned,5-fold,dev-selected,0,1706511600000,1706691600000
+Gated fine-tuned,5-fold,dev-selected,0,1707496200000,1707817500000
+Gated fine-tuned,5-fold,dev-selected,0,1708077600000,1708355700000
+Gated fine-tuned,5-fold,dev-selected,0,1711177200000,1711391400000
+Gated fine-tuned,5-fold,dev-selected,0,1715363100000,1715771700000
+Gated fine-tuned,5-fold,dev-selected,0,1716218100000,1716550200000
+Gated fine-tuned,5-fold,dev-selected,0,1717821000000,1718417700000
+Gated fine-tuned,5-fold,dev-selected,0,1721704500000,1721968200000
+Gated fine-tuned,5-fold,dev-selected,0,1725363000000,1725497100000
+Gated fine-tuned,5-fold,dev-selected,0,1726343100000,1726739100000
+Gated fine-tuned,5-fold,dev-selected,0,1728002700000,1728119700000
+Gated fine-tuned,5-fold,dev-selected,0,1728450900000,1728884700000
+Gated fine-tuned,5-fold,dev-selected,0,1729960200000,1730548800000
+Gated fine-tuned,5-fold,dev-selected,0,1732221000000,1732456800000
+Gated fine-tuned,5-fold,dev-selected,0,1733657400000,1733715000000
+Gated fine-tuned,5-fold,dev-selected,0,1734788700000,1734901200000
+Gated fine-tuned,5-fold,dev-selected,0,1736029800000,1736154900000
+Gated fine-tuned,5-fold,dev-selected,0,1740402000000,1740570300000
+Gated fine-tuned,5-fold,dev-selected,0,1743451200000,1743547500000
+Gated fine-tuned,5-fold,dev-selected,0,1747161900000,1747218600000
+Gated fine-tuned,5-fold,dev-selected,0,1748696400000,1748976300000
+Gated fine-tuned,5-fold,dev-selected,0,1755923400000,1755950400000
+Gated fine-tuned,5-fold,dev-selected,0,1756070100000,1756191600000
+Gated fine-tuned,5-fold,dev-selected,0,1761105600000,1761310800000
+Gated fine-tuned,5-fold,dev-selected,0,1762783200000,1763395200000
+Gated fine-tuned,5-fold,dev-selected,0,1768794300000,1769071500000
+Gated fine-tuned,5-fold,dev-selected,1,1051079400000,1051143300000
+Gated fine-tuned,5-fold,dev-selected,1,1054106100000,1054527300000
+Gated fine-tuned,5-fold,dev-selected,1,1067198400000,1067494500000
+Gated fine-tuned,5-fold,dev-selected,1,1067801400000,1068319800000
+Gated fine-tuned,5-fold,dev-selected,1,1069326000000,1069386300000
+Gated fine-tuned,5-fold,dev-selected,1,1070403300000,1070460900000
+Gated fine-tuned,5-fold,dev-selected,1,1081674000000,1081750500000
+Gated fine-tuned,5-fold,dev-selected,1,1090550700000,1090667700000
+Gated fine-tuned,5-fold,dev-selected,1,1090788300000,1090931400000
+Gated fine-tuned,5-fold,dev-selected,1,1095126300000,1095393600000
+Gated fine-tuned,5-fold,dev-selected,1,1095624000000,1095752700000
+Gated fine-tuned,5-fold,dev-selected,1,1099296000000,1099448100000
+Gated fine-tuned,5-fold,dev-selected,1,1099857600000,1100404800000
+Gated fine-tuned,5-fold,dev-selected,1,1105784100000,1106744400000
+Gated fine-tuned,5-fold,dev-selected,1,1116026100000,1116190800000
+Gated fine-tuned,5-fold,dev-selected,1,1118962800000,1119122100000
+Gated fine-tuned,5-fold,dev-selected,1,1121361300000,1121553000000
+Gated fine-tuned,5-fold,dev-selected,1,1121621400000,1121706900000
+Gated fine-tuned,5-fold,dev-selected,1,1122606000000,1122705900000
+Gated fine-tuned,5-fold,dev-selected,1,1124749800000,1124922600000
+Gated fine-tuned,5-fold,dev-selected,1,1125347400000,1125414000000
+Gated fine-tuned,5-fold,dev-selected,1,1125564300000,1125711000000
+Gated fine-tuned,5-fold,dev-selected,1,1126135800000,1126905300000
+Gated fine-tuned,5-fold,dev-selected,1,1152205200000,1152246600000
+Gated fine-tuned,5-fold,dev-selected,1,1165348800000,1166155200000
+Gated fine-tuned,5-fold,dev-selected,1,1296197100000,1296234000000
+Gated fine-tuned,5-fold,dev-selected,1,1299551400000,1299636900000
+Gated fine-tuned,5-fold,dev-selected,1,1300692600000,1300858200000
+Gated fine-tuned,5-fold,dev-selected,1,1307315700000,1307826900000
+Gated fine-tuned,5-fold,dev-selected,1,1312442100000,1312616700000
+Gated fine-tuned,5-fold,dev-selected,1,1312886700000,1313010000000
+Gated fine-tuned,5-fold,dev-selected,1,1315286100000,1315510200000
+Gated fine-tuned,5-fold,dev-selected,1,1316743200000,1317051000000
+Gated fine-tuned,5-fold,dev-selected,1,1317310200000,1317322800000
+Gated fine-tuned,5-fold,dev-selected,1,1320381000000,1320571800000
+Gated fine-tuned,5-fold,dev-selected,1,1322345700000,1322404200000
+Gated fine-tuned,5-fold,dev-selected,1,1327302000000,1327639500000
+Gated fine-tuned,5-fold,dev-selected,1,1327698900000,1328158800000
+Gated fine-tuned,5-fold,dev-selected,1,1331094600000,1331955000000
+Gated fine-tuned,5-fold,dev-selected,1,1337227200000,1337574600000
+Gated fine-tuned,5-fold,dev-selected,1,1341778500000,1341921600000
+Gated fine-tuned,5-fold,dev-selected,1,1342121400000,1342175400000
+Gated fine-tuned,5-fold,dev-selected,1,1342550700000,1342933200000
+Gated fine-tuned,5-fold,dev-selected,1,1343039400000,1343501100000
+Gated fine-tuned,5-fold,dev-selected,1,1348801200000,1348934400000
+Gated fine-tuned,5-fold,dev-selected,1,1352411100000,1352494800000
+Gated fine-tuned,5-fold,dev-selected,1,1365676200000,1365936300000
+Gated fine-tuned,5-fold,dev-selected,1,1366852500000,1366938000000
+Gated fine-tuned,5-fold,dev-selected,1,1368648900000,1368714600000
+Gated fine-tuned,5-fold,dev-selected,1,1369237500000,1369625400000
+Gated fine-tuned,5-fold,dev-selected,1,1380516300000,1380709800000
+Gated fine-tuned,5-fold,dev-selected,1,1381603500000,1381842000000
+Gated fine-tuned,5-fold,dev-selected,1,1382999400000,1383210900000
+Gated fine-tuned,5-fold,dev-selected,1,1383387300000,1383570900000
+Gated fine-tuned,5-fold,dev-selected,1,1384875900000,1384883100000
+Gated fine-tuned,5-fold,dev-selected,1,1384893900000,1384911900000
+Gated fine-tuned,5-fold,dev-selected,1,1388269800000,1388358900000
+Gated fine-tuned,5-fold,dev-selected,1,1389004200000,1389501000000
+Gated fine-tuned,5-fold,dev-selected,1,1392891300000,1392941700000
+Gated fine-tuned,5-fold,dev-selected,1,1393312500000,1393814700000
+Gated fine-tuned,5-fold,dev-selected,1,1396134000000,1396182600000
+Gated fine-tuned,5-fold,dev-selected,1,1397836800000,1398004200000
+Gated fine-tuned,5-fold,dev-selected,1,1409625000000,1410687000000
+Gated fine-tuned,5-fold,dev-selected,1,1411623000000,1411699500000
+Gated fine-tuned,5-fold,dev-selected,1,1418532300000,1418661900000
+Gated fine-tuned,5-fold,dev-selected,1,1431412200000,1431468900000
+Gated fine-tuned,5-fold,dev-selected,1,1434965400000,1435052700000
+Gated fine-tuned,5-fold,dev-selected,1,1446097500000,1446273900000
+Gated fine-tuned,5-fold,dev-selected,1,1451707200000,1451761200000
+Gated fine-tuned,5-fold,dev-selected,1,1504648800000,1504682100000
+Gated fine-tuned,5-fold,dev-selected,1,1504710000000,1504992600000
+Gated fine-tuned,5-fold,dev-selected,1,1505070000000,1505641500000
+Gated fine-tuned,5-fold,dev-selected,1,1635446700000,1635907500000
+Gated fine-tuned,5-fold,dev-selected,1,1642668300000,1642792500000
+Gated fine-tuned,5-fold,dev-selected,1,1645011000000,1645175700000
+Gated fine-tuned,5-fold,dev-selected,1,1647852300000,1647897300000
+Gated fine-tuned,5-fold,dev-selected,1,1648477800000,1648584900000
+Gated fine-tuned,5-fold,dev-selected,1,1648697400000,1648782000000
+Gated fine-tuned,5-fold,dev-selected,1,1648916100000,1648992600000
+Gated fine-tuned,5-fold,dev-selected,1,1652317200000,1652367600000
+Gated fine-tuned,5-fold,dev-selected,1,1677282300000,1677466800000
+Gated fine-tuned,5-fold,dev-selected,1,1678690800000,1678910400000
+Gated fine-tuned,5-fold,dev-selected,1,1683680400000,1683782100000
+Gated fine-tuned,5-fold,dev-selected,1,1689493500000,1689571800000
+Gated fine-tuned,5-fold,dev-selected,1,1693583100000,1693632600000
+Gated fine-tuned,5-fold,dev-selected,1,1702609200000,1702703700000
+Gated fine-tuned,5-fold,dev-selected,1,1706511600000,1706676300000
+Gated fine-tuned,5-fold,dev-selected,1,1707495300000,1707817500000
+Gated fine-tuned,5-fold,dev-selected,1,1708077600000,1708354800000
+Gated fine-tuned,5-fold,dev-selected,1,1711177200000,1711389600000
+Gated fine-tuned,5-fold,dev-selected,1,1715362200000,1715751900000
+Gated fine-tuned,5-fold,dev-selected,1,1716219000000,1716548400000
+Gated fine-tuned,5-fold,dev-selected,1,1717821000000,1718420400000
+Gated fine-tuned,5-fold,dev-selected,1,1721704500000,1721967300000
+Gated fine-tuned,5-fold,dev-selected,1,1725363000000,1725498900000
+Gated fine-tuned,5-fold,dev-selected,1,1726343100000,1726738200000
+Gated fine-tuned,5-fold,dev-selected,1,1728002700000,1728106200000
+Gated fine-tuned,5-fold,dev-selected,1,1728450900000,1728888300000
+Gated fine-tuned,5-fold,dev-selected,1,1729960200000,1730548800000
+Gated fine-tuned,5-fold,dev-selected,1,1732221000000,1732456800000
+Gated fine-tuned,5-fold,dev-selected,1,1733657400000,1733707800000
+Gated fine-tuned,5-fold,dev-selected,1,1734806700000,1734901200000
+Gated fine-tuned,5-fold,dev-selected,1,1736029800000,1736162100000
+Gated fine-tuned,5-fold,dev-selected,1,1740404700000,1740559500000
+Gated fine-tuned,5-fold,dev-selected,1,1743451200000,1743456600000
+Gated fine-tuned,5-fold,dev-selected,1,1743467400000,1743548400000
+Gated fine-tuned,5-fold,dev-selected,1,1747161900000,1747212300000
+Gated fine-tuned,5-fold,dev-selected,1,1748699100000,1748974500000
+Gated fine-tuned,5-fold,dev-selected,1,1756071900000,1756077300000
+Gated fine-tuned,5-fold,dev-selected,1,1756087200000,1756150200000
+Gated fine-tuned,5-fold,dev-selected,1,1761106500000,1761314400000
+Gated fine-tuned,5-fold,dev-selected,1,1762783200000,1763382600000
+Gated fine-tuned,5-fold,dev-selected,1,1768794300000,1768956300000
+Gated fine-tuned,5-fold,dev-selected,2,1051078500000,1051141500000
+Gated fine-tuned,5-fold,dev-selected,2,1054107000000,1054523700000
+Gated fine-tuned,5-fold,dev-selected,2,1067198400000,1067493600000
+Gated fine-tuned,5-fold,dev-selected,2,1067801400000,1068299100000
+Gated fine-tuned,5-fold,dev-selected,2,1069328700000,1069385400000
+Gated fine-tuned,5-fold,dev-selected,2,1070390700000,1070460900000
+Gated fine-tuned,5-fold,dev-selected,2,1081677600000,1081748700000
+Gated fine-tuned,5-fold,dev-selected,2,1090551600000,1090666800000
+Gated fine-tuned,5-fold,dev-selected,2,1090788300000,1090928700000
+Gated fine-tuned,5-fold,dev-selected,2,1095120900000,1095192900000
+Gated fine-tuned,5-fold,dev-selected,2,1095624000000,1095748200000
+Gated fine-tuned,5-fold,dev-selected,2,1099296900000,1099436400000
+Gated fine-tuned,5-fold,dev-selected,2,1099858500000,1100395800000
+Gated fine-tuned,5-fold,dev-selected,2,1105785000000,1106721900000
+Gated fine-tuned,5-fold,dev-selected,2,1116026100000,1116189900000
+Gated fine-tuned,5-fold,dev-selected,2,1118962800000,1119133800000
+Gated fine-tuned,5-fold,dev-selected,2,1121330700000,1121341500000
+Gated fine-tuned,5-fold,dev-selected,2,1121362200000,1121553000000
+Gated fine-tuned,5-fold,dev-selected,2,1121621400000,1121705100000
+Gated fine-tuned,5-fold,dev-selected,2,1122534000000,1122685200000
+Gated fine-tuned,5-fold,dev-selected,2,1124751600000,1124920800000
+Gated fine-tuned,5-fold,dev-selected,2,1125347400000,1125411300000
+Gated fine-tuned,5-fold,dev-selected,2,1125565200000,1125711000000
+Gated fine-tuned,5-fold,dev-selected,2,1126135800000,1126901700000
+Gated fine-tuned,5-fold,dev-selected,2,1152193500000,1152246600000
+Gated fine-tuned,5-fold,dev-selected,2,1165348800000,1166157900000
+Gated fine-tuned,5-fold,dev-selected,2,1296197100000,1296232200000
+Gated fine-tuned,5-fold,dev-selected,2,1299549600000,1299634200000
+Gated fine-tuned,5-fold,dev-selected,2,1300693500000,1300858200000
+Gated fine-tuned,5-fold,dev-selected,2,1307315700000,1307786400000
+Gated fine-tuned,5-fold,dev-selected,2,1312442100000,1312616700000
+Gated fine-tuned,5-fold,dev-selected,2,1312886700000,1313010900000
+Gated fine-tuned,5-fold,dev-selected,2,1315287000000,1315508400000
+Gated fine-tuned,5-fold,dev-selected,2,1316743200000,1317020400000
+Gated fine-tuned,5-fold,dev-selected,2,1317282300000,1317323700000
+Gated fine-tuned,5-fold,dev-selected,2,1320381900000,1320570900000
+Gated fine-tuned,5-fold,dev-selected,2,1322347500000,1322401500000
+Gated fine-tuned,5-fold,dev-selected,2,1327302000000,1327640400000
+Gated fine-tuned,5-fold,dev-selected,2,1327698900000,1328158800000
+Gated fine-tuned,5-fold,dev-selected,2,1331095500000,1331546400000
+Gated fine-tuned,5-fold,dev-selected,2,1331669700000,1331753400000
+Gated fine-tuned,5-fold,dev-selected,2,1331763300000,1331832600000
+Gated fine-tuned,5-fold,dev-selected,2,1337227200000,1337572800000
+Gated fine-tuned,5-fold,dev-selected,2,1341779400000,1341922500000
+Gated fine-tuned,5-fold,dev-selected,2,1342121400000,1342175400000
+Gated fine-tuned,5-fold,dev-selected,2,1342550700000,1342933200000
+Gated fine-tuned,5-fold,dev-selected,2,1343039400000,1343500200000
+Gated fine-tuned,5-fold,dev-selected,2,1348801200000,1348934400000
+Gated fine-tuned,5-fold,dev-selected,2,1352412900000,1352512800000
+Gated fine-tuned,5-fold,dev-selected,2,1365677100000,1365934500000
+Gated fine-tuned,5-fold,dev-selected,2,1366852500000,1366939800000
+Gated fine-tuned,5-fold,dev-selected,2,1368648900000,1368711900000
+Gated fine-tuned,5-fold,dev-selected,2,1369238400000,1369629000000
+Gated fine-tuned,5-fold,dev-selected,2,1380516300000,1380708000000
+Gated fine-tuned,5-fold,dev-selected,2,1381582800000,1381838400000
+Gated fine-tuned,5-fold,dev-selected,2,1383000300000,1383208200000
+Gated fine-tuned,5-fold,dev-selected,2,1383387300000,1383570000000
+Gated fine-tuned,5-fold,dev-selected,2,1384875900000,1384911900000
+Gated fine-tuned,5-fold,dev-selected,2,1388269800000,1388371500000
+Gated fine-tuned,5-fold,dev-selected,2,1389004200000,1389493800000
+Gated fine-tuned,5-fold,dev-selected,2,1392891300000,1392939900000
+Gated fine-tuned,5-fold,dev-selected,2,1393312500000,1393815600000
+Gated fine-tuned,5-fold,dev-selected,2,1396134000000,1396174500000
+Gated fine-tuned,5-fold,dev-selected,2,1397836800000,1397985300000
+Gated fine-tuned,5-fold,dev-selected,2,1409625900000,1410375600000
+Gated fine-tuned,5-fold,dev-selected,2,1410392700000,1410687000000
+Gated fine-tuned,5-fold,dev-selected,2,1411623000000,1411697700000
+Gated fine-tuned,5-fold,dev-selected,2,1418533200000,1418674500000
+Gated fine-tuned,5-fold,dev-selected,2,1431413100000,1431465300000
+Gated fine-tuned,5-fold,dev-selected,2,1434952800000,1435051800000
+Gated fine-tuned,5-fold,dev-selected,2,1446097500000,1446273900000
+Gated fine-tuned,5-fold,dev-selected,2,1447119900000,1447155000000
+Gated fine-tuned,5-fold,dev-selected,2,1451706300000,1451762100000
+Gated fine-tuned,5-fold,dev-selected,2,1500039900000,1500074100000
+Gated fine-tuned,5-fold,dev-selected,2,1504648800000,1504682100000
+Gated fine-tuned,5-fold,dev-selected,2,1504710000000,1504990800000
+Gated fine-tuned,5-fold,dev-selected,2,1505070000000,1505638800000
+Gated fine-tuned,5-fold,dev-selected,2,1635446700000,1635922800000
+Gated fine-tuned,5-fold,dev-selected,2,1642668300000,1642788900000
+Gated fine-tuned,5-fold,dev-selected,2,1645011900000,1645161300000
+Gated fine-tuned,5-fold,dev-selected,2,1647324900000,1647396000000
+Gated fine-tuned,5-fold,dev-selected,2,1647852300000,1647908100000
+Gated fine-tuned,5-fold,dev-selected,2,1648477800000,1648584900000
+Gated fine-tuned,5-fold,dev-selected,2,1648684800000,1648758600000
+Gated fine-tuned,5-fold,dev-selected,2,1648916100000,1648991700000
+Gated fine-tuned,5-fold,dev-selected,2,1652317200000,1652356800000
+Gated fine-tuned,5-fold,dev-selected,2,1661613300000,1661645700000
+Gated fine-tuned,5-fold,dev-selected,2,1677282300000,1677465000000
+Gated fine-tuned,5-fold,dev-selected,2,1678691700000,1678908600000
+Gated fine-tuned,5-fold,dev-selected,2,1683684000000,1683788400000
+Gated fine-tuned,5-fold,dev-selected,2,1689493500000,1689546600000
+Gated fine-tuned,5-fold,dev-selected,2,1693583100000,1693622700000
+Gated fine-tuned,5-fold,dev-selected,2,1702602900000,1702683900000
+Gated fine-tuned,5-fold,dev-selected,2,1706511600000,1706673600000
+Gated fine-tuned,5-fold,dev-selected,2,1707496200000,1707817500000
+Gated fine-tuned,5-fold,dev-selected,2,1708077600000,1708161300000
+Gated fine-tuned,5-fold,dev-selected,2,1711177200000,1711388700000
+Gated fine-tuned,5-fold,dev-selected,2,1715363100000,1715743800000
+Gated fine-tuned,5-fold,dev-selected,2,1716219000000,1716527700000
+Gated fine-tuned,5-fold,dev-selected,2,1717821000000,1718263800000
+Gated fine-tuned,5-fold,dev-selected,2,1721704500000,1721968200000
+Gated fine-tuned,5-fold,dev-selected,2,1725363900000,1725496200000
+Gated fine-tuned,5-fold,dev-selected,2,1726344000000,1726736400000
+Gated fine-tuned,5-fold,dev-selected,2,1728002700000,1728103500000
+Gated fine-tuned,5-fold,dev-selected,2,1728450900000,1728885600000
+Gated fine-tuned,5-fold,dev-selected,2,1729961100000,1730547900000
+Gated fine-tuned,5-fold,dev-selected,2,1732221000000,1732456800000
+Gated fine-tuned,5-fold,dev-selected,2,1733658300000,1733704200000
+Gated fine-tuned,5-fold,dev-selected,2,1734791400000,1734888600000
+Gated fine-tuned,5-fold,dev-selected,2,1736030700000,1736154900000
+Gated fine-tuned,5-fold,dev-selected,2,1740403800000,1740557700000
+Gated fine-tuned,5-fold,dev-selected,2,1743452100000,1743547500000
+Gated fine-tuned,5-fold,dev-selected,2,1747161900000,1747212300000
+Gated fine-tuned,5-fold,dev-selected,2,1748697300000,1748973600000
+Gated fine-tuned,5-fold,dev-selected,2,1756071000000,1756188900000
+Gated fine-tuned,5-fold,dev-selected,2,1761109200000,1761294600000
+Gated fine-tuned,5-fold,dev-selected,2,1762783200000,1763371800000
+Gated fine-tuned,5-fold,dev-selected,2,1768795200000,1768937400000
+Gated fine-tuned,5-fold,Metop-C,0,1051077600000,1051148700000
+Gated fine-tuned,5-fold,Metop-C,0,1054102500000,1054542600000
+Gated fine-tuned,5-fold,Metop-C,0,1067197500000,1067498100000
+Gated fine-tuned,5-fold,Metop-C,0,1067778000000,1068336900000
+Gated fine-tuned,5-fold,Metop-C,0,1069325100000,1069397100000
+Gated fine-tuned,5-fold,Metop-C,0,1070387100000,1070500500000
+Gated fine-tuned,5-fold,Metop-C,0,1081673100000,1081751400000
+Gated fine-tuned,5-fold,Metop-C,0,1090548900000,1091006100000
+Gated fine-tuned,5-fold,Metop-C,0,1091216700000,1091297700000
+Gated fine-tuned,5-fold,Metop-C,0,1095120000000,1095394500000
+Gated fine-tuned,5-fold,Metop-C,0,1095624000000,1095783300000
+Gated fine-tuned,5-fold,Metop-C,0,1099296000000,1099454400000
+Gated fine-tuned,5-fold,Metop-C,0,1099857600000,1100421900000
+Gated fine-tuned,5-fold,Metop-C,0,1105783200000,1106797500000
+Gated fine-tuned,5-fold,Metop-C,0,1116023400000,1116202500000
+Gated fine-tuned,5-fold,Metop-C,0,1118962800000,1119140100000
+Gated fine-tuned,5-fold,Metop-C,0,1121323500000,1121555700000
+Gated fine-tuned,5-fold,Metop-C,0,1121620500000,1121934600000
+Gated fine-tuned,5-fold,Metop-C,0,1122508800000,1122788700000
+Gated fine-tuned,5-fold,Metop-C,0,1124747100000,1124940600000
+Gated fine-tuned,5-fold,Metop-C,0,1125345600000,1125452700000
+Gated fine-tuned,5-fold,Metop-C,0,1125562500000,1125743400000
+Gated fine-tuned,5-fold,Metop-C,0,1126133100000,1126968300000
+Gated fine-tuned,5-fold,Metop-C,0,1152192600000,1152267300000
+Gated fine-tuned,5-fold,Metop-C,0,1165345200000,1166427000000
+Gated fine-tuned,5-fold,Metop-C,0,1296196200000,1296256500000
+Gated fine-tuned,5-fold,Metop-C,0,1299547800000,1299657600000
+Gated fine-tuned,5-fold,Metop-C,0,1300692600000,1300860000000
+Gated fine-tuned,5-fold,Metop-C,0,1307311200000,1307833200000
+Gated fine-tuned,5-fold,Metop-C,0,1312309800000,1312325100000
+Gated fine-tuned,5-fold,Metop-C,0,1312442100000,1312623900000
+Gated fine-tuned,5-fold,Metop-C,0,1312886700000,1313037900000
+Gated fine-tuned,5-fold,Metop-C,0,1315285200000,1315534500000
+Gated fine-tuned,5-fold,Metop-C,0,1316731500000,1317199500000
+Gated fine-tuned,5-fold,Metop-C,0,1317278700000,1317341700000
+Gated fine-tuned,5-fold,Metop-C,0,1320380100000,1320589800000
+Gated fine-tuned,5-fold,Metop-C,0,1322331300000,1322424900000
+Gated fine-tuned,5-fold,Metop-C,0,1327302000000,1327675500000
+Gated fine-tuned,5-fold,Metop-C,0,1327698900000,1328165100000
+Gated fine-tuned,5-fold,Metop-C,0,1331094600000,1331970300000
+Gated fine-tuned,5-fold,Metop-C,0,1337227200000,1337590800000
+Gated fine-tuned,5-fold,Metop-C,0,1341778500000,1341945000000
+Gated fine-tuned,5-fold,Metop-C,0,1342121400000,1342178100000
+Gated fine-tuned,5-fold,Metop-C,0,1342548900000,1342936800000
+Gated fine-tuned,5-fold,Metop-C,0,1343039400000,1343554200000
+Gated fine-tuned,5-fold,Metop-C,0,1347142500000,1347209100000
+Gated fine-tuned,5-fold,Metop-C,0,1348801200000,1349002800000
+Gated fine-tuned,5-fold,Metop-C,0,1352409300000,1352534400000
+Gated fine-tuned,5-fold,Metop-C,0,1365676200000,1366084800000
+Gated fine-tuned,5-fold,Metop-C,0,1366851600000,1366944300000
+Gated fine-tuned,5-fold,Metop-C,0,1368647100000,1368744300000
+Gated fine-tuned,5-fold,Metop-C,0,1369237500000,1369636200000
+Gated fine-tuned,5-fold,Metop-C,0,1380516300000,1380719700000
+Gated fine-tuned,5-fold,Metop-C,0,1381576500000,1381963500000
+Gated fine-tuned,5-fold,Metop-C,0,1382999400000,1383224400000
+Gated fine-tuned,5-fold,Metop-C,0,1383386400000,1383597000000
+Gated fine-tuned,5-fold,Metop-C,0,1384873200000,1384927200000
+Gated fine-tuned,5-fold,Metop-C,0,1388269800000,1388391300000
+Gated fine-tuned,5-fold,Metop-C,0,1389004200000,1389508200000
+Gated fine-tuned,5-fold,Metop-C,0,1392891300000,1392942600000
+Gated fine-tuned,5-fold,Metop-C,0,1393311600000,1393924500000
+Gated fine-tuned,5-fold,Metop-C,0,1396133100000,1396188000000
+Gated fine-tuned,5-fold,Metop-C,0,1397836800000,1398006000000
+Gated fine-tuned,5-fold,Metop-C,0,1409624100000,1410687900000
+Gated fine-tuned,5-fold,Metop-C,0,1411620300000,1411723800000
+Gated fine-tuned,5-fold,Metop-C,0,1418529600000,1418683500000
+Gated fine-tuned,5-fold,Metop-C,0,1431411300000,1431474300000
+Gated fine-tuned,5-fold,Metop-C,0,1434950100000,1435053600000
+Gated fine-tuned,5-fold,Metop-C,0,1446096600000,1446318000000
+Gated fine-tuned,5-fold,Metop-C,0,1447117200000,1447169400000
+Gated fine-tuned,5-fold,Metop-C,0,1451703600000,1451765700000
+Gated fine-tuned,5-fold,Metop-C,0,1453462200000,1453465800000
+Gated fine-tuned,5-fold,Metop-C,0,1500036300000,1500116400000
+Gated fine-tuned,5-fold,Metop-C,0,1504607400000,1504684800000
+Gated fine-tuned,5-fold,Metop-C,0,1504710000000,1505004300000
+Gated fine-tuned,5-fold,Metop-C,0,1505068200000,1505644200000
+Gated fine-tuned,5-fold,Metop-C,0,1626455700000,1626507900000
+Gated fine-tuned,5-fold,Metop-C,0,1635446700000,1635941700000
+Gated fine-tuned,5-fold,Metop-C,0,1642668300000,1642808700000
+Gated fine-tuned,5-fold,Metop-C,0,1645009200000,1645290000000
+Gated fine-tuned,5-fold,Metop-C,0,1647323100000,1647418500000
+Gated fine-tuned,5-fold,Metop-C,0,1647852300000,1647912600000
+Gated fine-tuned,5-fold,Metop-C,0,1648477800000,1648605600000
+Gated fine-tuned,5-fold,Metop-C,0,1648680300000,1648994400000
+Gated fine-tuned,5-fold,Metop-C,0,1652316300000,1652372100000
+Gated fine-tuned,5-fold,Metop-C,0,1661609700000,1661652000000
+Gated fine-tuned,5-fold,Metop-C,0,1677282300000,1677469500000
+Gated fine-tuned,5-fold,Metop-C,0,1678689900000,1678958100000
+Gated fine-tuned,5-fold,Metop-C,0,1683679500000,1683957600000
+Gated fine-tuned,5-fold,Metop-C,0,1689493500000,1689669900000
+Gated fine-tuned,5-fold,Metop-C,0,1693583100000,1693636200000
+Gated fine-tuned,5-fold,Metop-C,0,1702601100000,1702710000000
+Gated fine-tuned,5-fold,Metop-C,0,1704240900000,1704369600000
+Gated fine-tuned,5-fold,Metop-C,0,1706511600000,1706756400000
+Gated fine-tuned,5-fold,Metop-C,0,1707495300000,1707825600000
+Gated fine-tuned,5-fold,Metop-C,0,1708077600000,1708362900000
+Gated fine-tuned,5-fold,Metop-C,0,1711176300000,1711411200000
+Gated fine-tuned,5-fold,Metop-C,0,1715362200000,1715944500000
+Gated fine-tuned,5-fold,Metop-C,0,1716217200000,1716721200000
+Gated fine-tuned,5-fold,Metop-C,0,1717821000000,1718434800000
+Gated fine-tuned,5-fold,Metop-C,0,1721704500000,1722072600000
+Gated fine-tuned,5-fold,Metop-C,0,1725248700000,1725304500000
+Gated fine-tuned,5-fold,Metop-C,0,1725363000000,1725501600000
+Gated fine-tuned,5-fold,Metop-C,0,1726342200000,1726816500000
+Gated fine-tuned,5-fold,Metop-C,0,1727999100000,1728124200000
+Gated fine-tuned,5-fold,Metop-C,0,1728379800000,1728412200000
+Gated fine-tuned,5-fold,Metop-C,0,1728450900000,1728891900000
+Gated fine-tuned,5-fold,Metop-C,0,1729960200000,1730615400000
+Gated fine-tuned,5-fold,Metop-C,0,1732221000000,1732475700000
+Gated fine-tuned,5-fold,Metop-C,0,1733656500000,1733721300000
+Gated fine-tuned,5-fold,Metop-C,0,1734785100000,1734907500000
+Gated fine-tuned,5-fold,Metop-C,0,1736029800000,1736180100000
+Gated fine-tuned,5-fold,Metop-C,0,1740402000000,1740585600000
+Gated fine-tuned,5-fold,Metop-C,0,1743449400000,1743568200000
+Gated fine-tuned,5-fold,Metop-C,0,1747161900000,1747224900000
+Gated fine-tuned,5-fold,Metop-C,0,1748695500000,1748984400000
+Gated fine-tuned,5-fold,Metop-C,0,1755920700000,1756373400000
+Gated fine-tuned,5-fold,Metop-C,0,1761105600000,1761315300000
+Gated fine-tuned,5-fold,Metop-C,0,1762782300000,1763455500000
+Gated fine-tuned,5-fold,Metop-C,0,1763715600000,1763783100000
+Gated fine-tuned,5-fold,Metop-C,0,1768793400000,1769081400000
+Gated fine-tuned,5-fold,Metop-C,1,1051078500000,1051146000000
+Gated fine-tuned,5-fold,Metop-C,1,1054103400000,1054544400000
+Gated fine-tuned,5-fold,Metop-C,1,1067197500000,1067499900000
+Gated fine-tuned,5-fold,Metop-C,1,1067798700000,1068336900000
+Gated fine-tuned,5-fold,Metop-C,1,1069326000000,1069391700000
+Gated fine-tuned,5-fold,Metop-C,1,1070388000000,1070482500000
+Gated fine-tuned,5-fold,Metop-C,1,1081674000000,1081751400000
+Gated fine-tuned,5-fold,Metop-C,1,1090549800000,1091006100000
+Gated fine-tuned,5-fold,Metop-C,1,1091236500000,1091294100000
+Gated fine-tuned,5-fold,Metop-C,1,1095120000000,1095401700000
+Gated fine-tuned,5-fold,Metop-C,1,1095624000000,1095785100000
+Gated fine-tuned,5-fold,Metop-C,1,1099296000000,1099452600000
+Gated fine-tuned,5-fold,Metop-C,1,1099857600000,1100412900000
+Gated fine-tuned,5-fold,Metop-C,1,1105784100000,1106803800000
+Gated fine-tuned,5-fold,Metop-C,1,1116024300000,1116203400000
+Gated fine-tuned,5-fold,Metop-C,1,1118962800000,1119159000000
+Gated fine-tuned,5-fold,Metop-C,1,1121321700000,1121555700000
+Gated fine-tuned,5-fold,Metop-C,1,1121620500000,1121891400000
+Gated fine-tuned,5-fold,Metop-C,1,1122529500000,1122870600000
+Gated fine-tuned,5-fold,Metop-C,1,1124748000000,1125033300000
+Gated fine-tuned,5-fold,Metop-C,1,1125346500000,1125450900000
+Gated fine-tuned,5-fold,Metop-C,1,1125563400000,1125730800000
+Gated fine-tuned,5-fold,Metop-C,1,1126133100000,1126968300000
+Gated fine-tuned,5-fold,Metop-C,1,1152192600000,1152266400000
+Gated fine-tuned,5-fold,Metop-C,1,1165346100000,1166427900000
+Gated fine-tuned,5-fold,Metop-C,1,1296196200000,1296254700000
+Gated fine-tuned,5-fold,Metop-C,1,1299548700000,1299657600000
+Gated fine-tuned,5-fold,Metop-C,1,1300692600000,1300861800000
+Gated fine-tuned,5-fold,Metop-C,1,1307312100000,1307845800000
+Gated fine-tuned,5-fold,Metop-C,1,1312310700000,1312335000000
+Gated fine-tuned,5-fold,Metop-C,1,1312442100000,1312622100000
+Gated fine-tuned,5-fold,Metop-C,1,1312886700000,1313036100000
+Gated fine-tuned,5-fold,Metop-C,1,1315286100000,1315533600000
+Gated fine-tuned,5-fold,Metop-C,1,1316732400000,1317201300000
+Gated fine-tuned,5-fold,Metop-C,1,1317280500000,1317343500000
+Gated fine-tuned,5-fold,Metop-C,1,1320381000000,1320588900000
+Gated fine-tuned,5-fold,Metop-C,1,1322344800000,1322424900000
+Gated fine-tuned,5-fold,Metop-C,1,1327302000000,1327685400000
+Gated fine-tuned,5-fold,Metop-C,1,1327698900000,1328168700000
+Gated fine-tuned,5-fold,Metop-C,1,1331094600000,1331970300000
+Gated fine-tuned,5-fold,Metop-C,1,1337227200000,1337592600000
+Gated fine-tuned,5-fold,Metop-C,1,1341778500000,1341940500000
+Gated fine-tuned,5-fold,Metop-C,1,1342121400000,1342178100000
+Gated fine-tuned,5-fold,Metop-C,1,1342549800000,1342944900000
+Gated fine-tuned,5-fold,Metop-C,1,1343039400000,1343538900000
+Gated fine-tuned,5-fold,Metop-C,1,1347142500000,1347211800000
+Gated fine-tuned,5-fold,Metop-C,1,1348801200000,1348999200000
+Gated fine-tuned,5-fold,Metop-C,1,1352410200000,1352534400000
+Gated fine-tuned,5-fold,Metop-C,1,1365676200000,1366086600000
+Gated fine-tuned,5-fold,Metop-C,1,1366851600000,1366944300000
+Gated fine-tuned,5-fold,Metop-C,1,1368648900000,1368740700000
+Gated fine-tuned,5-fold,Metop-C,1,1369237500000,1369639800000
+Gated fine-tuned,5-fold,Metop-C,1,1380516300000,1380708900000
+Gated fine-tuned,5-fold,Metop-C,1,1381578300000,1381971600000
+Gated fine-tuned,5-fold,Metop-C,1,1382998500000,1383224400000
+Gated fine-tuned,5-fold,Metop-C,1,1383386400000,1383597000000
+Gated fine-tuned,5-fold,Metop-C,1,1384874100000,1384928100000
+Gated fine-tuned,5-fold,Metop-C,1,1388269800000,1388387700000
+Gated fine-tuned,5-fold,Metop-C,1,1389004200000,1389516300000
+Gated fine-tuned,5-fold,Metop-C,1,1392891300000,1392942600000
+Gated fine-tuned,5-fold,Metop-C,1,1393311600000,1393929900000
+Gated fine-tuned,5-fold,Metop-C,1,1396133100000,1396195200000
+Gated fine-tuned,5-fold,Metop-C,1,1397836800000,1398006900000
+Gated fine-tuned,5-fold,Metop-C,1,1409625000000,1410712200000
+Gated fine-tuned,5-fold,Metop-C,1,1411621200000,1411738200000
+Gated fine-tuned,5-fold,Metop-C,1,1418530500000,1418680800000
+Gated fine-tuned,5-fold,Metop-C,1,1431412200000,1431475200000
+Gated fine-tuned,5-fold,Metop-C,1,1434950100000,1435053600000
+Gated fine-tuned,5-fold,Metop-C,1,1446096600000,1446327900000
+Gated fine-tuned,5-fold,Metop-C,1,1447117200000,1447167600000
+Gated fine-tuned,5-fold,Metop-C,1,1451705400000,1451766600000
+Gated fine-tuned,5-fold,Metop-C,1,1500037200000,1500094800000
+Gated fine-tuned,5-fold,Metop-C,1,1504646100000,1504684800000
+Gated fine-tuned,5-fold,Metop-C,1,1504710000000,1505003400000
+Gated fine-tuned,5-fold,Metop-C,1,1505069100000,1505726100000
+Gated fine-tuned,5-fold,Metop-C,1,1626475500000,1626525900000
+Gated fine-tuned,5-fold,Metop-C,1,1635446700000,1635934500000
+Gated fine-tuned,5-fold,Metop-C,1,1642668300000,1642808700000
+Gated fine-tuned,5-fold,Metop-C,1,1645011000000,1645290900000
+Gated fine-tuned,5-fold,Metop-C,1,1647322200000,1647422100000
+Gated fine-tuned,5-fold,Metop-C,1,1647852300000,1647912600000
+Gated fine-tuned,5-fold,Metop-C,1,1648477800000,1648605600000
+Gated fine-tuned,5-fold,Metop-C,1,1648683000000,1648993500000
+Gated fine-tuned,5-fold,Metop-C,1,1652316300000,1652372100000
+Gated fine-tuned,5-fold,Metop-C,1,1661609700000,1661656500000
+Gated fine-tuned,5-fold,Metop-C,1,1677282300000,1677469500000
+Gated fine-tuned,5-fold,Metop-C,1,1678689900000,1679029200000
+Gated fine-tuned,5-fold,Metop-C,1,1683680400000,1683949500000
+Gated fine-tuned,5-fold,Metop-C,1,1689493500000,1689669900000
+Gated fine-tuned,5-fold,Metop-C,1,1693583100000,1693635300000
+Gated fine-tuned,5-fold,Metop-C,1,1702602000000,1702710000000
+Gated fine-tuned,5-fold,Metop-C,1,1704240900000,1704373200000
+Gated fine-tuned,5-fold,Metop-C,1,1706511600000,1706735700000
+Gated fine-tuned,5-fold,Metop-C,1,1707495300000,1707824700000
+Gated fine-tuned,5-fold,Metop-C,1,1708077600000,1708367400000
+Gated fine-tuned,5-fold,Metop-C,1,1711176300000,1711410300000
+Gated fine-tuned,5-fold,Metop-C,1,1715362200000,1715944500000
+Gated fine-tuned,5-fold,Metop-C,1,1716217200000,1716718500000
+Gated fine-tuned,5-fold,Metop-C,1,1717821000000,1718433900000
+Gated fine-tuned,5-fold,Metop-C,1,1721704500000,1722064500000
+Gated fine-tuned,5-fold,Metop-C,1,1725245100000,1725304500000
+Gated fine-tuned,5-fold,Metop-C,1,1725363000000,1725501600000
+Gated fine-tuned,5-fold,Metop-C,1,1726342200000,1726816500000
+Gated fine-tuned,5-fold,Metop-C,1,1727999100000,1728120600000
+Gated fine-tuned,5-fold,Metop-C,1,1728378000000,1728411300000
+Gated fine-tuned,5-fold,Metop-C,1,1728450900000,1728891900000
+Gated fine-tuned,5-fold,Metop-C,1,1729960200000,1730613600000
+Gated fine-tuned,5-fold,Metop-C,1,1732221000000,1732479300000
+Gated fine-tuned,5-fold,Metop-C,1,1733656500000,1733721300000
+Gated fine-tuned,5-fold,Metop-C,1,1734785100000,1734910200000
+Gated fine-tuned,5-fold,Metop-C,1,1736029800000,1736176500000
+Gated fine-tuned,5-fold,Metop-C,1,1740402900000,1740573000000
+Gated fine-tuned,5-fold,Metop-C,1,1743449400000,1743570000000
+Gated fine-tuned,5-fold,Metop-C,1,1747161900000,1747224000000
+Gated fine-tuned,5-fold,Metop-C,1,1748696400000,1748986200000
+Gated fine-tuned,5-fold,Metop-C,1,1755922500000,1756373400000
+Gated fine-tuned,5-fold,Metop-C,1,1757366100000,1757408400000
+Gated fine-tuned,5-fold,Metop-C,1,1761105600000,1761320700000
+Gated fine-tuned,5-fold,Metop-C,1,1762782300000,1763456400000
+Gated fine-tuned,5-fold,Metop-C,1,1763716500000,1763781300000
+Gated fine-tuned,5-fold,Metop-C,1,1768794300000,1769080500000
+Gated fine-tuned,5-fold,Metop-C,2,1051076700000,1051146000000
+Gated fine-tuned,5-fold,Metop-C,2,1054104300000,1054542600000
+Gated fine-tuned,5-fold,Metop-C,2,1067198400000,1067501700000
+Gated fine-tuned,5-fold,Metop-C,2,1067798700000,1068335100000
+Gated fine-tuned,5-fold,Metop-C,2,1069327800000,1069389900000
+Gated fine-tuned,5-fold,Metop-C,2,1070389800000,1070482500000
+Gated fine-tuned,5-fold,Metop-C,2,1081676700000,1081765800000
+Gated fine-tuned,5-fold,Metop-C,2,1090550700000,1090670400000
+Gated fine-tuned,5-fold,Metop-C,2,1090787400000,1090979100000
+Gated fine-tuned,5-fold,Metop-C,2,1095120000000,1095401700000
+Gated fine-tuned,5-fold,Metop-C,2,1095624000000,1095776100000
+Gated fine-tuned,5-fold,Metop-C,2,1099296900000,1099450800000
+Gated fine-tuned,5-fold,Metop-C,2,1099858500000,1100410200000
+Gated fine-tuned,5-fold,Metop-C,2,1105784100000,1106805600000
+Gated fine-tuned,5-fold,Metop-C,2,1116025200000,1116191700000
+Gated fine-tuned,5-fold,Metop-C,2,1118962800000,1119139200000
+Gated fine-tuned,5-fold,Metop-C,2,1121323500000,1121554800000
+Gated fine-tuned,5-fold,Metop-C,2,1121621400000,1121891400000
+Gated fine-tuned,5-fold,Metop-C,2,1122510600000,1122786900000
+Gated fine-tuned,5-fold,Metop-C,2,1124750700000,1124935200000
+Gated fine-tuned,5-fold,Metop-C,2,1125346500000,1125431100000
+Gated fine-tuned,5-fold,Metop-C,2,1125564300000,1125728100000
+Gated fine-tuned,5-fold,Metop-C,2,1126134900000,1126927800000
+Gated fine-tuned,5-fold,Metop-C,2,1152192600000,1152264600000
+Gated fine-tuned,5-fold,Metop-C,2,1165347900000,1166171400000
+Gated fine-tuned,5-fold,Metop-C,2,1296195300000,1296252900000
+Gated fine-tuned,5-fold,Metop-C,2,1299548700000,1299656700000
+Gated fine-tuned,5-fold,Metop-C,2,1300693500000,1300860900000
+Gated fine-tuned,5-fold,Metop-C,2,1307312100000,1307829600000
+Gated fine-tuned,5-fold,Metop-C,2,1312285500000,1312333200000
+Gated fine-tuned,5-fold,Metop-C,2,1312442100000,1312619400000
+Gated fine-tuned,5-fold,Metop-C,2,1312886700000,1313035200000
+Gated fine-tuned,5-fold,Metop-C,2,1315286100000,1315532700000
+Gated fine-tuned,5-fold,Metop-C,2,1316732400000,1317199500000
+Gated fine-tuned,5-fold,Metop-C,2,1317279600000,1317342600000
+Gated fine-tuned,5-fold,Metop-C,2,1320381000000,1320589800000
+Gated fine-tuned,5-fold,Metop-C,2,1322332200000,1322423100000
+Gated fine-tuned,5-fold,Metop-C,2,1327302000000,1327684500000
+Gated fine-tuned,5-fold,Metop-C,2,1327698900000,1328172300000
+Gated fine-tuned,5-fold,Metop-C,2,1331094600000,1331970300000
+Gated fine-tuned,5-fold,Metop-C,2,1337227200000,1337591700000
+Gated fine-tuned,5-fold,Metop-C,2,1341779400000,1341938700000
+Gated fine-tuned,5-fold,Metop-C,2,1342121400000,1342176300000
+Gated fine-tuned,5-fold,Metop-C,2,1342412100000,1342430100000
+Gated fine-tuned,5-fold,Metop-C,2,1342549800000,1342944900000
+Gated fine-tuned,5-fold,Metop-C,2,1343039400000,1343537100000
+Gated fine-tuned,5-fold,Metop-C,2,1347142500000,1347207300000
+Gated fine-tuned,5-fold,Metop-C,2,1348801200000,1348999200000
+Gated fine-tuned,5-fold,Metop-C,2,1352410200000,1352533500000
+Gated fine-tuned,5-fold,Metop-C,2,1365676200000,1366086600000
+Gated fine-tuned,5-fold,Metop-C,2,1366852500000,1366944300000
+Gated fine-tuned,5-fold,Metop-C,2,1368648000000,1368728100000
+Gated fine-tuned,5-fold,Metop-C,2,1369241100000,1369642500000
+Gated fine-tuned,5-fold,Metop-C,2,1380516300000,1380708900000
+Gated fine-tuned,5-fold,Metop-C,2,1381579200000,1381960800000
+Gated fine-tuned,5-fold,Metop-C,2,1382999400000,1383222600000
+Gated fine-tuned,5-fold,Metop-C,2,1383387300000,1383591600000
+Gated fine-tuned,5-fold,Metop-C,2,1384875000000,1384927200000
+Gated fine-tuned,5-fold,Metop-C,2,1388269800000,1388388600000
+Gated fine-tuned,5-fold,Metop-C,2,1389004200000,1389507300000
+Gated fine-tuned,5-fold,Metop-C,2,1392891300000,1392940800000
+Gated fine-tuned,5-fold,Metop-C,2,1393311600000,1393929000000
+Gated fine-tuned,5-fold,Metop-C,2,1396133100000,1396186200000
+Gated fine-tuned,5-fold,Metop-C,2,1397836800000,1398005100000
+Gated fine-tuned,5-fold,Metop-C,2,1409625000000,1410687900000
+Gated fine-tuned,5-fold,Metop-C,2,1411622100000,1411725600000
+Gated fine-tuned,5-fold,Metop-C,2,1418531400000,1418679900000
+Gated fine-tuned,5-fold,Metop-C,2,1431412200000,1431473400000
+Gated fine-tuned,5-fold,Metop-C,2,1434951900000,1435053600000
+Gated fine-tuned,5-fold,Metop-C,2,1446097500000,1446292800000
+Gated fine-tuned,5-fold,Metop-C,2,1447119000000,1447166700000
+Gated fine-tuned,5-fold,Metop-C,2,1451704500000,1451767500000
+Gated fine-tuned,5-fold,Metop-C,2,1500037200000,1500093900000
+Gated fine-tuned,5-fold,Metop-C,2,1504629000000,1504683900000
+Gated fine-tuned,5-fold,Metop-C,2,1504710000000,1505002500000
+Gated fine-tuned,5-fold,Metop-C,2,1505068200000,1505642400000
+Gated fine-tuned,5-fold,Metop-C,2,1626474600000,1626524100000
+Gated fine-tuned,5-fold,Metop-C,2,1635446700000,1635930900000
+Gated fine-tuned,5-fold,Metop-C,2,1642668300000,1642806000000
+Gated fine-tuned,5-fold,Metop-C,2,1645010100000,1645289100000
+Gated fine-tuned,5-fold,Metop-C,2,1647324000000,1647418500000
+Gated fine-tuned,5-fold,Metop-C,2,1647852300000,1647913500000
+Gated fine-tuned,5-fold,Metop-C,2,1648477800000,1648604700000
+Gated fine-tuned,5-fold,Metop-C,2,1648683900000,1648992600000
+Gated fine-tuned,5-fold,Metop-C,2,1652317200000,1652369400000
+Gated fine-tuned,5-fold,Metop-C,2,1661611500000,1661652000000
+Gated fine-tuned,5-fold,Metop-C,2,1677282300000,1677469500000
+Gated fine-tuned,5-fold,Metop-C,2,1678690800000,1678957200000
+Gated fine-tuned,5-fold,Metop-C,2,1683683100000,1683969300000
+Gated fine-tuned,5-fold,Metop-C,2,1689493500000,1689669900000
+Gated fine-tuned,5-fold,Metop-C,2,1693583100000,1693636200000
+Gated fine-tuned,5-fold,Metop-C,2,1702600200000,1702702800000
+Gated fine-tuned,5-fold,Metop-C,2,1706511600000,1706690700000
+Gated fine-tuned,5-fold,Metop-C,2,1707496200000,1707822000000
+Gated fine-tuned,5-fold,Metop-C,2,1708077600000,1708367400000
+Gated fine-tuned,5-fold,Metop-C,2,1711176300000,1711404900000
+Gated fine-tuned,5-fold,Metop-C,2,1715362200000,1715769900000
+Gated fine-tuned,5-fold,Metop-C,2,1716218100000,1716719400000
+Gated fine-tuned,5-fold,Metop-C,2,1717821000000,1718435700000
+Gated fine-tuned,5-fold,Metop-C,2,1721704500000,1722057300000
+Gated fine-tuned,5-fold,Metop-C,2,1725248700000,1725300900000
+Gated fine-tuned,5-fold,Metop-C,2,1725363900000,1725498900000
+Gated fine-tuned,5-fold,Metop-C,2,1726343100000,1726738200000
+Gated fine-tuned,5-fold,Metop-C,2,1728000900000,1728118800000
+Gated fine-tuned,5-fold,Metop-C,2,1728450900000,1728890100000
+Gated fine-tuned,5-fold,Metop-C,2,1729960200000,1730609100000
+Gated fine-tuned,5-fold,Metop-C,2,1732221000000,1732473900000
+Gated fine-tuned,5-fold,Metop-C,2,1733657400000,1733715000000
+Gated fine-tuned,5-fold,Metop-C,2,1734788700000,1734905700000
+Gated fine-tuned,5-fold,Metop-C,2,1736029800000,1736162100000
+Gated fine-tuned,5-fold,Metop-C,2,1740395700000,1740573000000
+Gated fine-tuned,5-fold,Metop-C,2,1743450300000,1743568200000
+Gated fine-tuned,5-fold,Metop-C,2,1747161900000,1747224000000
+Gated fine-tuned,5-fold,Metop-C,2,1748696400000,1748986200000
+Gated fine-tuned,5-fold,Metop-C,2,1755921600000,1756371600000
+Gated fine-tuned,5-fold,Metop-C,2,1761108300000,1761312600000
+Gated fine-tuned,5-fold,Metop-C,2,1762782300000,1763455500000
+Gated fine-tuned,5-fold,Metop-C,2,1763716500000,1763749800000
+Gated fine-tuned,5-fold,Metop-C,2,1768794300000,1769080500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1051078500000,1051146000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1054106100000,1054522800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1067198400000,1067492700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1067800500000,1068336000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1069326000000,1069389000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1070388000000,1070481600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1081673100000,1081750500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1090549800000,1090668600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1090787400000,1090932300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1095119100000,1095386400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1095623100000,1095775200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1099296000000,1099450800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1099857600000,1100409300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1105783200000,1106744400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1116024300000,1116192600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1118961000000,1119140100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1121361300000,1121555700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1121620500000,1121890500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1122530400000,1122770700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1124748900000,1124936100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1125346500000,1125432000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1125563400000,1125713700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1126133100000,1126923300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1152192600000,1152263700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1165347000000,1166171400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1296197100000,1296252900000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1299548700000,1299654000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1300692600000,1300857300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1307314800000,1307826000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1312439400000,1312618500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1312884000000,1313037000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1315286100000,1315532700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1316732400000,1317194100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1317280500000,1317322800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1320381000000,1320573600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1322344800000,1322403300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1327299300000,1327641300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1327696200000,1328161500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1331094600000,1331955000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1337225400000,1337575500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1341778500000,1341938700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1342120500000,1342177200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1342549800000,1342929600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1343038500000,1343539800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1348800300000,1348999200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1352411100000,1352532600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1365676200000,1366074900000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1366852500000,1366942500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1368648000000,1368728100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1369237500000,1369628100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1380514500000,1380708900000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1381580100000,1381859100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1382999400000,1383219000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1383387300000,1383590700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1384875000000,1384924500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1388268900000,1388375100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1389001500000,1389501000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1392891300000,1392940800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1393309800000,1393838100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1396132200000,1396187100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1397834100000,1398003300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1404044100000,1404052200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1409625000000,1410687900000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1411622100000,1411714800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1418530500000,1418683500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1431412200000,1431469800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1434964500000,1435052700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1446097500000,1446291000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1447118100000,1447166700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1451707200000,1451763000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1452055500000,1452062700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1452098700000,1452106800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1453434300000,1453446000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1500037200000,1500092100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1504646100000,1504683000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1504708200000,1504999800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1505066400000,1505642400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1635444900000,1635931800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1642666500000,1642791600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1645010100000,1645288200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1647345600000,1647418500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1647851400000,1647912600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1648475100000,1648605600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1648694700000,1648994400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1652316300000,1652368500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1661633100000,1661652000000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1677281400000,1677469500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1678689900000,1678935600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1683680400000,1683795600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1689492600000,1689572700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1693583100000,1693636200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1702604700000,1702704600000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1706509800000,1706756400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1707495300000,1707817500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1708075800000,1708354800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1711175400000,1711392300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1715361300000,1715944500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1716217200000,1716719400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1717818300000,1718421300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1721702700000,1722053700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1725363000000,1725499800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1726343100000,1726738200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1728006300000,1728124200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1728449100000,1728886500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1729960200000,1730549700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1732220100000,1732460400000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1733656500000,1733721300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1734804900000,1734907500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1736029800000,1736180100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1740402000000,1740583800000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1743451200000,1743547500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1747159200000,1747221300000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1748696400000,1748978100000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1755921600000,1756370700000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1761105600000,1761313500000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1762782300000,1763440200000
+Gated fine-tuned,all (in-sample),in-sample selected,0,1768793400000,1769073300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1051079400000,1051146000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1054106100000,1054540800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1067198400000,1067493600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1067801400000,1068334200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1069326000000,1069389000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1070388000000,1070480700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1081674000000,1081751400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1090550700000,1090668600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1090788300000,1090978200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1095126300000,1095400800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1095623100000,1095774300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1099296000000,1099450800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1099857600000,1100407500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1105784100000,1106766900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1116024300000,1116191700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1118961000000,1119139200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1121361300000,1121553900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1121621400000,1121884200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1122606000000,1122880500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1124749800000,1124936100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1125347400000,1125432000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1125564300000,1125712800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1126134000000,1126924200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1152192600000,1152246600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1165347000000,1166170500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1296197100000,1296252900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1299549600000,1299655800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1300693500000,1300860900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1307315700000,1307828700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1312439400000,1312619400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1312884000000,1313032500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1315286100000,1315511100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1316743200000,1317197700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1317310200000,1317340800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1320381000000,1320572700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1322345700000,1322423100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1327299300000,1327659300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1327696200000,1328162400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1331094600000,1331960400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1337225400000,1337591700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1341778500000,1341938700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1342120500000,1342176300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1342549800000,1342935900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1343039400000,1343537100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1348800300000,1348999200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1352411100000,1352532600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1365676200000,1366083000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1366852500000,1366942500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1368648900000,1368713700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1369237500000,1369629000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1380515400000,1380708900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1381603500000,1381846500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1382999400000,1383218100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1383387300000,1383573600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1384874100000,1384925400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1388268900000,1388374200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1389002400000,1389503700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1392891300000,1392940800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1393310700000,1393928100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1396133100000,1396185300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1397834100000,1398005100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1409625000000,1410687900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1411623000000,1411720200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1418532300000,1418679000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1431412200000,1431473400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1434964500000,1435053600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1446097500000,1446292800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1451707200000,1451763900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1504647900000,1504684800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1504708200000,1505001600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1505066400000,1505641500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1635444900000,1635930000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1642667400000,1642808700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1645011000000,1645271100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1647851400000,1647912600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1648476000000,1648605600000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1648695600000,1648808100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1648913400000,1648994400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1652317200000,1652366700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1677282300000,1677469500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1678690800000,1678958100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1683680400000,1683953100000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1689492600000,1689572700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1693583100000,1693635300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1702604700000,1702702800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1706509800000,1706699700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1707495300000,1707823800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1708075800000,1708360200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1711175400000,1711392300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1715362200000,1715945400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1716219000000,1716719400000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1717818300000,1718428500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1721703600000,1721967300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1725363000000,1725499800000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1726343100000,1726738200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1728009000000,1728119700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1728449100000,1728888300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1729961100000,1730565900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1732220100000,1732457700000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1733657400000,1733715900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1734806700000,1734907500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1736029800000,1736172000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1740404700000,1740573000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1743451200000,1743570000000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1747159200000,1747222200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1748697300000,1748977200000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1756070100000,1756215900000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1761105600000,1761315300000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1762782300000,1763455500000
+Gated fine-tuned,all (in-sample),in-sample selected,1,1768794300000,1769074200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1051078500000,1051144200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1054106100000,1054539900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1067198400000,1067493600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1067801400000,1068319800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1069326900000,1069387200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1070388900000,1070480700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1081674900000,1081749600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1090551600000,1090668600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1090788300000,1090930500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1095120900000,1095394500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1095624000000,1095768900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1099296900000,1099445400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1099858500000,1100407500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1105785000000,1106743500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1116024300000,1116190800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1118961900000,1119137400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1121330700000,1121553000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1121621400000,1121705100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1122534000000,1122855300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1124749800000,1124921700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1125347400000,1125427500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1125565200000,1125711900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1126134900000,1126921500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1152192600000,1152263700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1165347000000,1166169600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1296197100000,1296252000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1299549600000,1299652200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1300693500000,1300857300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1307315700000,1307826900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1312440300000,1312619400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1312884900000,1313033400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1315287000000,1315509300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1316743200000,1317051900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1317282300000,1317342600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1320381900000,1320573600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1322347500000,1322401500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1327300200000,1327657500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1327697100000,1328165100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1331095500000,1331960400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1337226300000,1337576400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1341779400000,1341936000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1342121400000,1342176300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1342550700000,1342935900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1343039400000,1343520900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1348801200000,1348935300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1352411100000,1352516400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1365677100000,1366076700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1366852500000,1366940700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1368648900000,1368712800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1369238400000,1369629900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1380516300000,1380707100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1381582800000,1381842900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1383000300000,1383216300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1383387300000,1383573600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1384874100000,1384925400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1388269800000,1388374200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1389003300000,1389503700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1392891300000,1392940800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1393310700000,1393837200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1396133100000,1396186200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1397835000000,1398003300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1409625900000,1410687000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1411622100000,1411701300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1418533200000,1418679000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1431413100000,1431468000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1434952800000,1435051800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1446097500000,1446290100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1447119900000,1447155900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1451706300000,1451763900000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1453435200000,1453439700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1500039000000,1500074100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1504647900000,1504683000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1504709100000,1505000700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1505067300000,1505640600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1635445800000,1635928200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1642667400000,1642806000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1645011900000,1645271100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1647324000000,1647416700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1647852300000,1647911700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1648476900000,1648603800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1648695600000,1648992600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1652317200000,1652367600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1661617800000,1661652000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1677282300000,1677467700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1678691700000,1678934700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1683681300000,1683786600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1689493500000,1689573600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1693583100000,1693634400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1702602000000,1702702800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1706510700000,1706676300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1707496200000,1707817500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1708076700000,1708170300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1711176300000,1711390500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1715362200000,1715767200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1716219000000,1716717600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1717819200000,1718426700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1721704500000,1721996100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1725363900000,1725498000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1726344000000,1726737300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1728002700000,1728107100000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1728450000000,1728887400000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1729961100000,1730567700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1732221000000,1732470300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1733658300000,1733715000000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1734808500000,1734905700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1736030700000,1736158500000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1740404700000,1740571200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1743451200000,1743568200000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1747160100000,1747218600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1748697300000,1748985300000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1756070100000,1756253700000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1761106500000,1761312600000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1762783200000,1763371800000
+Gated fine-tuned,all (in-sample),in-sample selected,2,1768794300000,1769074200000

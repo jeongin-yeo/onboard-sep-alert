@@ -1,0 +1,39 @@
+{
+ "input_size": 1,
+ "window_len": 40,
+ "source": "noaa15",
+ "combo": "C1",
+ "channels": [
+  "omni_p6"
+ ],
+ "seed": 1,
+ "epochs": 16,
+ "selection_metric": "macro",
+ "switches": {
+  "source": "noaa15",
+  "base": "hand",
+  "seed": 1,
+  "threads": 7,
+  "name": "madlog_W1_win40",
+  "bg": "madlog",
+  "bg_w": 1,
+  "small": 0.0,
+  "exclude_unsure": false,
+  "gate_k": -1.0,
+  "gate_ns": 0,
+  "gate_pre": 1.0,
+  "gate_post": 7.0,
+  "input": "z",
+  "window": 40,
+  "epoch": "macro",
+  "alarm_cfg": ""
+ },
+ "trained_on": "source development period only",
+ "label_commit": "67575749e0253823e5d1408cda5f15d015f0a415",
+ "hidden": [
+  16,
+  16,
+  16,
+  16
+ ]
+}

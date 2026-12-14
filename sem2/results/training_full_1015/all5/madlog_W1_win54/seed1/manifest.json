@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "source": "all5",
+  "base": "hand",
+  "seed": 1,
+  "source_satellites": [
+    "noaa15",
+    "noaa18",
+    "noaa19",
+    "metop01",
+    "metop02"
+  ],
+  "train_labels": "67575749e0253823e5d1408cda5f15d015f0a415",
+  "uses_target_data": false,
+  "switches": {
+    "source": "all5",
+    "base": "hand",
+    "seed": 1,
+    "threads": 7,
+    "name": "madlog_W1_win54",
+    "bg": "madlog",
+    "bg_w": 1,
+    "small": 0.0,
+    "exclude_unsure": false,
+    "gate_k": -1.0,
+    "gate_ns": 0,
+    "gate_pre": 1.0,
+    "gate_post": 7.0,
+    "input": "z",
+    "window": 54,
+    "epoch": "macro",
+    "alarm_cfg": ""
+  },
+  "blocks_sha256": "f554199a875ab5ada28730a87937927f3a8d4934819e70dcac0f9eb23438b18b",
+  "tables_sha256": {
+    "watchpoint": "38d8806aa8c1d92acf791f06dba80157af0ad427d582ec63aeaa6923c86d4648",
+    "actionpoint": "18fecd68df3f48764ea84e3f13248f7376c492831caff0534148b546137e539f"
+  },
+  "selection_metric": "macro",
+  "max_epochs": 100,
+  "patience": 15,
+  "threads": 7,
+  "preprocessing": {
+    "eps": 1.0,
+    "clip": 10.0,
+    "window": 14
+  },
+  "code_sha256": {
+    "train_full_1015.py": "033d068acbae0cc692e6e943fd707f20b12b587f297e41c30831843fbff5a919",
+    "tcn.py": "671a1499f146c499b9180517d1ca7ac2a5fe2583db444f4b817514a28c1556cb",
+    "training.py": "32cd034783ca603fa428683b8491647c26927c9fb0e8e55421e4ae59b4a0c4e1",
+    "operating_v2.py": "654adc072a8651753adb3b2bea1341bcf1543f881d4add2dde3a0c7175e66d7e",
+    "match.py": "0d8f80778b297bd48a3643b3b53f80da4cdb29dc2c6ae7ae4a89a3c793854a30"
+  },
+  "interpretation": "source development selection; no independent validation claim",
+  "created_utc": "2026-10-17T13:12:33.626147+00:00",
+  "folds": [
+    {
+      "fold": 0,
+      "best_epoch": 7,
+      "stopped_epoch": 22,
+      "best_selection_score": 0.8977830493952743
+    },
+    {
+      "fold": 1,
+      "best_epoch": 14,
+      "stopped_epoch": 29,
+      "best_selection_score": 0.9119913536350499
+    },
+    {
+      "fold": 2,
+      "best_epoch": 7,
+      "stopped_epoch": 22,
+      "best_selection_score": 0.8996877492361723
+    },
+    {
+      "fold": 3,
+      "best_epoch": 5,
+      "stopped_epoch": 20,
+      "best_selection_score": 0.9194144015117831
+    },
+    {
+      "fold": 4,
+      "best_epoch": 18,
+      "stopped_epoch": 33,
+      "best_selection_score": 0.8792881622001145
+    }
+  ],
+  "wall_s": 10317.73499999987,
+  "cpu_s": 71531.484375,
+  "window_len": 54,
+  "tcn_hidden": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "kept_windows": 1003260,
+  "kept_positive": 47173,
+  "active_fold": 4,
+  "deploy_epochs": 10,
+  "deploy_sha256": "4d41d2fa0c57eccc4462f1f95de87dee9bf78e394e4f7652b62b7339d87d7cb5"
+}

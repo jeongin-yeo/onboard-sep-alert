@@ -1,0 +1,25 @@
+{
+ "channels": [
+  "omni_p6"
+ ],
+ "input_size": 1,
+ "window_len": 40,
+ "hidden": [
+  16,
+  16,
+  16,
+  16
+ ],
+ "seed": 1,
+ "condition": "2019",
+ "period": [
+  "2019-01-01",
+  "2020-01-01"
+ ],
+ "epochs": 14,
+ "n_windows": 27477,
+ "n_positive": 53,
+ "script": "finetune_1017.py",
+ "init": "random",
+ "lr": 0.001
+}

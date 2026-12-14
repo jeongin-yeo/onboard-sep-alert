@@ -1,0 +1,3 @@
+sensor,mode,scores,ts,te,T,Te,Tg,kg,q,qe,sel_f1,engine_core_n_engine,engine_core_n_core,engine_core_n_same
+PROBA-1,gated,oof,0.8,0.5,90,90,75,0.5,1.0,0.0,0.7619047619047619,93,93,93
+PROBA-1,gated,all,0.8,0.5,90,75,75,0.5,1.0,0.0,0.7619047619047619,93,93,93

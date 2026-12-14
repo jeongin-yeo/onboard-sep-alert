@@ -1,0 +1,14 @@
+{
+ "input_size": 1,
+ "seed": 0,
+ "fold": 2,
+ "window_len": 54,
+ "best_epoch": 31,
+ "selection_metric": "macro",
+ "hidden": [
+  16,
+  16,
+  16,
+  16
+ ]
+}

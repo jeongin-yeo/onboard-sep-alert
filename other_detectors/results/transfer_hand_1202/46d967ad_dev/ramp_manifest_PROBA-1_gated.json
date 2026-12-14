@@ -1,0 +1,72 @@
+{
+ "commit": "46d967ad",
+ "sensor": "PROBA-1",
+ "sets": [
+  {
+   "year": "2024",
+   "n_year": 11,
+   "n_test": 21,
+   "test": [
+    [
+     "2019-01-01 00:00:00",
+     "2024-01-01 00:00:00"
+    ],
+    [
+     "2025-01-01 00:00:00",
+     "2026-10-20 00:00:00"
+    ]
+   ],
+   "k": [
+    11
+   ]
+  }
+ ],
+ "k_arg": "all",
+ "grid": {
+  "k": [
+   0.0,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "tau": [
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   0.95,
+   0.97,
+   0.99
+  ],
+  "win": [
+   15,
+   30,
+   60,
+   75,
+   90,
+   120,
+   180
+  ],
+  "q_s": [
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   1.0
+  ],
+  "q_e": [
+   0.0,
+   0.1,
+   0.2,
+   0.3,
+   0.4
+  ]
+ },
+ "ckpt_from": "D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/2639264e_dev,D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/3e06c104_dev,D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/1b8abcee_dev,D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/ca527b92_dev,D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/99fabecb_dev"
+}

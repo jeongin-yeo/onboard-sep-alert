@@ -1,0 +1,99 @@
+{
+  "status": "complete",
+  "source": "noaa18",
+  "base": "hand",
+  "seed": 2,
+  "source_satellites": [
+    "noaa18"
+  ],
+  "train_labels": "67575749e0253823e5d1408cda5f15d015f0a415",
+  "uses_target_data": false,
+  "switches": {
+    "source": "noaa18",
+    "base": "hand",
+    "seed": 2,
+    "threads": 7,
+    "name": "madlog_W1_win40",
+    "bg": "madlog",
+    "bg_w": 1,
+    "small": 0.0,
+    "exclude_unsure": false,
+    "gate_k": -1.0,
+    "gate_ns": 0,
+    "gate_pre": 1.0,
+    "gate_post": 7.0,
+    "input": "z",
+    "window": 40,
+    "epoch": "macro",
+    "alarm_cfg": ""
+  },
+  "blocks_sha256": "bcac8b9ef3febabc647a477779b3f511baafa6ccd0f0ea6a2d4cd0dcfb2ef3bf",
+  "tables_sha256": {
+    "watchpoint": "a3af951394a22b3a8e55814f98c0f2a989f4e026316f486fad12e3535cc2e533",
+    "actionpoint": "18fecd68df3f48764ea84e3f13248f7376c492831caff0534148b546137e539f"
+  },
+  "selection_metric": "macro",
+  "max_epochs": 100,
+  "patience": 15,
+  "threads": 7,
+  "preprocessing": {
+    "eps": 1.0,
+    "clip": 10.0,
+    "window": 14
+  },
+  "code_sha256": {
+    "train_full_1015.py": "033d068acbae0cc692e6e943fd707f20b12b587f297e41c30831843fbff5a919",
+    "tcn.py": "671a1499f146c499b9180517d1ca7ac2a5fe2583db444f4b817514a28c1556cb",
+    "training.py": "32cd034783ca603fa428683b8491647c26927c9fb0e8e55421e4ae59b4a0c4e1",
+    "operating_v2.py": "654adc072a8651753adb3b2bea1341bcf1543f881d4add2dde3a0c7175e66d7e",
+    "match.py": "0d8f80778b297bd48a3643b3b53f80da4cdb29dc2c6ae7ae4a89a3c793854a30"
+  },
+  "interpretation": "source development selection; no independent validation claim",
+  "created_utc": "2026-10-18T09:39:36.203521+00:00",
+  "folds": [
+    {
+      "fold": 0,
+      "best_epoch": 11,
+      "stopped_epoch": 26,
+      "best_selection_score": 0.904335661403822
+    },
+    {
+      "fold": 1,
+      "best_epoch": 37,
+      "stopped_epoch": 52,
+      "best_selection_score": 0.9037290173226875
+    },
+    {
+      "fold": 2,
+      "best_epoch": 23,
+      "stopped_epoch": 38,
+      "best_selection_score": 0.9226965617196834
+    },
+    {
+      "fold": 3,
+      "best_epoch": 15,
+      "stopped_epoch": 30,
+      "best_selection_score": 0.90006021857195
+    },
+    {
+      "fold": 4,
+      "best_epoch": 4,
+      "stopped_epoch": 19,
+      "best_selection_score": 0.8941009499445476
+    }
+  ],
+  "wall_s": 2211.312000000151,
+  "cpu_s": 15205.859375,
+  "window_len": 40,
+  "tcn_hidden": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "kept_windows": 203870,
+  "kept_positive": 9663,
+  "active_fold": 4,
+  "deploy_epochs": 18,
+  "deploy_sha256": "dfba4c69ab9720eb5bce756ed925c6e23030921ef32fef7e8fdb03be70e7124c"
+}

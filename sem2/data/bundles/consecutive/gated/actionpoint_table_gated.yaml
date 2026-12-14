@@ -1,0 +1,23 @@
+# 최종 운용점 Jetson 묶음(all5, 시드 0, code/5_deploy/01_bundle_consecutive.py), 모드 gated.
+table: actionpoint
+bin_minutes: {value: 15, unit: min, status: decided, note: 집계 길이. 실험값 15분(정인 결정). 바꾸면 watchpoint table 의 floor 도 다시 계산해야 함}
+watchpoints:
+  value: [omni_p6]
+  unit: null
+  status: decided
+  note: omni_p6 단일 채널
+classifier_inputs:
+  value: [omni_p6]
+  unit: null
+  status: decided
+  note: AI 입력 omni_p6(C1)
+combine: {value: OR, unit: null, status: UNDECIDED, note: IAA 값(원고 §4.3 logical union). OR/AND 비교는 6장}
+gate_n: {value: 5, unit: tick, status: decided, note: 'gated 게이트 N(게이트 k 는 watchpoint k). 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'}
+alert_m: {value: 6, unit: tick, status: decided, note: 'M_start. 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'}
+tau: {value: 0.97, unit: dimensionless, status: decided, note: 'τ_start. 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'}
+gate_close: {value: classifier, unit: null, status: decided, note: 래치(분류기 음성 M_end 연속이면 닫힘)}
+alert_by: {value: classifier, unit: null, status: decided, note: ALERT 를 분류기가 정함(원고 §3.3). 정인 결정 2026-10-01}
+release_m: {value: 2, unit: tick, status: decided, note: 'M_end. 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'}
+tau_start: {value: 0.97, unit: dimensionless, status: decided, note: 'τ_start. 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'}
+tau_end: {value: 0.6, unit: dimensionless, status: decided, note: 'τ_end. 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'}
+ai_background_freeze: {value: gate_open, unit: null, status: decided, note: ALERT 다음 tick 부터 해제까지 게이트 열린 tick 의 배경으로 AI 입력(E40)}

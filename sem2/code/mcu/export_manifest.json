@@ -1,0 +1,17 @@
+{
+ "source": "results/training_full_1015/all5/madlog_W1_win40/seed0/deploy.pt",
+ "source_sha256": "8301058c2562e768b4b4bc5b24d52984244bc55a8b2afee7374e203538c64359",
+ "window_len": 40,
+ "levels": 4,
+ "channels": 16,
+ "dilations": [
+  1,
+  2,
+  4,
+  8
+ ],
+ "params_folded": 5618,
+ "bytes_fp32": 22472,
+ "macs_per_inference_full_window": 217632,
+ "numpy_vs_torch_max_abs_diff": 1.3044054014699213e-07
+}

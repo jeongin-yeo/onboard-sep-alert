@@ -1,0 +1,4 @@
+sensor,recipe,events,tp,fp,f1,re-alert,late,after,unrelated
+PROBA-1,LEO,32,22,10,0.6875,6,4,0,0
+CRaTER,smooth,69,55,13,0.8029197080291971,9,4,0,0
+GPS ns56 P2,smooth,35,23,3,0.7540983606557377,1,2,0,0

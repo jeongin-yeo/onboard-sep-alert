@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+venv/
+*.egg-info/
+
+# raw and derived data that the download/build scripts recreate
+sem2/data/l1a_nc/
+sem2/data/l1a_parquet/
+sem2/data/cache_agg/
+sem2/data/fft_orbit_*/
+other_detectors/data/*
+!other_detectors/data/labels/
+!other_detectors/data/inventory/
+*.nc
+*.nc.part
+*.parquet
+*.tmp
+
+# logs and build products
+*.log
+*.tar.gz
+*.ulg
+*.px4
+*.elf
+
+# host build folders
+sem2/code/mcu/core/work/
+sem2/code/mcu/px4_sep_core_bench/work/
+
+# out-of-fold TCN outputs of the stored checkpoints (read by the evaluation stage)
+!sem2/results/training_full_1015/**/oof.parquet
+
+# raw Jetson power records (tegrastats, 1 Hz) of the replay runs behind the hardware tables and Supplement figure
+!sem2/results/resource_acta_op1208/*/tegrastats.log
+# console record of the Pixhawk replay session (times of the 81 replays; board id digits set to zeros)
+!sem2/results/px4_board_1209/session_235425/session.log

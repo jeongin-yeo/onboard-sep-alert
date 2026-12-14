@@ -1,0 +1,24 @@
+# 손라벨 재선택 표 후보(소스 noaa18, 6-6_hand_select.py). params/ 의 카탈로그 표는 그대로 둔다.
+table: actionpoint
+bin_minutes: {value: 15, unit: min, status: decided, note: 집계 길이. 실험값 15분(정인 결정). 바꾸면 watchpoint table 의 floor 도 다시 계산해야 함}
+watchpoints:
+  value: [omni_p6]
+  unit: null
+  status: decided
+  note: 'C1: omni_p6 단일 채널(규칙 단독 기준선, gated 의 게이트 채널, 결정 지시서 6장)'
+classifier_inputs:
+  value: [omni_p6]
+  unit: null
+  status: decided
+  note: AI 입력 채널. 실험 조건 C1/C3/C5(지시서 3·6장), 본 표 값은 C1. 분류기 카운터(M)의 결측 초기화는 이 채널로만 센다(지시서 3장)
+combine: {value: OR, unit: null, status: UNDECIDED, note: IAA 값(원고 §4.3 logical union). OR/AND 비교는 6장}
+gate_n: {value: 5, unit: tick, status: UNDECIDED, note: '손라벨 재선택 후보: 규칙 단독 C1 의 N'}
+alert_m: {value: 4, unit: tick, status: UNDECIDED, note: M. 분류기 연속 양성 횟수(ALERT·분류기 해제). IAA 구현 기본값(원고 §3.3)}
+tau: {value: 0.5, unit: dimensionless, status: UNDECIDED, note: '분류기 확률 임계. IAA 값(sc_offboard_node.py:180 AI_THRESHOLD)'}
+alert_by: {value: classifier, unit: null, status: decided, note: ALERT 를 분류기가 정함(원고 §3.3). 정인 결정 2026-10-01}
+basis:
+  status: 손라벨 기준 선택(labels-v1)
+  grid_csv_sha256: 84a56250b5d7a191b036d10c1bd5b0d7dd4b05b5ea73e506d54d587c72ac5b48
+  selection_rule: F1 → FP/유효 관측일 → N → W → k(지시서 6장)
+  made_by_git: {commit: 7e00eaa0585c19ffe24d11c0b220728a8c892886, branch: exp-c-acta, dirty: true}
+  catalogue_table: params\noaa18

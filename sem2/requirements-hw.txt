@@ -1,0 +1,4 @@
+# Extra packages for the flight-computer scripts (code/mcu/px4_sep_core_bench: board_session.py, feed_counts.py, SITL).
+# Versions installed when this repository was checked on 2026-12-12 (the versions of the board runs were not recorded).
+pymavlink==2.4.50
+pyserial==3.5

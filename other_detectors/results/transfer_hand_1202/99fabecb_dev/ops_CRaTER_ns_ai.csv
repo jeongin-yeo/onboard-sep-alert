@@ -1,0 +1,2 @@
+sensor,mode,scores,ts,T,q,Te,te,qe,sel_f1,engine_core_n_engine,engine_core_n_core,engine_core_n_same
+CRaTER,ai,oof,0.97,480,1.0,480,0.3,0.0,0.8646464646464648,173,173,173

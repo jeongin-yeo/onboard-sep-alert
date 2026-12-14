@@ -1,0 +1,4 @@
+sensor,block,model,train,D,k,T,q,Te,qe,n_events,tp,fp,fn,f1,pod,far,delay_h,realert,fp_re,f1_re,engine_core_n_engine,engine_core_n_core,engine_core_n_same
+GPS ns56 P2,dev,Rule as Metop-C,none,0.0,0.5,360,0.6,120,0.2,35,30,277,5,0.17543859649122806,0.8571428571428571,0.9022801302931596,3.625,12,265,0.18181818181818182,,,
+GPS ns56 P2,dev,"Rule tuned (Metop grid, D 0)",all (in-sample),0.0,1.5,240,1.0,240,0.1,35,33,3,2,0.9295774647887324,0.9428571428571428,0.08333333333333333,5.25,1,2,0.9428571428571428,36.0,36.0,36.0
+GPS ns56 P2,dev,"Rule tuned (Metop grid, D 0, no small)",all (in-sample),0.0,0.5,360,1.0,60,0.0,35,29,1,6,0.8923076923076924,0.8285714285714286,0.03333333333333333,7.0,1,0,0.90625,30.0,30.0,30.0

@@ -1,0 +1,25 @@
+{
+ "commit": "2639264e",
+ "sensor": "CRaTER",
+ "year": 2024,
+ "n_year": 24,
+ "n_test": 45,
+ "test": [
+  [
+   "2019-01-01 00:00:00",
+   "2024-01-01 00:00:00"
+  ],
+  [
+   "2025-01-01 00:00:00",
+   "2026-07-02 00:00:00"
+  ]
+ ],
+ "k": [
+  1,
+  3,
+  5,
+  10,
+  24
+ ],
+ "ckpt_from": "D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/1b8abcee_dev,D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/3e06c104_dev"
+}

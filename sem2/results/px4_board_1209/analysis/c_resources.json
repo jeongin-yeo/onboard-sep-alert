@@ -1,0 +1,48 @@
+{
+ "ulog": "14_56_01.ulg",
+ "modes": {
+  "rule": {
+   "cpu_load_mode": 0.47099483013153076,
+   "cpu_load_idle": 0.46544763445854187,
+   "cpu_added_pp": 0.5547195672988892,
+   "power_median_mode_w": 3.981890916824341,
+   "power_median_idle_w": 3.9831676483154297,
+   "power_added_w": -0.0012767314910888672,
+   "power_mean_mode_w": 4.441860198974609,
+   "duration_s": 3774.849179
+  },
+  "tcn": {
+   "cpu_load_mode": 0.5171759128570557,
+   "cpu_load_idle": 0.46630242466926575,
+   "cpu_added_pp": 5.087348818778992,
+   "power_median_mode_w": 3.9799370765686035,
+   "power_median_idle_w": 3.954246759414673,
+   "power_added_w": 0.025690317153930664,
+   "power_mean_mode_w": 4.432728290557861,
+   "duration_s": 3725.703138
+  },
+  "gated": {
+   "cpu_load_mode": 0.4917546212673187,
+   "cpu_load_idle": 0.4661320745944977,
+   "cpu_added_pp": 2.5622546672821045,
+   "power_median_mode_w": 3.9458587169647217,
+   "power_median_idle_w": 3.9330073595046997,
+   "power_added_w": 0.012851357460021973,
+   "power_mean_mode_w": 4.392016887664795,
+   "duration_s": 3829.109829
+  }
+ },
+ "baseline_10min_median_sd_w": 0.023117532837346768,
+ "baseline_10min_median_range_w": 0.0762481689453125,
+ "baseline_blocks": 19,
+ "fraction_samples_above_5w": {
+  "idle#0": 0.24105650284185892,
+  "svc-file-m3#1": 0.22787775529762538,
+  "idle#2": 0.23953098827470687,
+  "svc-file-m4#3": 0.22516055912353608,
+  "idle#4": 0.20067001675041876,
+  "svc-file-m2#5": 0.21106503595611778,
+  "idle#6": 0.22475679302247567
+ },
+ "power_resolved": false
+}

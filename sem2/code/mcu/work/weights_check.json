@@ -1,0 +1,24 @@
+{
+ "same_weights": {
+  "rc": 0,
+  "bytes": 22492,
+  "loaded_equals_builtin_bitwise": true,
+  "restored_equals_builtin_bitwise": true,
+  "host": "rc 0 loaded 1 crc 6106ce8b windows 2000 params 5618"
+ },
+ "other_weights": {
+  "rc": 0,
+  "source": "other_detectors/results/transfer_hand_1202/2639264e_dev/ft_CRaTER_y2024k24_s0.pt",
+  "max_abs_diff_vs_torch": 2.384185791015625e-07,
+  "differs_from_builtin": true,
+  "restored_equals_builtin_bitwise": true,
+  "host": "rc 0 loaded 1 crc ce0c9977 windows 2000 params 5618"
+ },
+ "corrupt": {
+  "rc": -6,
+  "rejected": true,
+  "still_builtin_bitwise": true,
+  "host": "rc -6 loaded 0 crc 00000000 windows 2000 params 5618"
+ },
+ "pass": true
+}

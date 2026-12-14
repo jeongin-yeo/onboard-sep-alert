@@ -1,0 +1,5 @@
+menuconfig MODULES_SEP_CORE_BENCH
+	bool "sep_core_bench"
+	default n
+	---help---
+		On-board check and timing of the SEP detector core (rule-gated TCN) on the flight controller MCU.

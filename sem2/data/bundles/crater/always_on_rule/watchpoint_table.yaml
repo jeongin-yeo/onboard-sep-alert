@@ -1,0 +1,59 @@
+# CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19)
+table: watchpoint
+sample_interval_s:
+  value: 900
+  unit: s
+  status: decided
+  note: 'CRaTER 15분 자료: 표본 하나 = tick 하나(tick 입력으로 넣음)'
+zero_frame_channel:
+  value: omni_p6
+  unit: null
+  status: decided
+  note: '계수 0 frame 기준 채널: 이 채널 15분 bin 의 유효 표본이 모두 0이면 그 tick 은 모든 채널 결측(정인 결정 a,
+    2026-10-05, 지시서 3장). 6기 전 기간 15구간 147 bin, 모두 22채널 0·HK_data 0'
+watchpoints:
+  omni_p6:
+    bg_window_days:
+      value: 1
+      unit: day
+      status: decided
+      note: 'W1(매일 00 UTC, 지난 1일). 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/criteria_1016.csv'
+    k:
+      value: 0.0
+      unit: dimensionless
+      status: decided
+      note: CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19)
+    quantum:
+      value: 11.380555555555556
+      unit: '#/s'
+      status: decided
+      note: CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19) — 1계수 해상도(자료별
+        floor)
+    floor:
+      value: 11.380555555555556
+      unit: '#/s'
+      status: decided
+      note: CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19)
+    background_space:
+      value: log10
+      unit: null
+      status: decided
+      note: log10(max(x, floor)) 의 median·1.4826·MAD(madlog, bg_methods_1016 과 같음)
+    bg_carry_days:
+      value: 3
+      unit: day
+      status: decided
+      note: CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19)
+    offset_min:
+      value: 0.6
+      unit: dex
+      status: decided
+      note: CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19)
+    bg_min_fraction:
+      value: 0.25
+      unit: dimensionless
+      status: decided
+      note: CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19)
+basis:
+  note: CRaTER 매끄러운 배경 레시피(uni_recipe_1109, 보드 e5 표와 같은 값, 11-19)
+  source: board_session.py prep_e5 → work/e5_info.json

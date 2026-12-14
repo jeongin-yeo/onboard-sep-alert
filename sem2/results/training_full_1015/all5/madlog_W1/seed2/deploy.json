@@ -1,0 +1,30 @@
+{
+ "input_size": 1,
+ "source": "all5",
+ "combo": "C1",
+ "channels": [
+  "omni_p6"
+ ],
+ "seed": 2,
+ "epochs": 15,
+ "selection_metric": "macro",
+ "switches": {
+  "source": "all5",
+  "base": "hand",
+  "seed": 2,
+  "threads": 7,
+  "name": "madlog_W1",
+  "bg": "madlog",
+  "bg_w": 1,
+  "small": 0.0,
+  "gate_k": -1.0,
+  "gate_ns": 0,
+  "gate_pre": 1.0,
+  "gate_post": 7.0,
+  "input": "z",
+  "epoch": "macro",
+  "alarm_cfg": ""
+ },
+ "trained_on": "source development period only",
+ "label_commit": "67575749e0253823e5d1408cda5f15d015f0a415"
+}

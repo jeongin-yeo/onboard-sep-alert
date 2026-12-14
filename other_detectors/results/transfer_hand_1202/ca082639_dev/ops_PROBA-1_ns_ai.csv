@@ -1,0 +1,2 @@
+sensor,mode,scores,ts,T,q,Te,te,qe,sel_f1,engine_core_n_engine,engine_core_n_core,engine_core_n_same
+PROBA-1,ai,oof,0.99,180,0.5,120,0.5,0.2,0.6976744186046512,93,93,93

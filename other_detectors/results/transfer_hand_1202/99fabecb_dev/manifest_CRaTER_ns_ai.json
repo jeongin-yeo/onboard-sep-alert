@@ -1,0 +1,57 @@
+{
+ "commit": "99fabecb",
+ "sensor": "CRaTER",
+ "labels": "lro_crater/hand_labels_crater_GOOD.csv",
+ "label_period": [
+  "2019-01-01",
+  "2026-07-01"
+ ],
+ "folds": "C_PD_acta folds: 사건 ±10 일 블록 + 21 일 조용한 블록, 사건 크기 뱀 순서(assign_folds_by_size) 5, 경계 40 tick 제외",
+ "small_out": true,
+ "finetune": "Metop 배포 모델(seed 0–2)에서 전 층, 배포 epoch, 조기종료 없음",
+ "core": "onboard_detector(Python), Metop 배포 표 final/{always_on_classifier,gated} 의 floor 만 자료별, 자료 처음부터 끝까지, 채점은 라벨 기간",
+ "selection": "Metop 평가 엔진: 상시 TCN = kofn_tcn 2단계(저장 점수), Rule-gated = 03_select_gated(freeze_engine_gate, 전체 격자·시드 공통·select_criteria.order)",
+ "gated_grid": {
+  "k": [
+   0.0,
+   0.5,
+   1.0
+  ],
+  "N": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "M_start": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "M_end": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "tau": [
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   0.95,
+   0.97,
+   0.99
+  ]
+ },
+ "floor": 11.380555555555556,
+ "ckpt_from": "D:/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/1604d92a_dev,/d/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/a330e26d_dev,/d/VS_code/Pixhawk_ReID/Experiment_window/C_PD_multi/results/transfer_hand_1202/60d97f50_dev"
+}

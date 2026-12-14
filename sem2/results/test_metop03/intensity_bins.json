@@ -1,0 +1,122 @@
+{
+ "status": "decided(정인 결정 2026-10-12, 보고용, 선택에 쓰지 않음)",
+ "definition": "이벤트 중 omni_p6 15분 평균의 중앙값 ÷ onset 앞 24 h 중앙값",
+ "rule": "6기 전체 손라벨 이벤트(소스 2013–2018 + metop03 2019–시험 종료일) 세기의 3분위",
+ "edges": [
+  1.3109388458225668,
+  1.7255685068282471
+ ],
+ "names": [
+  "<1.31",
+  "1.31-1.73",
+  ">=1.73"
+ ],
+ "n_events_measured": 235,
+ "per_sat": {
+  "noaa15": {
+   "period": [
+    "2013-01-01T00:00:00+00:00",
+    "2019-01-01T00:00:00+00:00"
+   ],
+   "n_events": 34,
+   "n_measured": 34,
+   "median": 1.4092333237952412
+  },
+  "noaa18": {
+   "period": [
+    "2013-01-01T00:00:00+00:00",
+    "2019-01-01T00:00:00+00:00"
+   ],
+   "n_events": 33,
+   "n_measured": 33,
+   "median": 1.480948348856901
+  },
+  "noaa19": {
+   "period": [
+    "2013-01-01T00:00:00+00:00",
+    "2019-01-01T00:00:00+00:00"
+   ],
+   "n_events": 35,
+   "n_measured": 35,
+   "median": 1.4604847207586933
+  },
+  "metop01": {
+   "period": [
+    "2013-01-01T00:00:00+00:00",
+    "2019-01-01T00:00:00+00:00"
+   ],
+   "n_events": 33,
+   "n_measured": 33,
+   "median": 1.3572060123784262
+  },
+  "metop02": {
+   "period": [
+    "2013-01-01T00:00:00+00:00",
+    "2019-01-01T00:00:00+00:00"
+   ],
+   "n_events": 33,
+   "n_measured": 33,
+   "median": 1.4594142259414224
+  },
+  "metop03": {
+   "period": [
+    "2019-01-01T00:00:00+00:00",
+    "2026-10-01T00:00:00+00:00"
+   ],
+   "n_events": 67,
+   "n_measured": 67,
+   "median": 1.4790602655771197
+  }
+ },
+ "labels": {
+  "commit": "2b3e828b8ce34ea67ce984eca120018ba9268032",
+  "requested": "2b3e828b8ce34ea67ce984eca120018ba9268032",
+  "files": {
+   "noaa15": {
+    "path": "Experiment_window/C_PD_acta/labels/hand_labels_noaa15_omni_p6.csv",
+    "sha256": "75ed86661a2c24a0b2b3bba928988ca2fe177938d3d5695cea194acf37ea1f81",
+    "worktree_differs": false
+   },
+   "noaa18": {
+    "path": "Experiment_window/C_PD_acta/labels/hand_labels_noaa18_omni_p6.csv",
+    "sha256": "aebb55be1c775c26b46339124b4d9f2bb918938d2f4fbbf502355179f3328478",
+    "worktree_differs": false
+   },
+   "noaa19": {
+    "path": "Experiment_window/C_PD_acta/labels/hand_labels_noaa19_omni_p6.csv",
+    "sha256": "de7b301cf607e8420589016ae8694f0586b58db6efcac8c99bae96dbc76207b0",
+    "worktree_differs": false
+   },
+   "metop01": {
+    "path": "Experiment_window/C_PD_acta/labels/hand_labels_metop01_omni_p6.csv",
+    "sha256": "62e598396b383f627b1a47060f17d80954b44286e4c84a6a1edee7ee4e611692",
+    "worktree_differs": false
+   },
+   "metop02": {
+    "path": "Experiment_window/C_PD_acta/labels/hand_labels_metop02_omni_p6.csv",
+    "sha256": "13c60088e141e67a536026fc790c4fa8365c1f6bac191f79b12eb9636f8611ff",
+    "worktree_differs": false
+   },
+   "metop03": {
+    "path": "Experiment_window/C_PD_acta/labels/hand_labels_metop03_omni_p6.csv",
+    "sha256": "e5c54a37004791c95fbcef3bafe6203e4d8884d47eda358f0837bfbf3fc3d064",
+    "worktree_differs": false
+   }
+  }
+ },
+ "command": {
+  "argv": [
+   "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\.venv_win\\Scripts\\python.exe",
+   "8-1_intensity_bins.py",
+   "--label-commit",
+   "2b3e828b8ce34ea67ce984eca120018ba9268032"
+  ],
+  "cwd": "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\C_PD_acta"
+ },
+ "created_utc": "2026-10-12T05:45:07.099676+00:00",
+ "git": {
+  "commit": "acf2552b5d395138c9e6cfa7a03e567826e33e52",
+  "branch": "exp-c-acta",
+  "dirty": true
+ }
+}

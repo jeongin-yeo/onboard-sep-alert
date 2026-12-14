@@ -1,0 +1,7 @@
+sensor,block,model,train,op,seed,n_events,tp,fp,fn,f1,pod,far,delay_h,realert,fp_re,f1_re
+PROBA-1,dev OOF,Gated fine-tuned,5-fold,dev-selected,0,32,24,8,8,0.75,0.75,0.25,9.875,1,7,0.7619047619047619
+PROBA-1,dev OOF,Gated fine-tuned,5-fold,dev-selected,1,32,24,7,8,0.7619047619047619,0.75,0.22580645161290322,9.875,0,7,0.7619047619047619
+PROBA-1,dev OOF,Gated fine-tuned,5-fold,dev-selected,2,32,24,8,8,0.75,0.75,0.25,11.875,1,7,0.7619047619047619
+PROBA-1,dev OOF,Gated fine-tuned,5-fold,Metop-C,0,32,23,11,9,0.696969696969697,0.71875,0.3235294117647059,13.0,2,9,0.71875
+PROBA-1,dev OOF,Gated fine-tuned,5-fold,Metop-C,1,32,23,12,9,0.6865671641791045,0.71875,0.34285714285714286,12.5,2,10,0.7076923076923077
+PROBA-1,dev OOF,Gated fine-tuned,5-fold,Metop-C,2,32,23,11,9,0.696969696969697,0.71875,0.3235294117647059,12.25,2,9,0.71875

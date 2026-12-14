@@ -1,0 +1,126 @@
+{
+ "file": "12_05_34.ulg",
+ "phases": [
+  {
+   "phase": "svc-tick-m2",
+   "t_start_s": -16.379765,
+   "duration_s": 19.718013,
+   "vehicle_angular_velocity": {
+    "n": 161,
+    "dt_med_us": 20657.5,
+    "dt_sd_us": 1650.0281464337017,
+    "dt_p99_us": 22496.41,
+    "dt_max_us": 23756.0,
+    "missed_frac": 0.0,
+    "lat_mean_us": 112.3975155279503,
+    "lat_p99_us": 729.6000000000004,
+    "lat_max_us": 781.0
+   },
+   "vehicle_torque_setpoint": {
+    "n": 160,
+    "dt_med_us": 21233.0,
+    "dt_sd_us": 2446.971687975706,
+    "dt_p99_us": 23025.359999999986,
+    "dt_max_us": 42496.0,
+    "missed_frac": 0.006289308176100629,
+    "lat_mean_us": 102.36875,
+    "lat_p99_us": 105.41,
+    "lat_max_us": 686.0
+   },
+   "actuator_motors": {
+    "n": 32,
+    "dt_med_us": 101238.0,
+    "dt_sd_us": 17716.447231301194,
+    "dt_p99_us": 170376.49999999994,
+    "dt_max_us": 200000.0,
+    "missed_frac": 0.03225806451612903,
+    "lat_mean_us": 117.03125,
+    "lat_p99_us": 122.0,
+    "lat_max_us": 122.0
+   },
+   "rate_err_rms_dps": {
+    "roll": 6.8353641526735345,
+    "pitch": 4.901091176319844,
+    "yaw": 0.054520675786456814
+   },
+   "cpu_load_mean": 0.47001543641090393,
+   "cpu_load_max": 0.5480992197990417,
+   "ram_usage_mean": 0.4962800145149231,
+   "ram_usage_max": 0.5004062652587891,
+   "power_w_mean": 4.4685540199279785,
+   "power_w_sd": 0.8399279117584229,
+   "power_n": 18,
+   "current_a_mean": 0.2682291567325592,
+   "voltage_v_mean": 16.65959930419922,
+   "n_dropouts": 5,
+   "dropout_ms": 19.0,
+   "ticks": 2,
+   "alert_ticks": 0,
+   "tcn_ticks": 2,
+   "nav_states": [
+    "Stabilized"
+   ]
+  },
+  {
+   "phase": "svc-file-m2",
+   "t_start_s": 3.338248,
+   "duration_s": 3711.026321,
+   "vehicle_angular_velocity": {
+    "n": 184975,
+    "dt_med_us": 21244.0,
+    "dt_sd_us": 3352.730624615928,
+    "dt_p99_us": 22502.0,
+    "dt_max_us": 338744.0,
+    "missed_frac": 0.0007568631267096998,
+    "lat_mean_us": 104.29298013245032,
+    "lat_p99_us": 693.0,
+    "lat_max_us": 1334.0
+   },
+   "vehicle_torque_setpoint": {
+    "n": 184913,
+    "dt_med_us": 21241.0,
+    "dt_sd_us": 3478.371965522646,
+    "dt_p99_us": 22502.0,
+    "dt_max_us": 360003.0,
+    "missed_frac": 0.0008382365665830232,
+    "lat_mean_us": 115.2641025779691,
+    "lat_p99_us": 706.0,
+    "lat_max_us": 1344.0
+   },
+   "actuator_motors": {
+    "n": 36980,
+    "dt_med_us": 101243.0,
+    "dt_sd_us": 7625.920175839868,
+    "dt_p99_us": 102504.0,
+    "dt_max_us": 497499.0,
+    "missed_frac": 0.002677195164823278,
+    "lat_mean_us": 131.7921308815576,
+    "lat_p99_us": 719.0,
+    "lat_max_us": 899.0
+   },
+   "rate_err_rms_dps": {
+    "roll": 6.803567378926369,
+    "pitch": 4.792992616170027,
+    "yaw": 0.049633382221452714
+   },
+   "cpu_load_mean": 0.4869232177734375,
+   "cpu_load_max": 0.5756820440292358,
+   "ram_usage_mean": 0.5061267018318176,
+   "ram_usage_max": 0.508125364780426,
+   "power_w_mean": 4.533914089202881,
+   "power_w_sd": 1.5826785564422607,
+   "power_n": 18491,
+   "current_a_mean": 0.27382075786590576,
+   "voltage_v_mean": 16.55898094177246,
+   "n_dropouts": 278,
+   "dropout_ms": 12017.0,
+   "ticks": 186,
+   "alert_ticks": 0,
+   "tcn_ticks": 186,
+   "nav_states": [
+    "Stabilized"
+   ]
+  }
+ ],
+ "events": []
+}

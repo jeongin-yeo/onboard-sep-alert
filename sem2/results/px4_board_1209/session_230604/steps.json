@@ -1,0 +1,682 @@
+{
+ "started": "2026-12-09T23:06:04",
+ "step": "all",
+ "steps_arg": "check,e3,e2",
+ "manual_reboot": false,
+ "keep_awake": true,
+ "ver": "\nNuttShell (NSH) NuttX-12.12.0\nnsh> ver all\nHW arch: PX4_FMU_V6X\nHW type: V6X\nHW FMUM ID: 0x008\nHW BASE ID: 0x000\nPX4 git-hash: 94cb2012792b2ae89f0b147cfee53ee31ae550be\nPX4 version: Release 1.16.1 (17826303)\nOS: NuttX\nOS version: Release 12.12.0 (202113279)\nOS git-hash: 886acbbdb4f061e5c0ce1a76afbcfa7cb7df9849\nBuild datetime: Dec  8 2026 12:08:28\nBuild uri: localhost\nBuild variant: mc-sep\nToolchain: GNU GCC, 10.3.1 20210621 (release)\nPX4GUID: 000000000000000000000000000000000000\nMCU: STM32H7[4|5]xxx, rev. V\nnsh> ",
+ "log_profile_before_svc": 33,
+ "uptime_before_svc_s": 184.046,
+ "ram_before_svc": {
+  "time": "2026-12-09T23:07:50",
+  "free": "free\n                   total       used       free    largest  nused  nfree\n        Umem:     827040     406704     420336     335968   1644     80\n        Prog:    2097184    1998240      98944      85888  62445   3092\nnsh> ",
+  "top": "top once\n\n PID COMMAND                   CPU(ms) CPU(%)  USED/STACK PRIO(BASE) STATE FD\n   0 Idle Task                  113316 51.873   272/  768   0 (  0)  READY  3\n   1 hpwork                          0  0.000   292/ 1224 249 (249)  w:sem  3\n   2 lpwork                          0  0.000   292/ 1576  50 ( 50)  w:sem  3\n   3 nsh_main                        0  0.000  2164/ 3144 100 (100)  w:sem  4\n   4 wq:manager                      0  0.000   580/ 1232 255 (255)  w:sem  6\n   5 wq:lp_default                   2  0.232  1412/ 3472 205 (205)  w:sem  6\n   6 Telnet daemon                   0  0.000   556/ 1984 100 (100)  w:sem  1\n   7 netinit                         0  0.003   588/ 2024  49 ( 49)  w:sem  4\n2156 log_writer_file                 3  0.325   604/ 1144  60 ( 60)  w:sem  4\n  60 wq:hp_default                   6  0.568   944/ 2776 237 (237)  w:sem  6\n 190 dataman                         0  0.001  1060/ 1376  90 ( 90)  w:sem  5\n 234 wq:I2C1                         5  0.462  1156/ 2312 246 (246)  w:sem  6\n 269 wq:I2C0                         0  0.004   812/ 2312 247 (247)  w:sem  6\n 280 wq:SPI0                         0  0.005   700/ 2368 254 (254)  w:sem  6\n 345 wq:SPI2                        32  2.726  1792/ 2368 252 (252)  w:sem  6\n 331 wq:SPI3                        31  2.651  1792/ 2368 251 (251)  w:sem  6\n 360 wq:SPI1                        36  3.038  1792/ 2368 253 (253)  w:sem  6\n 366 wq:I2C4                         2  0.242   964/ 2312 243 (243)  w:sem  6\n 373 wq:I2C2                         1  0.151   980/ 2312 245 (245)  w:sem  6\n 506 wq:nav_and_controllers         28  2.398  1276/ 2216 242 (242)  w:sem  6\n 507 wq:rate_ctrl                   60  5.058  2312/ 3120 255 (255)  w:sem  6\n 509 wq:INS0                        57  4.792  3788/ 5976 241 (241)  w:sem  6\n 511 wq:INS1                        55  4.620  3788/ 5976 240 (240)  w:sem  6\n 521 wq:INS2                        59  4.960  3788/ 5976 239 (239)  w:sem  6\n 887 gps                             2  0.193  1196/ 1936 205 (205)  w:sig  4\n 591 commander                       7  0.633  1460/ 3192 140 (140)  w:sig  5\n1142 mavlink_if0                    14  1.179  1844/ 3048 100 (100)  w:sig  5\n1164 mavlink_rcv_if0                 2  0.230  2288/ 6104 175 (175)  w:sem  5\n1298 mavlink_if1                    39  3.248  1812/ 3048 100 (100)  w:sig  5\n1299 mavlink_rcv_if1                 2  0.202  2500/ 6104 175 (175)  w:sem  5\n1393 uxrce_dds_client                0  0.002  1500/ 7920 100 (100)  w:sem  4\n1492 navigator                       1  0.094  1624/ 2144 105 (105)  w:sem 11\n2155 logger                         30  2.519  3052/ 3616 230 (230)  w:sem  4\n2145 mavlink_shell                   0  0.000  1076/ 2000 100 (100)  w:sem  4\n2139 wq:uavcan                      10  0.883  2196/ 3600 236 (236)  w:sem  6\n2143 mavlink_if2                    61  5.099  1884/ 3136 100 (100)  READY  7\n2144 mavlink_rcv_if2                 2  0.224  2644/ 6104 175 (175)  w:sem  7\n2146 netinit                         0  0.004   572/ 2024  49 ( 49)  w:sem  4\n2160 top                             0  0.001  2036/ 4048 237 (237)  RUN    3\n\nProcesses: 39 total, 3 running, 36 sleeping\nCPU usage: 46.76% tasks, 1.37% sched, 51.87% idle\nDMA Memory: 5120 total, 1536 used 2048 peak\nUptime: 205.113s total, 113.316s idle\nnsh> "
+ },
+ "log_profile_check": 33,
+ "sizes_board": [
+  248,
+  6880
+ ],
+ "sizes_host": [
+  248,
+  6880
+ ],
+ "ram_after_svc": {
+  "time": "2026-12-09T23:08:23",
+  "free": "free\n                   total       used       free    largest  nused  nfree\n        Umem:     827040     414800     412240     335968   1660     83\n        Prog:    2097184    1998240      98944      85888  62445   3092\nnsh> ",
+  "top": "top once\n\n PID COMMAND                   CPU(ms) CPU(%)  USED/STACK PRIO(BASE) STATE FD\n   0 Idle Task                  131487 51.984   272/  768   0 (  0)  READY  3\n   1 hpwork                          0  0.000   292/ 1224 249 (249)  w:sem  3\n   2 lpwork                          0  0.000   292/ 1576  50 ( 50)  w:sem  3\n   3 nsh_main                        0  0.000  2164/ 3144 100 (100)  w:sem  4\n   4 wq:manager                      0  0.000   580/ 1232 255 (255)  w:sem  6\n   5 wq:lp_default                   2  0.242  1412/ 3472 205 (205)  w:sem  6\n   6 Telnet daemon                   0  0.000   556/ 1984 100 (100)  w:sem  1\n   7 netinit                         0  0.004   588/ 2024  49 ( 49)  w:sem  4\n2186 log_writer_file                 3  0.327   604/ 1144  60 ( 60)  w:sem  4\n  60 wq:hp_default                   6  0.575   944/ 2776 237 (237)  w:sem  6\n 190 dataman                         0  0.001  1060/ 1376  90 ( 90)  w:sem  5\n 234 wq:I2C1                         5  0.462  1156/ 2312 246 (246)  w:sem  6\n 269 wq:I2C0                         0  0.003   812/ 2312 247 (247)  w:sem  6\n 280 wq:SPI0                         0  0.005   700/ 2368 254 (254)  w:sem  6\n 345 wq:SPI2                        32  2.717  1792/ 2368 252 (252)  w:sem  6\n 331 wq:SPI3                        32  2.669  1792/ 2368 251 (251)  w:sem  6\n 360 wq:SPI1                        36  3.025  1792/ 2368 253 (253)  w:sem  6\n 366 wq:I2C4                         2  0.234   964/ 2312 243 (243)  w:sem  6\n 373 wq:I2C2                         1  0.153   980/ 2312 245 (245)  w:sem  6\n 506 wq:nav_and_controllers         28  2.405  1276/ 2216 242 (242)  w:sem  6\n 507 wq:rate_ctrl                   60  5.060  2312/ 3120 255 (255)  w:sem  6\n 509 wq:INS0                        57  4.759  3788/ 5976 241 (241)  w:sem  6\n 511 wq:INS1                        55  4.635  3788/ 5976 240 (240)  w:sem  6\n 521 wq:INS2                        59  4.929  3788/ 5976 239 (239)  w:sem  6\n 887 gps                             2  0.188  1196/ 1936 205 (205)  w:sem  4\n 591 commander                       7  0.610  1460/ 3192 140 (140)  w:sig  5\n1142 mavlink_if0                    13  1.126  1868/ 3048 100 (100)  w:sig  5\n1164 mavlink_rcv_if0                 2  0.237  2288/ 6104 175 (175)  w:sem  5\n1298 mavlink_if1                    39  3.267  1812/ 3048 100 (100)  w:sig  5\n1299 mavlink_rcv_if1                 2  0.199  2500/ 6104 175 (175)  w:sem  5\n1393 uxrce_dds_client                0  0.002  1500/ 7920 100 (100)  w:sem  4\n1492 navigator                       1  0.092  1624/ 2144 105 (105)  w:sem 11\n2184 logger                         29  2.484  3052/ 3616 230 (230)  w:sem  4\n2145 mavlink_shell                   0  0.000  1092/ 2000 100 (100)  w:sem  4\n2139 wq:uavcan                      10  0.902  2196/ 3600 236 (236)  w:sem  6\n2143 mavlink_if2                    61  5.099  1884/ 3136 100 (100)  READY  7\n2144 mavlink_rcv_if2                 2  0.236  2644/ 6104 175 (175)  w:sem  7\n2146 netinit                         0  0.000   572/ 2024  49 ( 49)  w:sem  4\n2190 top                             0  0.001  2036/ 4048 237 (237)  RUN    3\n2163 sep_svc                         0  0.001  1604/ 5960  70 ( 70)  w:sem  3\n\nProcesses: 40 total, 3 running, 37 sleeping\nCPU usage: 46.66% tasks, 1.36% sched, 51.98% idle\nDMA Memory: 5120 total, 1536 used 2048 peak\nUptime: 238.491s total, 131.487s idle\nnsh> "
+ },
+ "minutes": {
+  "check": 2.4,
+  "e3": 11.7,
+  "e2": 34.0
+ },
+ "e3": {
+  "runs": [
+   {
+    "run": 0,
+    "dir": "/fs/microsd/sep/run008",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "8.37"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "0.28"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": 13390.276000022888,
+      "rx_to_decision_us": 8994,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 8111,
+      "decision_to_ack_us": 8115,
+      "decision_to_status_us": 8121,
+      "decision_to_seen_us": 8369
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": 12387.075999975204,
+      "rx_to_decision_us": 9474,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 209,
+      "decision_to_ack_us": 213,
+      "decision_to_status_us": 217,
+      "decision_to_seen_us": 286
+     }
+    ],
+    "timesync_offset_ns": -1796825068443864576,
+    "timesync_rtt_ns": 30631450,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2121",
+     "11386"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 1,
+    "dir": "/fs/microsd/sep/run009",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "8.92"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "7.86"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": -1311.4079999923706,
+      "rx_to_decision_us": 9404,
+      "decision_to_command_us": 474,
+      "command_to_ack_us": 8213,
+      "decision_to_ack_us": 8687,
+      "decision_to_status_us": 8693,
+      "decision_to_seen_us": 8919
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": -2168.1079999804497,
+      "rx_to_decision_us": 9987,
+      "decision_to_command_us": 3,
+      "command_to_ack_us": 7638,
+      "decision_to_ack_us": 7641,
+      "decision_to_status_us": 7646,
+      "decision_to_seen_us": 7861
+     }
+    ],
+    "timesync_offset_ns": -1796825068433966592,
+    "timesync_rtt_ns": 1000800,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2109",
+     "11173"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 2,
+    "dir": "/fs/microsd/sep/run010",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "10.20"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "4.18"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": 5580.2080000042915,
+      "rx_to_decision_us": 10942,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 9318,
+      "decision_to_ack_us": 9322,
+      "decision_to_status_us": 9327,
+      "decision_to_seen_us": 10198
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": 5013.2080000042915,
+      "rx_to_decision_us": 9471,
+      "decision_to_command_us": 3,
+      "command_to_ack_us": 4011,
+      "decision_to_ack_us": 4014,
+      "decision_to_status_us": 4020,
+      "decision_to_seen_us": 4180
+     }
+    ],
+    "timesync_offset_ns": -1796825068445547008,
+    "timesync_rtt_ns": 15516450,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2105",
+     "11135"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 3,
+    "dir": "/fs/microsd/sep/run011",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "6.91"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "0.39"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": -1522.4359999895096,
+      "rx_to_decision_us": 10444,
+      "decision_to_command_us": 3,
+      "command_to_ack_us": 6826,
+      "decision_to_ack_us": 6829,
+      "decision_to_status_us": 6835,
+      "decision_to_seen_us": 6909
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": -1951.5360000133514,
+      "rx_to_decision_us": 9538,
+      "decision_to_command_us": 5,
+      "command_to_ack_us": 316,
+      "decision_to_ack_us": 321,
+      "decision_to_status_us": 326,
+      "decision_to_seen_us": 395
+     }
+    ],
+    "timesync_offset_ns": -1796825068443236864,
+    "timesync_rtt_ns": 1003700,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2164",
+     "11948"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 4,
+    "dir": "/fs/microsd/sep/run012",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "0.94"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "1.84"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": -1365.292000055313,
+      "rx_to_decision_us": 10261,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 861,
+      "decision_to_ack_us": 865,
+      "decision_to_status_us": 870,
+      "decision_to_seen_us": 946
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": -2186.9919999837875,
+      "rx_to_decision_us": 9234,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 1632,
+      "decision_to_ack_us": 1636,
+      "decision_to_status_us": 1641,
+      "decision_to_seen_us": 1838
+     }
+    ],
+    "timesync_offset_ns": -1796825068447678208,
+    "timesync_rtt_ns": 1001750,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2105",
+     "10375"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 5,
+    "dir": "/fs/microsd/sep/run013",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "3.65"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "1.37"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": -1393.7519999742508,
+      "rx_to_decision_us": 9853,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 3061,
+      "decision_to_ack_us": 3065,
+      "decision_to_status_us": 3070,
+      "decision_to_seen_us": 3646
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": -2208.3519999980927,
+      "rx_to_decision_us": 10916,
+      "decision_to_command_us": 3,
+      "command_to_ack_us": 1016,
+      "decision_to_ack_us": 1019,
+      "decision_to_status_us": 1023,
+      "decision_to_seen_us": 1368
+     }
+    ],
+    "timesync_offset_ns": -1796825068452238848,
+    "timesync_rtt_ns": 1004150,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2142",
+     "11351"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 6,
+    "dir": "/fs/microsd/sep/run014",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "1.05"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "0.38"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": 13231.611999988556,
+      "rx_to_decision_us": 10910,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 971,
+      "decision_to_ack_us": 975,
+      "decision_to_status_us": 980,
+      "decision_to_seen_us": 1053
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": 12092.81200003624,
+      "rx_to_decision_us": 9764,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 210,
+      "decision_to_ack_us": 214,
+      "decision_to_status_us": 219,
+      "decision_to_seen_us": 383
+     }
+    ],
+    "timesync_offset_ns": -1796825068471245312,
+    "timesync_rtt_ns": 30072600,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2162",
+     "11147"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 7,
+    "dir": "/fs/microsd/sep/run015",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "7.99"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "6.94"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": 5439.503999948502,
+      "rx_to_decision_us": 10541,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 7758,
+      "decision_to_ack_us": 7762,
+      "decision_to_status_us": 7767,
+      "decision_to_seen_us": 7991
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": 5052.404000043869,
+      "rx_to_decision_us": 8780,
+      "decision_to_command_us": 3,
+      "command_to_ack_us": 6865,
+      "decision_to_ack_us": 6868,
+      "decision_to_status_us": 6873,
+      "decision_to_seen_us": 6943
+     }
+    ],
+    "timesync_offset_ns": -1796825068468552704,
+    "timesync_rtt_ns": 15650600,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2158",
+     "11799"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 8,
+    "dir": "/fs/microsd/sep/run016",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "4.36"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "6.82"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": -1805.7159999608994,
+      "rx_to_decision_us": 10105,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 4274,
+      "decision_to_ack_us": 4278,
+      "decision_to_status_us": 4283,
+      "decision_to_seen_us": 4356
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": -2491.815999984741,
+      "rx_to_decision_us": 10613,
+      "decision_to_command_us": 3,
+      "command_to_ack_us": 6456,
+      "decision_to_ack_us": 6459,
+      "decision_to_status_us": 6465,
+      "decision_to_seen_us": 6821
+     }
+    ],
+    "timesync_offset_ns": -1796825068465731584,
+    "timesync_rtt_ns": 1000250,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2138",
+     "11399"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   },
+   {
+    "run": 9,
+    "dir": "/fs/microsd/sep/run017",
+    "events": [
+     [
+      "106",
+      "6",
+      "armed",
+      "3.81"
+     ],
+     [
+      "140",
+      "7",
+      "disarmed",
+      "6.74"
+     ]
+    ],
+    "stages": [
+     {
+      "tick": 106,
+      "code": 6,
+      "link_us": -1879.320000052452,
+      "rx_to_decision_us": 9977,
+      "decision_to_command_us": 4,
+      "command_to_ack_us": 3439,
+      "decision_to_ack_us": 3443,
+      "decision_to_status_us": 3448,
+      "decision_to_seen_us": 3813
+     },
+     {
+      "tick": 140,
+      "code": 7,
+      "link_us": -2091.320000052452,
+      "rx_to_decision_us": 9790,
+      "decision_to_command_us": 3,
+      "command_to_ack_us": 6297,
+      "decision_to_ack_us": 6300,
+      "decision_to_status_us": 6305,
+      "decision_to_seen_us": 6740
+     }
+    ],
+    "timesync_offset_ns": -1796825068470292480,
+    "timesync_rtt_ns": 1000200,
+    "input": [
+     "192",
+     "192",
+     "0",
+     "2147",
+     "11044"
+    ],
+    "differ": [
+     [
+      "192",
+      "0"
+     ],
+     [
+      "192",
+      "0"
+     ]
+    ]
+   }
+  ],
+  "arm_ms": [
+   8.37,
+   8.92,
+   10.2,
+   6.91,
+   0.94,
+   3.65,
+   1.05,
+   7.99,
+   4.36,
+   3.81
+  ],
+  "pass": true
+ },
+ "snapshot_after": {
+  "e3": {
+   "time": "2026-12-09T23:20:11",
+   "free": "free\n                   total       used       free    largest  nused  nfree\n        Umem:     827040     415440     411600     335968   1669     87\n        Prog:    2097184    1998240      98944      85888  62445   3092\nnsh> ",
+   "top": "top once\n\n PID COMMAND                   CPU(ms) CPU(%)  USED/STACK PRIO(BASE) STATE FD\n   0 Idle Task                  513797 52.032   272/  768   0 (  0)  READY  3\n   1 hpwork                          0  0.000   292/ 1224 249 (249)  w:sem  3\n   2 lpwork                          0  0.000   292/ 1576  50 ( 50)  w:sem  3\n   3 nsh_main                        0  0.000  2164/ 3144 100 (100)  w:sem  4\n   4 wq:manager                      0  0.000   580/ 1232 255 (255)  w:sem  6\n   5 wq:lp_default                   2  0.241  1412/ 3472 205 (205)  w:sem  6\n   6 Telnet daemon                   0  0.000   556/ 1984 100 (100)  w:sem  1\n   7 netinit                         0  0.000   588/ 2024  49 ( 49)  w:sem  4\n2186 log_writer_file                 3  0.327   620/ 1144  60 ( 60)  w:sem  4\n  60 wq:hp_default                   6  0.570   944/ 2776 237 (237)  w:sem  6\n 190 dataman                         0  0.001  1060/ 1376  90 ( 90)  w:sem  5\n 234 wq:I2C1                         5  0.457  1156/ 2312 246 (246)  w:sem  6\n 269 wq:I2C0                         0  0.004   812/ 2312 247 (247)  w:sem  6\n 280 wq:SPI0                         0  0.005   700/ 2368 254 (254)  w:sem  6\n 345 wq:SPI2                        32  2.717  1792/ 2368 252 (252)  w:sem  6\n 331 wq:SPI3                        32  2.668  1792/ 2368 251 (251)  w:sem  6\n 360 wq:SPI1                        36  3.036  1792/ 2368 253 (253)  w:sem  6\n 366 wq:I2C4                         2  0.232   964/ 2312 243 (243)  w:sem  6\n 373 wq:I2C2                         1  0.150   980/ 2312 245 (245)  w:sem  6\n 506 wq:nav_and_controllers         29  2.429  1276/ 2216 242 (242)  w:sem  6\n 507 wq:rate_ctrl                   60  5.060  2312/ 3120 255 (255)  w:sem  6\n 509 wq:INS0                        57  4.760  3788/ 5976 241 (241)  w:sem  6\n 511 wq:INS1                        55  4.651  3788/ 5976 240 (240)  w:sem  6\n 521 wq:INS2                        60  5.005  3788/ 5976 239 (239)  w:sem  6\n 887 gps                             2  0.178  1196/ 1936 205 (205)  w:sem  4\n 591 commander                       7  0.627  1460/ 3192 140 (140)  w:sig  5\n1142 mavlink_if0                    14  1.179  1868/ 3048 100 (100)  w:sig  5\n1164 mavlink_rcv_if0                 2  0.232  2288/ 6104 175 (175)  w:sem  5\n1298 mavlink_if1                    38  3.170  1964/ 3048 100 (100)  READY  5\n1299 mavlink_rcv_if1                 2  0.200  2500/ 6104 175 (175)  w:sem  5\n1393 uxrce_dds_client                0  0.002  1500/ 7920 100 (100)  w:sem  4\n1492 navigator                       1  0.088  1624/ 2144 105 (105)  w:sem 11\n2184 logger                         30  2.530  3052/ 3616 230 (230)  w:sem  4\n2145 mavlink_shell                   0  0.000  1292/ 2000 100 (100)  w:sem  4\n2139 wq:uavcan                      10  0.893  2196/ 3600 236 (236)  w:sem  6\n2143 mavlink_if2                    59  4.976  1884/ 3136 100 (100)  READY  7\n2144 mavlink_rcv_if2                 2  0.220  2644/ 6104 175 (175)  w:sem  7\n2146 netinit                         0  0.000   572/ 2024  49 ( 49)  w:sem  4\n2269 top                             0  0.001  2036/ 4048 237 (237)  RUN    3\n2268 sep_svc                         0  0.001  1756/ 5960  70 ( 70)  w:sem  3\n\nProcesses: 40 total, 4 running, 36 sleeping\nCPU usage: 46.62% tasks, 1.35% sched, 52.03% idle\nDMA Memory: 5120 total, 1536 used 2048 peak\nUptime: 946.463s total, 513.797s idle\nnsh> "
+  },
+  "e2": {
+   "time": "2026-12-09T23:54:16",
+   "free": "free\n                   total       used       free    largest  nused  nfree\n        Umem:     827040     415440     411600     335968   1669     87\n        Prog:    2097184    1998240      98944      85888  62445   3092\nnsh> ",
+   "top": "top once\n\n PID COMMAND                   CPU(ms) CPU(%)  USED/STACK PRIO(BASE) STATE FD\n   0 Idle Task                 1453649 52.083   272/  768   0 (  0)  READY  3\n   1 hpwork                          0  0.000   292/ 1224 249 (249)  w:sem  3\n   2 lpwork                          0  0.000   292/ 1576  50 ( 50)  w:sem  3\n   3 nsh_main                        0  0.000  2164/ 3144 100 (100)  w:sem  4\n   4 wq:manager                      0  0.000   580/ 1232 255 (255)  w:sem  6\n   5 wq:lp_default                   2  0.240  1412/ 3472 205 (205)  w:sem  6\n   6 Telnet daemon                   0  0.000   556/ 1984 100 (100)  w:sem  1\n   7 netinit                         0  0.004   588/ 2024  49 ( 49)  w:sem  4\n2296 log_writer_file                 3  0.332   604/ 1144  60 ( 60)  w:sem  4\n  60 wq:hp_default                   6  0.568   944/ 2776 237 (237)  w:sem  6\n 190 dataman                         0  0.001  1060/ 1376  90 ( 90)  w:sem  5\n 234 wq:I2C1                         5  0.461  1156/ 2312 246 (246)  w:sem  6\n 269 wq:I2C0                         0  0.007   812/ 2312 247 (247)  w:sem  6\n 280 wq:SPI0                         0  0.010   700/ 2368 254 (254)  w:sem  6\n 345 wq:SPI2                        32  2.714  1792/ 2368 252 (252)  w:sem  6\n 331 wq:SPI3                        31  2.658  1792/ 2368 251 (251)  w:sem  6\n 360 wq:SPI1                        36  3.027  1792/ 2368 253 (253)  w:sem  6\n 366 wq:I2C4                         2  0.236   964/ 2312 243 (243)  w:sem  6\n 373 wq:I2C2                         1  0.145   980/ 2312 245 (245)  w:sem  6\n 506 wq:nav_and_controllers         28  2.407  1276/ 2216 242 (242)  w:sem  6\n 507 wq:rate_ctrl                   60  5.077  2312/ 3120 255 (255)  w:sem  6\n 509 wq:INS0                        57  4.795  3788/ 5976 241 (241)  w:sem  6\n 511 wq:INS1                        55  4.654  3788/ 5976 240 (240)  w:sem  6\n 521 wq:INS2                        59  4.925  3788/ 5976 239 (239)  w:sem  6\n 887 gps                             2  0.178  1196/ 1936 205 (205)  w:sem  4\n 591 commander                       7  0.601  1460/ 3192 140 (140)  w:sig  5\n1142 mavlink_if0                    13  1.108  1868/ 3048 100 (100)  w:sig  5\n1164 mavlink_rcv_if0                 2  0.206  2288/ 6104 175 (175)  w:sem  5\n1298 mavlink_if1                    37  3.153  1988/ 3048 100 (100)  w:sig  5\n1299 mavlink_rcv_if1                 2  0.205  2500/ 6104 175 (175)  w:sem  5\n1393 uxrce_dds_client                0  0.005  1500/ 7920 100 (100)  w:sem  4\n1492 navigator                       1  0.089  1624/ 2144 105 (105)  w:sem 11\n2292 logger                         30  2.571  3052/ 3616 230 (230)  w:sem  4\n2145 mavlink_shell                   0  0.000  1292/ 2000 100 (100)  w:sem  4\n2139 wq:uavcan                      10  0.883  2196/ 3600 236 (236)  READY  6\n2143 mavlink_if2                    60  5.055  1884/ 3136 100 (100)  READY  7\n2144 mavlink_rcv_if2                 2  0.232  2644/ 6104 175 (175)  w:sem  7\n2146 netinit                         0  0.003   572/ 2024  49 ( 49)  w:sem  4\n2314 top                             0  0.001  2036/ 4048 237 (237)  RUN    3\n2312 sep_svc                         0  0.001  1596/ 5960  70 ( 70)  w:sem  3\n\nProcesses: 40 total, 4 running, 36 sleeping\nCPU usage: 46.56% tasks, 1.36% sched, 52.08% idle\nDMA Memory: 5120 total, 1536 used 2048 peak\nUptime: 2990.964s total, 1453.649s idle\nnsh> "
+  }
+ },
+ "log_profile_e2": 49,
+ "e2": {
+  "dir": "/fs/microsd/sep/run018",
+  "finished": true,
+  "bench": "run018\ncat /fs/microsd/sep/run018/bench.txt\nsep_core_bench auto arm: baseline 600 s, results in /fs/microsd/sep/run018 (firmware version and board are in the ulog header)\nverify: 0 of 192 ticks differ, worst |dp| 0, tcn window |dp| 0, detector state 6880 B\nverification passed\ntimer: DWT CYCCNT @ 480 MHz, reps 10 (each rep = 192 ticks + 1 TCN call; samples = 1 day of 2-s samples)\ntick_all       n=1920   mean    1754.51 us  min       3.39 us  max   10265.58 us   (mean 842162 counts)\ntick_tcn       n=400    mean    8383.26 us  min    7476.88 us  max   10265.58 us   (mean 4023966 counts)\ntick_no_tcn    n=1520   mean      10.10 us  min       3.39 us  max     760.66 us   (mean 4846 counts)\ntick_bg_update n=20     mean     258.45 us  min     150.05 us  max     685.15 us   (mean 124055 counts)\ntcn_call       n=10     mean    8597.36 us  min    7800.13 us  max    9523.97 us   (mean 4126734 counts)\nsample_push    n=43105  mean       1.40 us  min       0.77 us  max    1324.35 us   (mean 672 counts)\nsample_tick    n=95     mean       7.79 us  min       3.98 us  max      78.05 us   (mean 3741 counts)\ntcn_call (hrt cross-check) 8636 us\ncommand stack used 1404 of 8192 B\nnsh> ",
+  "plan": "cat /fs/microsd/sep/run018/plan.txt\nflight stopping  phase DONE  action arm  baseline 600 s  B: demo x1 at 1000 ms  C on  take-off delay 10 s  GROUND TEST  priority 70  last state 0\n  A1  600.6 s  ticks 0  differ 0  errors 0  late 0  alert ticks 0  gated TCN 0  extra TCN 0  tick mean 0 us max 0 us\n  B   192.0 s  ticks 192  differ 0  errors 0  late 0  alert ticks 34  gated TCN 40  extra TCN 0  tick mean 2032 us max 10657 us\n  C   600.0 s  ticks 29999  differ 0  errors 0  late 0  alert ticks 5304  gated TCN 6240  extra TCN 23759  tick mean 9708 us max 13304 us\n  A2  600.6 s  ticks 0  differ 0  errors 0  late 0  alert ticks 0  gated TCN 0  extra TCN 0  tick mean 0 us max 0 us\n  event 0: phase B pass 0 tick 106 code 6 (armed), state change 4.69 ms after the decision\n  event 0 us rx 0 dec 1674440274 cmd 4 ack 4610 status 4615 seen 4690\n  event 1: phase B pass 0 tick 140 code 5 (all clear), state change 0.00 ms after the decision\n  event 1 us rx 0 dec 1708440179 cmd -1 ack -1 status -1 seen 0\n  task stack used 1316 of 7000 B\nnsh> ",
+  "status": "sep_core_bench flight status\nINFO  [sep_core_bench] flight stopped  phase DONE  action arm  baseline 600 s  B: demo x1 at 1000 ms  C on  take-off delay 10 \nINFO  [sep_core_bench]   A1  600.6 s  ticks 0  differ 0  errors 0  late 0  alert ticks 0  gated TCN 0  extra TCN 0  tick mean \nINFO  [sep_core_bench]   B   192.0 s  ticks 192  differ 0  errors 0  late 0  alert ticks 34  gated TCN 40  extra TCN 0  tick m\nINFO  [sep_core_bench]   C   600.0 s  ticks 29999  differ 0  errors 0  late 0  alert ticks 5304  gated TCN 6240  extra TCN 237\nINFO  [sep_core_bench]   A2  600.6 s  ticks 0  differ 0  errors 0  late 0  alert ticks 0  gated TCN 0  extra TCN 0  tick mean \nINFO  [sep_core_bench]   event 0: phase B pass 0 tick 106 code 6 (armed), state change 4.69 ms after the decision\nINFO  [sep_core_bench]   event 0 us rx 0 dec 1674440274 cmd 4 ack 4610 status 4615 seen 4690\nINFO  [sep_core_bench]   event 1: phase B pass 0 tick 140 code 5 (all clear), state change 0.00 ms after the decision\nINFO  [sep_core_bench]   event 1 us rx 0 dec 1708440179 cmd -1 ack -1 status -1 seen 0\nINFO  [sep_core_bench]   task stack used 1316 of 7000 B\nnsh> ",
+  "pass": true
+ }
+}

@@ -1,0 +1,58 @@
+# 소스 all5 의 FSM 표(정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)). 6-5_apply_tables.py 가 source_best.csv 에서 만든다(지시서 2·6장).
+# 선택 근거는 basis. 손라벨 재채점(새 튜닝 아님) 뒤 선택이 바뀌면 다시 만든다.
+table: watchpoint
+sample_interval_s: {value: 2, unit: s, status: decided, note: '원래 표본 간격(L1a nc time_coverage_resolution = 2sec, Telescope ATBD)'}
+zero_frame_channel: {value: omni_p6, unit: null, status: decided, note: '계수 0 frame 기준 채널: 이 채널 15분 bin 의 유효 표본이 모두 0이면 그 tick 은 모든 채널 결측(정인 결정 a, 2026-10-05, 지시서 3장). 6기 전 기간 15구간 147 bin, 모두 22채널 0·HK_data
+    0'}
+watchpoints:
+  omni_p6:
+    bg_window_days: {value: 1, unit: day, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W1·k3·N5, F1 0.765, FP/유효 관측일 0.0012. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    k: {value: 3, unit: dimensionless, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W1·k3·N5, F1 0.765, FP/유효 관측일 0.0012. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    quantum: {value: 0.5, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0011111111111111111, unit: '#/s', status: decided, note: 1계수 해상도 = quantum × sample_interval_s ÷ (bin_minutes × 60) = 0.5 × 2 ÷ 900}
+  pro_tel0_p5:
+    bg_window_days: {value: 30, unit: day, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W30·k15·N5, F1 0.686, FP/유효 관측일 0.0034. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    k: {value: 15, unit: dimensionless, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W30·k15·N5, F1 0.686, FP/유효 관측일 0.0034. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+  pro_tel90_p5:
+    bg_window_days: {value: 30, unit: day, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W30·k15·N5, F1 0.683, FP/유효 관측일 0.0035. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    k: {value: 15, unit: dimensionless, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W30·k15·N5, F1 0.683, FP/유효 관측일 0.0035. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+  ele_tel0_e3:
+    bg_window_days: {value: 1, unit: day, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W1·k3·N5, F1 0.408, FP/유효 관측일 0.0121. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    k: {value: 3, unit: dimensionless, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W1·k3·N5, F1 0.408, FP/유효 관측일 0.0121. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+  ele_tel90_e3:
+    bg_window_days: {value: 30, unit: day, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W30·k3·N4, F1 0.068, FP/유효 관측일 0.0332. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    k: {value: 3, unit: dimensionless, status: decided, note: '소스 all5 선택(6장 선택 규칙, 카탈로그 기준): W30·k3·N4, F1 0.068, FP/유효 관측일 0.0332. 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)'}
+    quantum: {value: 1.0, unit: '#/s', status: decided, note: 'ATBD 사양(지시서 4장, poes_io.quantum_spec)'}
+    floor: {value: 0.0022222222222222222, unit: '#/s', status: decided, note: 1계수 해상도 = 1.0 × 2 ÷ 900}
+basis:
+  approval: 정인 승인 2026-10-06(소스별 FSM 선택을 params/ 에 반영)
+  status: 카탈로그 기준 예비 선택
+  selection_rule: F1 최고 → FP/유효 관측일 낮음 → N 작음 → W 짧음 → k 작음(지시서 6장)
+  reference_set: NOAA 카탈로그(개발 구간)
+  grid:
+    W: [1, 3, 5, 7, 10, 15, 30]
+    k: [0, 1, 3, 5, 7, 10, 15, 20]
+    N: [1, 2, 3, 4, 5, 6]
+  selection_file: results/rule_sweep_wkn/source_selection/source_best.csv
+  selection_file_sha256: db38b3f29573ba4ba6b8fa4859679918a9e732ab3123581837727ebacf38b6fb
+  selection_run_git: {commit: d6e39cc6c7b5173b459fee15f0eadb58a892173f, branch: exp-c-acta, dirty: true}
+  selection_file_committed_in: 69cd614d9dad6c5a8a1736441dc6c292b53f7254
+  grid_csv_sha256: 8dec829be443a733ad921b7a56f213b2bb26d66d2b9896d4984934648d7e066c
+  catalogue_csv_sha256: 7071967f96b9d96045a6a5a8b7685e3b4a3d4d316533d15b355af1d54aef9196
+  split_sha256: e801f622352c5d9e1f33f6891228459a7b24ed189aede449e9634a0896b53410
+  selection_core_sha256: {__init__.py: f5abd326c0869f8279e8b9b8e124c541c4b6a23ff74b74ed20fb0675ac68f413, actionpoint.py: 8b93d0708ee9b6a620247234b2c798fc393e278d260c08c0fed45910cb5172f1, background.py: 0550a405b4ef031be21a55825a66ad36e0d7701ba1d03a2c30aa3bebee7eaa64,
+    classifier.py: 82aefd832ef59dc93498066b10e10bb003d5798a2a264ca7cf52ed762c417bdf, gap.py: bc5580e7984771216046768bbee4a21e215e35a75c4f4f79323ccddb1b9127ee, resample.py: e7791e6526d30c81b438baa6a623a8fdad65dfe6692c020bd0cbacfdd7886efb,
+    rule.py: 7840f04f86a62542a145be976f4777988027bbac243571b26eb4dfc08d62199d, step.py: 373d9c342d821f7bacfba9f41f60324ba6fc68d389e7c94ecf8bb8f4810cd8e6, tables.py: 43e9167b28761d69a536c7aaaf8f323cda74223b77096755a9fdd542ddce1326}
+  base_params_sha256: {watchpoint: cb74ece95e37114cf6068205b4dcaa39c0e2af61ed7c22ad6b58d7fd16800f7d, actionpoint: 18fecd68df3f48764ea84e3f13248f7376c492831caff0534148b546137e539f}
+  applied_by_git: {commit: acf2552b5d395138c9e6cfa7a03e567826e33e52, branch: exp-c-acta, dirty: true}
+  source: all5
+  sats: [noaa15, noaa18, noaa19, metop01, metop02]
+  selection_source: pooled5
+  l1a_parquet_manifest_sha256: {noaa15: e8c05dacddf14040195f3a4c5f8e3c1592e9a710043e61395bb99d5c089c7598, noaa18: 74189449f52a90dec23e88b4b64d055d271fc0fb54bcb86801e479108eafc29d, noaa19: 4c751ac5982a41c48d25148e168c9a7fbb0a20754858bd8e023bf79b92b714f6,
+    metop01: af6717f712f86630aee45b2a8fe15393f41e73fc6601e221baac83fa4a024f00, metop02: 65536d47215cf9bea57895ead59f61744c538323fbcde20cd71b8c9097aee6a9}

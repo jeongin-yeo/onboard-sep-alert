@@ -1,0 +1,267 @@
+{
+ "rows": {
+  "PROBA-1": {
+   "rule": {
+    "asis": {
+     "f1": 0.5769230769230769,
+     "fp": 16.0,
+     "delay": 8.25,
+     "n_events": 21,
+     "n": 1,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_PROBA-1_ai.csv"
+    },
+    "tuned": {
+     "f1": 0.5862068965517241,
+     "fp": 20.0,
+     "delay": 8.0,
+     "n_events": 21,
+     "n": 1,
+     "train": "11 events",
+     "file": "other_detectors/results/transfer_hand_1202/34b9432a_dev/ramp_metrics_PROBA-1_rule.csv",
+     "best": true
+    },
+    "recipe": {
+     "f1": 0.638095238095238,
+     "tp": 67,
+     "fp": 6,
+     "fn": 70,
+     "n_events": 137,
+     "cls": "LEO",
+     "in_select": true,
+     "file": "other_detectors/results/uni_1031/recipe_grid_daa5d1f2/orbit_class/with_all_far/select_f1_0.5_ev_5/summary.csv"
+    }
+   },
+   "tcn": {
+    "asis": {
+     "f1": 0.31794414735591203,
+     "fp": 101.66666666666667,
+     "delay": 7.625,
+     "n_events": 21,
+     "n": 3,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_PROBA-1_ai.csv"
+    },
+    "tuned": {
+     "f1": 0.33623623623623616,
+     "fp": 79.66666666666667,
+     "delay": 10.0,
+     "n_events": 21,
+     "n": 3,
+     "train": "11 events",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_PROBA-1_ai.csv"
+    }
+   },
+   "gated": {
+    "asis": {
+     "f1": 0.35349304193518255,
+     "fp": 86.66666666666667,
+     "delay": 9.0,
+     "n_events": 21,
+     "n": 3,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/37aed77b_dev/ramp_metrics_PROBA-1_gated.csv"
+    },
+    "tuned": {
+     "f1": 0.38001925806803855,
+     "fp": 62.333333333333336,
+     "delay": 10.875,
+     "n_events": 21,
+     "n": 3,
+     "train": "11 events",
+     "file": "other_detectors/results/transfer_hand_1202/37aed77b_dev/ramp_metrics_PROBA-1_gated.csv"
+    }
+   }
+  },
+  "CRaTER": {
+   "rule": {
+    "asis": {
+     "f1": 0.123076923076923,
+     "fp": 138.0,
+     "delay": 2.875,
+     "n_events": 45,
+     "n": 1,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_CRaTER_ai.csv"
+    },
+    "tuned": {
+     "f1": 0.7608695652173914,
+     "fp": 12.0,
+     "delay": 3.5,
+     "n_events": 45,
+     "n": 1,
+     "train": "24 events",
+     "file": "other_detectors/results/transfer_hand_1202/34b9432a_dev/ramp_metrics_CRaTER_rule.csv"
+    },
+    "recipe": {
+     "f1": 0.7567567567567568,
+     "tp": 56,
+     "fp": 7,
+     "fn": 29,
+     "n_events": 85,
+     "cls": "smooth",
+     "in_select": true,
+     "file": "other_detectors/results/uni_1031/recipe_grid_daa5d1f2/orbit_class/with_all_far/select_f1_0.5_ev_5/summary.csv"
+    }
+   },
+   "tcn": {
+    "asis": {
+     "f1": 0.17814795083192228,
+     "fp": 63.666666666666664,
+     "delay": 1.3333333333333333,
+     "n_events": 45,
+     "n": 3,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_CRaTER_ai.csv"
+    },
+    "tuned": {
+     "f1": 0.7810927390366643,
+     "fp": 19.0,
+     "delay": 3.25,
+     "n_events": 45,
+     "n": 3,
+     "train": "24 events",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_CRaTER_ai.csv"
+    }
+   },
+   "gated": {
+    "asis": {
+     "f1": 0.3861726508785332,
+     "fp": 69.0,
+     "delay": 4.166666666666667,
+     "n_events": 45,
+     "n": 3,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/37aed77b_dev/ramp_metrics_CRaTER_gated.csv"
+    },
+    "tuned": {
+     "f1": 0.8571637426900584,
+     "fp": 9.666666666666666,
+     "delay": 2.8333333333333335,
+     "n_events": 45,
+     "n": 3,
+     "train": "24 events",
+     "file": "other_detectors/results/transfer_hand_1202/37aed77b_dev/ramp_metrics_CRaTER_gated.csv",
+     "best": true
+    }
+   }
+  },
+  "GPS": {
+   "rule": {
+    "asis": {
+     "f1": 0.0485175202156334,
+     "fp": 702.0,
+     "delay": 2.625,
+     "n_events": 22,
+     "n": 1,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_GPS_ai.csv"
+    },
+    "tuned": {
+     "f1": 0.8936170212765957,
+     "fp": 4.0,
+     "delay": 5.5,
+     "n_events": 22,
+     "n": 1,
+     "train": "13 events",
+     "file": "other_detectors/results/transfer_hand_1202/34b9432a_dev/ramp_metrics_GPS_rule.csv",
+     "best": true
+    },
+    "recipe": {
+     "f1": 0.6373626373626373,
+     "tp": 58,
+     "fp": 12,
+     "fn": 54,
+     "n_events": 112,
+     "cls": "LEO",
+     "in_select": true,
+     "file": "other_detectors/results/uni_1031/recipe_grid_daa5d1f2/orbit_class/with_all_far/select_f1_0.5_ev_5/summary.csv"
+    }
+   },
+   "tcn": {
+    "asis": {
+     "f1": 0.027777777777777766,
+     "fp": 34.666666666666664,
+     "delay": -11.75,
+     "n_events": 22,
+     "n": 3,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_GPS_ai.csv"
+    },
+    "tuned": {
+     "f1": 0.8345622991113633,
+     "fp": 2.6666666666666665,
+     "delay": 6.5,
+     "n_events": 22,
+     "n": 3,
+     "train": "13 events",
+     "file": "other_detectors/results/transfer_hand_1202/46d967ad_dev/ramp_metrics_GPS_ai.csv"
+    }
+   },
+   "gated": {
+    "asis": {
+     "f1": 0.08071858503613376,
+     "fp": 364.3333333333333,
+     "delay": 1.625,
+     "n_events": 22,
+     "n": 3,
+     "train": "none",
+     "file": "other_detectors/results/transfer_hand_1202/37aed77b_dev/ramp_metrics_GPS_gated.csv"
+    },
+    "tuned": {
+     "f1": 0.8032484311554079,
+     "fp": 3.3333333333333335,
+     "delay": 6.75,
+     "n_events": 22,
+     "n": 3,
+     "train": "13 events",
+     "file": "other_detectors/results/transfer_hand_1202/37aed77b_dev/ramp_metrics_GPS_gated.csv"
+    }
+   }
+  }
+ },
+ "events": {
+  "PROBA-1": {
+   "test": 21,
+   "tune": 11,
+   "noaa": 137
+  },
+  "CRaTER": {
+   "test": 45,
+   "tune": 24,
+   "noaa": 85
+  },
+  "GPS": {
+   "test": 22,
+   "tune": 13,
+   "noaa": 112
+  }
+ },
+ "recipe": {
+  "LEO": {
+   "k": 1.0,
+   "D": 0.3,
+   "T": 180,
+   "q": 0.7,
+   "Te": 180,
+   "qe": 0.1,
+   "mean_f1": 0.7226402317683542,
+   "min_f1": 0.5376344086021505,
+   "n_sets": 11
+  },
+  "smooth": {
+   "k": 2.0,
+   "D": 0.6,
+   "T": 180,
+   "q": 1.0,
+   "Te": 90,
+   "qe": 0.0,
+   "mean_f1": 0.7313603347968903,
+   "min_f1": 0.6132596685082873,
+   "n_sets": 6
+  }
+ },
+ "n_records": 26,
+ "n_select": 17,
+ "recipe_dir": "other_detectors/results/uni_1031/recipe_grid_daa5d1f2/orbit_class/with_all_far/select_f1_0.5_ev_5"
+}

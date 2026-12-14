@@ -1,0 +1,46 @@
+# watchpoint table -- 채널(watchpoint)별 규칙 파라미터 (지시서 2장, 용어는 terminology.md)
+# cFS Limit Checker 의 Watchpoint Definition Table 에 해당한다(논문에서 출처로 한 번만 언급, 약어는 쓰지 않음).
+# 리플레이와 ROS 노드가 이 파일을 같이 읽는다. 운용 중 값 변경은 "TC 에 의한 table load" 로 부른다.
+# 항목마다 value, unit, status(decided | UNDECIDED), note 를 둔다. UNDECIDED 값은 개발·테스트용 임시값이다.
+# 단위: #/s = 계수율(count rate). floor 와 quantum 은 #/s, bg_window_days 는 day, k 는 무차원.
+
+table: watchpoint
+
+sample_interval_s:
+  value: 2
+  unit: s
+  status: decided
+  note: "원래 표본 간격(L1a nc time_coverage_resolution = 2sec, Telescope ATBD)"
+
+zero_frame_channel:
+  value: omni_p6
+  unit: null
+  status: decided
+  note: "계수 0 frame 기준 채널: 이 채널 15분 bin 의 유효 표본이 모두 0이면 그 tick 은 모든 채널 결측(정인 결정 a, 2026-10-05, 지시서 3장). 6기 전 기간 15구간 147 bin, 모두 22채널 0·HK_data 0"
+
+watchpoints:
+  omni_p6:
+    bg_window_days: {value: 7, unit: day, status: UNDECIDED, note: "IAA 값(원고 §4.1). W7/W30 비교는 6장"}
+    k: {value: 7, unit: dimensionless, status: UNDECIDED, note: "IAA 값(원고 §4.1)"}
+    quantum: {value: 0.5, unit: "#/s", status: decided, note: "양자화 간격 = 1계수 ÷ 누적 2초(OMNI ATBD, Evans and Greer 2000). L1a parquet 에서 6개 위성 모두 확인"}
+    floor: {value: 0.0011111111111111111, unit: "#/s", status: decided, note: "1계수 해상도 = quantum × sample_interval_s ÷ (bin_minutes × 60) = 0.5 × 2 ÷ 900"}
+  pro_tel0_p5:
+    bg_window_days: {value: 7, unit: day, status: UNDECIDED, note: "IAA 값"}
+    k: {value: 7, unit: dimensionless, status: UNDECIDED, note: "IAA 값"}
+    quantum: {value: 1.0, unit: "#/s", status: decided, note: "양자화 간격 = 1계수 ÷ 누적 1초(추정: Telescope ATBD 에 누적 시간 없음). L1a parquet 에서 6개 위성 모두 확인"}
+    floor: {value: 0.0022222222222222222, unit: "#/s", status: decided, note: "1계수 해상도 = 1.0 × 2 ÷ 900"}
+  pro_tel90_p5:
+    bg_window_days: {value: 7, unit: day, status: UNDECIDED, note: "IAA 값"}
+    k: {value: 7, unit: dimensionless, status: UNDECIDED, note: "IAA 값"}
+    quantum: {value: 1.0, unit: "#/s", status: decided, note: "양자화 간격 = 1계수 ÷ 누적 1초(추정: Telescope ATBD 에 누적 시간 없음). L1a parquet 에서 6개 위성 모두 확인"}
+    floor: {value: 0.0022222222222222222, unit: "#/s", status: decided, note: "1계수 해상도 = 1.0 × 2 ÷ 900"}
+  ele_tel0_e3:
+    bg_window_days: {value: 7, unit: day, status: UNDECIDED, note: "IAA 값"}
+    k: {value: 7, unit: dimensionless, status: UNDECIDED, note: "IAA 값"}
+    quantum: {value: 1.0, unit: "#/s", status: decided, note: "양자화 간격 = 1계수 ÷ 누적 1초(추정: Telescope ATBD 에 누적 시간 없음). L1a parquet 에서 6개 위성 모두 확인"}
+    floor: {value: 0.0022222222222222222, unit: "#/s", status: decided, note: "1계수 해상도 = 1.0 × 2 ÷ 900"}
+  ele_tel90_e3:
+    bg_window_days: {value: 7, unit: day, status: UNDECIDED, note: "IAA 값"}
+    k: {value: 7, unit: dimensionless, status: UNDECIDED, note: "IAA 값"}
+    quantum: {value: 1.0, unit: "#/s", status: decided, note: "양자화 간격 = 1계수 ÷ 누적 1초(추정: Telescope ATBD 에 누적 시간 없음). L1a parquet 에서 6개 위성 모두 확인"}
+    floor: {value: 0.0022222222222222222, unit: "#/s", status: decided, note: "1계수 해상도 = 1.0 × 2 ÷ 900"}

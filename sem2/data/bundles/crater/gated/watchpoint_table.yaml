@@ -1,0 +1,58 @@
+# CRaTER 표 6 파인튜닝(2024 라벨, 시드 0) Rule-gated 운용점 {"ts": 0.8, "te": 0.4, "T": 15, "Te": 15, "Tg": 15, "kg": 0.0, "q": 1.0, "qe": 0.0, "D": 0.1} — 출처 C_PD_multi/results/transfer_hand_1202/37aed77b_dev, 보드 e5 표와 같은 값(12-08)
+table: watchpoint
+sample_interval_s:
+  value: 900
+  unit: s
+  status: decided
+  note: 원래 표본 간격(L1a nc time_coverage_resolution = 2sec, Telescope ATBD)
+zero_frame_channel:
+  value: omni_p6
+  unit: null
+  status: decided
+  note: '계수 0 frame 기준 채널: 이 채널 15분 bin 의 유효 표본이 모두 0이면 그 tick 은 모든 채널 결측(정인 결정 a,
+    2026-10-05, 지시서 3장). 6기 전 기간 15구간 147 bin, 모두 22채널 0·HK_data 0'
+watchpoints:
+  omni_p6:
+    bg_window_days:
+      value: 1
+      unit: day
+      status: decided
+      note: 'W1(매일 00 UTC, 지난 1일). 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드 공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'
+    k:
+      value: 0.0
+      unit: dimensionless
+      status: decided
+      note: '무차원(log 배경: m·s 가 dex, 임계 10^(m + k s)). 소스 OOF 선택(F1 최대, 진입·해제 분리, 시드
+        공통 한 조합): results/eval_1015/freeze_gate_1016_madlog_W1_win40/criteria_rows.csv'
+    quantum:
+      value: 11.380555555555556
+      unit: '#/s'
+      status: decided
+      note: ATBD 사양(지시서 4장, poes_io.quantum_spec)
+    floor:
+      value: 11.380555555555556
+      unit: '#/s'
+      status: decided
+      note: 1계수 해상도 = quantum × sample_interval_s ÷ (bin_minutes × 60) = 0.5 × 2 ÷
+        900
+    background_space:
+      value: log10
+      unit: null
+      status: decided
+      note: log10(max(x, floor)) 의 median·1.4826·MAD(madlog, bg_methods_1016 과 같음)
+    bg_carry_days:
+      value: 1
+      unit: day
+      status: decided
+      note: '배경 이월 1 일: 전날 관측 3/4 를 못 채우면 마지막 유효 배경을 하루까지(통일 결측 규칙 2026-11-29, 2 일
+        이상은 Metop-C 결측 직후 FP +1)'
+    offset_min:
+      value: 0.1
+      unit: dex
+      status: decided
+      note: '최소 여유 D: 임계 10^(m + max(k·s, D)) (code/3_tcn/09_select_v4.py --rule-D/--gated-D)'
+basis:
+  note: 'CRaTER 표 6 파인튜닝(2024 라벨, 시드 0) Rule-gated 운용점 {"ts": 0.8, "te": 0.4, "T":
+    15, "Te": 15, "Tg": 15, "kg": 0.0, "q": 1.0, "qe": 0.0, "D": 0.1} — 출처 C_PD_multi/results/transfer_hand_1202/37aed77b_dev,
+    보드 e5 표와 같은 값(12-08)'
+  source: board_session.py prep_e5 → work/e5_info.json

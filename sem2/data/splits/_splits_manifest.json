@@ -1,0 +1,84 @@
+{
+ "frozen": {
+  "pretrain_test_period.json": {
+   "sha256": "e801f622352c5d9e1f33f6891228459a7b24ed189aede449e9634a0896b53410",
+   "frozen_utc": "2026-10-04T12:45:17.191276+00:00",
+   "decided_by": "정인",
+   "decided_date": "2026-10-04",
+   "catalogue_csv_sha256": "b0a58bb99ea1bdad65aabb9219adbad07c76e1f43702b5056c625b2dd72dbf08",
+   "git": {
+    "commit": "4891325692993965c8ade77f2ebe6e40ffadc80e",
+    "branch": "exp-c-acta",
+    "dirty": true
+   },
+   "change": "test B 폐지. blocks 를 비우고 development_period(2013-01-01 ~ 2018-12-31 연속)를 둔다.",
+   "reason": "소스 시험 구간(test B) 폐지(지시서 7장): 이벤트가 귀하고 논문의 시험은 metop03 이 맡는다. 소스 위성 2013–2018 전체가 개발 구간(GroupKFold 학습·검증)이고, 소스 안 성능은 OOF 로 보고한다.",
+   "rule": "이 파일은 정인 결정 없이 바꾸지 않는다. 바꾸면 이 manifest 의 history 에 이전 해시와 이유를 남긴다.",
+   "history": [
+    {
+     "sha256": "91231425046f107820fc468918f2da124d72086e39ef5263018754844eb24219",
+     "frozen_utc": "2026-10-01T03:11:13.365607+00:00",
+     "decided_by": "정인",
+     "decided_date": "2026-10-01",
+     "catalogue_csv_sha256": "7071967f96b9d96045a6a5a8b7685e3b4a3d4d316533d15b355af1d54aef9196",
+     "git": {
+      "commit": "c387a5f2110fa352fbb72cf6513fe1887ac66203",
+      "branch": "exp-c-acta",
+      "dirty": false
+     },
+     "rule": "이 파일은 바꾸지 않는다. 바꾸려면 정인 결정 후 새 이름으로 만들고 이 manifest 에 기록한다.",
+     "superseded_date": "2026-10-04",
+     "superseded_reason": "test B 폐지(지시서 7장)"
+    }
+   ],
+   "catalogue_history": [
+    {
+     "date": "2026-10-11",
+     "old_sha256": "7071967f96b9d96045a6a5a8b7685e3b4a3d4d316533d15b355af1d54aef9196",
+     "new_sha256": "b0a58bb99ea1bdad65aabb9219adbad07c76e1f43702b5056c625b2dd72dbf08",
+     "reason": "카탈로그 C42 flare_time 해 오기 수정(2024-12-31 → 2023-12-31, 0-2_build_catalogue.py flare_year_fixes). begin_time 은 그대로라 split·채점과 무관(정인 지시 2026-10-11)"
+    }
+   ]
+  },
+  "metop03_files.json": {
+   "sha256": "5d2f5945e23e9d8dc2c5ebe0a3ee126239a5745464ff121e47b1deb3503045b4",
+   "frozen_utc": "2026-10-05T03:04:08.093245+00:00",
+   "decided_by": "정인",
+   "decided_date": "2026-10-04",
+   "catalogue_csv_sha256": "b0a58bb99ea1bdad65aabb9219adbad07c76e1f43702b5056c625b2dd72dbf08",
+   "git": {
+    "commit": "4891325692993965c8ade77f2ebe6e40ffadc80e",
+    "branch": "exp-c-acta",
+    "dirty": true
+   },
+   "command": {
+    "argv": [
+     "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\.venv_win\\Scripts\\python.exe",
+     "0-3_freeze_files.py",
+     "--sat",
+     "metop03",
+     "--start",
+     "20190101",
+     "--end",
+     "20260930"
+    ],
+    "cwd": "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\C_PD_acta",
+    "env": {
+     "PYTHONUNBUFFERED": "1",
+     "PYTHONIOENCODING": "utf-8"
+    }
+   },
+   "download_manifest_sha256": "e153b6263e99051c4426ecae396c3006ccda54595deaa156db2147d9ba1d5b55",
+   "server_check_sha256": "2083f7e5222d17416fee46d326f25f63578664d65063a6103c254e508ad6c263",
+   "rule": "이 파일은 정인 결정 없이 바꾸지 않는다. 바꾸면 history 에 이전 해시와 이유를 남긴다.",
+   "catalogue_history": [
+    {
+     "date": "2026-10-11",
+     "old_sha256": "7071967f96b9d96045a6a5a8b7685e3b4a3d4d316533d15b355af1d54aef9196",
+     "new_sha256": "b0a58bb99ea1bdad65aabb9219adbad07c76e1f43702b5056c625b2dd72dbf08",
+     "reason": "카탈로그 C42 flare_time 해 오기 수정(2024-12-31 → 2023-12-31, 0-2_build_catalogue.py flare_year_fixes). begin_time 은 그대로라 split·채점과 무관(정인 지시 2026-10-11)"
+    }
+   ]
+  }
+ }
+}

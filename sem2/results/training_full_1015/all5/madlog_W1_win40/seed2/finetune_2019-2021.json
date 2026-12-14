@@ -1,0 +1,25 @@
+{
+ "channels": [
+  "omni_p6"
+ ],
+ "input_size": 1,
+ "window_len": 40,
+ "hidden": [
+  16,
+  16,
+  16,
+  16
+ ],
+ "seed": 2,
+ "condition": "2019-2021",
+ "period": [
+  "2019-01-01",
+  "2022-01-01"
+ ],
+ "epochs": 5,
+ "n_windows": 88280,
+ "n_positive": 951,
+ "script": "finetune_1017.py",
+ "init": "deploy.pt",
+ "lr": 0.0001
+}

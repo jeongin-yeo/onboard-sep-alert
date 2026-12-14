@@ -1,0 +1,18 @@
+# actionpoint table -- 채널 결합, persistence, 해제, 분류기 임계, 집계 길이 (지시서 2장, 용어는 terminology.md)
+# cFS Limit Checker 의 Actionpoint Definition Table 에 해당한다(논문에서 출처로 한 번만 언급, 약어는 쓰지 않음).
+# 리플레이와 ROS 노드가 이 파일을 같이 읽는다. 운용 중 값 변경은 "TC 에 의한 table load" 로 부른다.
+# 항목마다 value, unit, status(decided | UNDECIDED), note 를 둔다. UNDECIDED 값은 개발·테스트용 임시값이다.
+# tick 단위 값(gate_n, alert_m)의 실제 시간은 tick 수 × bin_minutes 다. 해제 연속 횟수는 진입과 같다
+# (규칙 해제 gate_n, 분류기 해제 alert_m, 결정).
+
+table: actionpoint
+
+bin_minutes: {value: 15, unit: min, status: decided, note: "집계 길이. 실험값 15분(정인 결정). 바꾸면 watchpoint table 의 floor 도 다시 계산해야 함"}
+watchpoints: {value: [omni_p6], unit: null, status: UNDECIDED, note: "결합할 watchpoint 목록. 채널 조합 C1/C3/C5 는 실험 조건(6장). 임시 C1"}
+classifier_inputs: {value: [omni_p6], unit: null, status: decided, note: "AI 입력 채널. 실험 조건 C1/C3/C5(지시서 3·6장), 본 표 값은 C1. 분류기 카운터(M)의 결측 초기화는 이 채널로만 센다(지시서 3장)"}
+combine: {value: OR, unit: null, status: UNDECIDED, note: "IAA 값(원고 §4.3 logical union). OR/AND 비교는 6장"}
+gate_n: {value: 2, unit: tick, status: UNDECIDED, note: "N. 규칙 연속 초과 횟수(always_on_rule ALERT·PRE_ALERT·규칙 해제). 임시값 2 는 IAA 게이트(PRE_ALERT) 값이고 IAA ALERT 기준은 4(ap_fsm_node.py:92-93). 6장 W·k·N 스윕으로 정함"}
+alert_m: {value: 4, unit: tick, status: UNDECIDED, note: "M. 분류기 연속 양성 횟수(ALERT·분류기 해제). IAA 구현 기본값(원고 §3.3)"}
+tau: {value: 0.5, unit: dimensionless, status: UNDECIDED, note: "분류기 확률 임계. IAA 값(sc_offboard_node.py:180 AI_THRESHOLD)"}
+gate_close: {value: rule, unit: null, status: UNDECIDED, note: "gated 게이트 닫힘 방식: rule(ALERT 전 규칙 FALSE 면 닫힘) | classifier(래치: 분류기 음성 alert_m 연속이면 닫힘). 결정 2026-10-10: 7-2 가 두 방식을 함께 탐색해 소스별로 고름. 임시 rule"}
+alert_by: {value: classifier, unit: null, status: decided, note: "ALERT 를 분류기가 정함(원고 §3.3). 정인 결정 2026-10-01"}

@@ -1,0 +1,99 @@
+{
+ "mode": "always_on_classifier",
+ "seed": 0,
+ "selection_row": {
+  "source": "all5",
+  "basis": "hand",
+  "seed": 0.0,
+  "setting": "split",
+  "mode": "ai",
+  "gc": NaN,
+  "ns": 1.0,
+  "ne": 1.0,
+  "ms": 4.0,
+  "me": 6.0,
+  "ts": 0.99,
+  "te": 0.5,
+  "where": "test",
+  "scoring": "h",
+  "f1": 0.9457364341085271,
+  "pod": 0.9838709677419356,
+  "far": 0.0895522388059701,
+  "fpd": 0.002198775404254,
+  "n_tp": 61.0,
+  "n_fp": 6.0,
+  "n_fn": 1.0,
+  "tp": 61.0,
+  "fp": 6.0,
+  "fn": 1.0,
+  "realert": 2.0,
+  "outside_fp": 4.0,
+  "d1": 7.116200277777778,
+  "d2": 1.3333333333333333,
+  "call": 1.0,
+  "infer": 0.8866755005889282,
+  "method": NaN,
+  "cfg": NaN,
+  "k": 1.0,
+  "dropped_alerts": NaN,
+  "bg": "madlog",
+  "criterion": "f1",
+  "tag": "v_madlog_W1_win40"
+ },
+ "selection_file": "results/eval_1015/criteria_win_1016.csv",
+ "selection_file_sha256": "748d975ff33509caf1ece0bde5b675ebd889a5076ba66f834fbd496047ac0b7e",
+ "files": {
+  "actionpoint_table_always_on_classifier.yaml": "db7bb085025e6e0081fc4a9999ab8cefef0828f276c3dc7da0928f38e3a3aa5a",
+  "deploy.json": "32d69275a591e805053818cc8328b32b15f32acb6be21e6f0ea0a5e1d10a82b1",
+  "deploy.pt": "8301058c2562e768b4b4bc5b24d52984244bc55a8b2afee7374e203538c64359",
+  "expected_alerts.csv": "0d94cd5d27ee7fd7933445f1eb583b253b6de64b4b1ee3efe5a09ad0791bd5e7",
+  "watchpoint_table.yaml": "abd822bac1a9b86a19659321f05acda8eb93c27d7f5dc7f7bae382683ee8f4c8"
+ },
+ "from": {
+  "watchpoint_table.yaml": null,
+  "actionpoint_table_always_on_classifier.yaml": null,
+  "deploy.pt": "results/training_full_1015/all5/madlog_W1_win40/seed0/deploy.pt",
+  "deploy.json": "results/training_full_1015/all5/madlog_W1_win40/seed0/deploy.json"
+ },
+ "parsed": {
+  "k": 1.0,
+  "W": 1.0,
+  "space": "log10",
+  "entry": 4,
+  "release": 6,
+  "tau_end": 0.5,
+  "freeze": null,
+  "gate_n": null
+ },
+ "undecided": [
+  "actionpoint.combine",
+  "actionpoint.gate_close"
+ ],
+ "z_eps_log_dex": 0.05,
+ "window_len": 40,
+ "created_utc": "2026-12-01T14:03:39.371833+00:00",
+ "git": {
+  "commit": "e23012cbe954584a71508d1b510d8c3fdd69516f",
+  "branch": "exp-c-acta",
+  "dirty": true
+ },
+ "core_sha256": {
+  "__init__.py": "f5abd326c0869f8279e8b9b8e124c541c4b6a23ff74b74ed20fb0675ac68f413",
+  "actionpoint.py": "a7ac0db2fb2252007dbfa2f3dc6320afd96b66d7483b8c6b3242d408ca5c7317",
+  "background.py": "ffba4f85519dc5858c2b1814fbaf69c9d7c635ac2a2763bf3f5d8a2670c516b7",
+  "classifier.py": "d27abd68089888fbd8e8dc5f7197b765287654d6f18636d9c67fd59a19f2bc57",
+  "gap.py": "bc5580e7984771216046768bbee4a21e215e35a75c4f4f79323ccddb1b9127ee",
+  "resample.py": "e7791e6526d30c81b438baa6a623a8fdad65dfe6692c020bd0cbacfdd7886efb",
+  "rule.py": "f290d49ab39de16e87b7e48db44e8fa9121685b259fa9e92b5ea235d99141d3e",
+  "step.py": "1b9daee40adc488cba026415785891ee2728fd1c1d2f43955222b59ecb31cc04",
+  "table_load.py": "05ba2cfa1ae1a117b5d20d889fdf31a70046bd1b54a34bcf6203910a24891482",
+  "tables.py": "4808a7d835bdcd3b4a7184ea96223244ebc178f2f621abf6502b8805b97dc70b"
+ },
+ "command": {
+  "argv": [
+   "D:\\VS_code\\Pixhawk_ReID\\Experiment_window\\.venv_win\\Scripts\\python.exe",
+   "code/5_deploy/01_bundle_consecutive.py"
+  ],
+  "cwd": "d:\\VS_code\\Pixhawk_ReID\\Experiment_window\\C_PD_acta"
+ }
+}

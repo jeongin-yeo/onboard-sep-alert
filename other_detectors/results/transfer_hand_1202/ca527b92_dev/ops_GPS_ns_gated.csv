@@ -1,0 +1,2 @@
+sensor,mode,scores,ts,te,T,Te,Tg,kg,q,qe,sel_f1,engine_core_n_engine,engine_core_n_core,engine_core_n_same
+GPS ns56 P2,gated,oof,0.99,0.5,90,30,30,0.5,1.0,0.0,0.846362541146115,117,117,117

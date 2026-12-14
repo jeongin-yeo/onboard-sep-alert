@@ -1,0 +1,79 @@
+# 배포 표 gated: 운용점 operating_points.json(선택 {'rule': 'results/select_common_grid_D/53a80e3c', 'ai': 'results/select_common_grid/46d967ad', 'gated': 'results/select_common_grid_D/e71c02ef'}) + 통일 결측 규칙(2026-11-29), code/5_deploy/02_bundle_final.py.
+table: actionpoint
+bin_minutes:
+  value: 15
+  unit: min
+  status: decided
+  note: 집계 길이. 실험값 15분(정인 결정). 바꾸면 watchpoint table 의 floor 도 다시 계산해야 함
+watchpoints:
+  value:
+  - omni_p6
+  unit: null
+  status: decided
+  note: omni_p6 단일 채널
+classifier_inputs:
+  value:
+  - omni_p6
+  unit: null
+  status: decided
+  note: AI 입력 omni_p6(C1)
+combine:
+  value: OR
+  unit: null
+  status: UNDECIDED
+  note: IAA 값(원고 §4.3 logical union). OR/AND 비교는 6장
+gate_n:
+  value: 5
+  unit: tick
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+alert_m:
+  value: 6
+  unit: tick
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+tau:
+  value: 0.97
+  unit: dimensionless
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+gate_close:
+  value: classifier
+  unit: null
+  status: decided
+  note: 래치(분류기 음성 M_end 연속이면 닫힘)
+alert_by:
+  value: classifier
+  unit: null
+  status: decided
+  note: ALERT 를 분류기가 정함(원고 §3.3). 정인 결정 2026-10-01
+release_m:
+  value: 1
+  unit: tick
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+tau_start:
+  value: 0.97
+  unit: dimensionless
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+tau_end:
+  value: 0.5
+  unit: dimensionless
+  status: decided
+  note: 개발 위성 다섯 기 손라벨 F1 로 v4 평가 엔진 선택(code/3_tcn/09_select_v4.py → results/operating_points.json)
+ai_background_freeze:
+  value: gate_open
+  unit: null
+  status: decided
+  note: ALERT 다음 tick 부터 해제까지 게이트 열린 tick 의 배경으로 AI 입력(E40)
+alert_expire_missing:
+  value: 96
+  unit: tick
+  status: decided
+  note: '결측 만료 24 h: 규칙 채널 자료가 96 tick 연속 없으면 경보 종료(통일 결측 규칙 2026-11-29, C_PD_multi/results/tune/TUNE.md)'
+ai_background_freeze_max:
+  value: 288
+  unit: tick
+  status: decided
+  note: '고정 상한 3 일: ALERT 진입 tick 뒤 288 tick 이 지나면 매일 배경(통일 결측 규칙 2026-11-29, C_PD_multi/results/tune/metopc.csv·poes.csv)'
